@@ -142,7 +142,10 @@ def parse_markdown_post(path: Path) -> dict:
 def strip_md(text: str) -> str:
     text = re.sub(r"`([^`]+)`", r"\1", text)
     text = re.sub(r"\[([^\]]+)\]\([^\)]+\)", r"\1", text)
-    text = re.sub(r"[*_~#>]", "", text)
+    # Strip blockquote markers only at line starts: a bare ">" mid-text is a
+    # comparison (">90 degrees" of knee flexion) and dropping it flips the meaning.
+    text = re.sub(r"(?m)^\s*>\s?", "", text)
+    text = re.sub(r"[*_~#]", "", text)
     text = text.replace("—", ", ").replace("–", "-")
     text = re.sub(r"\s+", " ", text)
     return text.strip()
@@ -236,9 +239,14 @@ def extract_structured_content(meta: dict) -> dict:
             continue
         lines = block.splitlines()
         if all(_is_markdown_table_line(ln) for ln in lines):
-            current_sub = None
             if current_sec is not None:
+                subs = current_sec["subpoints"]
+                # A bodiless "### Table 1: ..." directly above a table is its caption,
+                # not a takeaway; left in, it blocks the table-row fallback below.
+                if current_sub is not None and not current_sub["body"] and subs and subs[-1] is current_sub:
+                    subs.pop()
                 current_sec.setdefault("table_subpoints", []).extend(_parse_markdown_table(lines))
+            current_sub = None
             continue
         if block.startswith("## "):
             heading = strip_md(lines[0][3:])
@@ -274,6 +282,8 @@ def extract_structured_content(meta: dict) -> dict:
                 current_sec["paragraphs"].append(clean_p)
 
     for sec in sections:
+        # A heading with no text under it would render as an empty slide/bullet.
+        sec["subpoints"] = [sp for sp in sec["subpoints"] if sp["body"].strip()]
         tbl_pts = sec.pop("table_subpoints", [])
         if not sec["subpoints"] and not sec["paragraphs"] and tbl_pts:
             sec["subpoints"] = tbl_pts

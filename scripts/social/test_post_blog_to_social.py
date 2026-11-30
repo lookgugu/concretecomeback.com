@@ -82,6 +82,67 @@ class PostBlogToSocialTests(unittest.TestCase):
         self.assertEqual(sec["subpoints"][0]["body"], "Subpoint explanation sentence.")
         self.assertEqual(sec["paragraphs"], ["Trailing section paragraph after table."])
 
+    def test_h3_table_caption_is_not_an_empty_takeaway(self) -> None:
+        # "### Table 1: ..." directly above a table is the table's caption, not a key
+        # point. Treating it as one published a title-only bullet ("Table 1: ...:")
+        # and an empty carousel slide, and dropped the table rows.
+        meta = {
+            "slug": "test-table-caption",
+            "title": "Test Table Caption",
+            "author": "Jo Fairweather",
+            "description": "Short summary.",
+            "body": (
+                "Intro paragraph.\n\n"
+                "## Section With Prose and Captioned Table\n\n"
+                "Evidence paragraph for the section.\n\n"
+                "### Table 1: Treatment Paths\n\n"
+                "| Path | Window |\n"
+                "|---|---|\n"
+                "| Rehab | 6 to 12 weeks |\n\n"
+                "## Section With Only Captioned Table\n\n"
+                "### Table 2: Clearance Checklist\n\n"
+                "| Benchmark | Target |\n"
+                "|---|---|\n"
+                "| Effusion | Zero trace |\n"
+            ),
+        }
+        parsed = mod.extract_structured_content(meta)
+        sec1, sec2 = parsed["sections"]
+
+        self.assertEqual(sec1["subpoints"], [])
+        self.assertEqual(sec1["paragraphs"], ["Evidence paragraph for the section."])
+
+        self.assertEqual(len(sec2["subpoints"]), 1)
+        self.assertEqual(sec2["subpoints"][0]["title"], "Effusion")
+        self.assertIn("Target: Zero trace", sec2["subpoints"][0]["body"])
+
+        caption = mod.build_instagram_caption(meta, parsed, [])
+        self.assertNotIn("Table 1", caption)
+        self.assertNotIn("Table 2", caption)
+        for tweet in mod.build_x_thread(meta, parsed):
+            self.assertNotIn("Table 1", tweet)
+            self.assertNotIn("Table 2", tweet)
+
+    def test_heading_without_body_never_becomes_a_takeaway(self) -> None:
+        meta = {
+            "slug": "test-empty-h3",
+            "title": "Test Empty H3",
+            "author": "Sam Torres",
+            "body": (
+                "Intro paragraph.\n\n"
+                "## Main Section\n\n"
+                "### Heading Followed By A List\n\n"
+                "- First item.\n"
+                "- Second item.\n"
+            ),
+        }
+        sec = mod.extract_structured_content(meta)["sections"][0]
+        self.assertEqual([sp["body"] for sp in sec["subpoints"]], ["First item.", "Second item."])
+
+    def test_strip_md_keeps_comparison_signs_but_drops_blockquote_markers(self) -> None:
+        self.assertEqual(mod.strip_md("Deep Flexion Hazard (>90 Degrees)"), "Deep Flexion Hazard (>90 Degrees)")
+        self.assertEqual(mod.strip_md("> Quoted line\n> second line"), "Quoted line second line")
+
     def test_real_new_blog_posts_produce_pipe_free_captions_and_threads(self) -> None:
         slugs = [
             "skateboard-riser-pads-vs-shock-pads-older-skaters",
@@ -108,6 +169,7 @@ class PostBlogToSocialTests(unittest.TestCase):
                 for sp in sec["subpoints"]:
                     self.assertNotIn("|", sp["title"], f"Raw pipe found in subpoint title of {slug}")
                     self.assertNotIn("|", sp["body"], f"Raw pipe found in subpoint body of {slug}")
+                    self.assertTrue(sp["body"].strip(), f"Empty takeaway {sp['title']!r} in {slug}")
 
 
 if __name__ == "__main__":
