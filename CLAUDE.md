@@ -16,8 +16,6 @@ python3 scripts/social/post-blog-to-social.py --max-posts 1  # repurpose next un
 
 `astro check` and `npm test` are deliberately not part of `npm run build` — CI runs them as separate steps. To run a single test file: `node --test src/scripts/submit-form.test.js`. There is no linter.
 
-**CI** (`.github/workflows/`) gates every PR: `ci.yml` runs the duplicate-post check, `astro check`, `npm test`, a production build, a link check against the preview server, and Lighthouse budgets; `content-safety-gate.yml` requires a safety review before health content merges; `deploy-check.yml` runs the post-deploy smoke test; `newsletter-draft.yml` builds the weekly newsletter draft artifact (read-only token, no secrets, never sends).
-
 ## Architecture
 
 **Astro 7 static site** (`output: 'static'`, `format: 'directory'`). No server-side rendering. All pages are pre-rendered HTML. Deployed to DigitalOcean App Platform via `.do/app.yaml`; every push to `main` auto-deploys.
@@ -29,12 +27,6 @@ python3 scripts/social/post-blog-to-social.py --max-posts 1  # repurpose next un
 **Directory content is organized by country subdirectory** (`us/`, `uk/`, `ca/`, `au/`, `online/`). Because of this, Content Layer generates IDs like `au/bondi-beach-skatepark-nsw`, which contain slashes. Directory detail routes therefore use `[...slug].astro` (rest params) with `params: { slug: entry.id }`. Blog content is flat (no subdirectories), so `src/pages/blog/[slug].astro` uses a plain param — don't "fix" it to a rest param.
 
 **Blog pagination** uses `src/pages/blog/[...page].astro` (rest param handles both `/blog` and `/blog/2`). Access page props as `const page = Astro.props.page as Page<CollectionEntry<'blog'>>`.
-
-**Path aliases** (from `tsconfig.json`):
-- `@components/*` → `src/components/*`
-- `@layouts/*` → `src/layouts/*`
-- `@content/*` → `src/content/*`
-- `@styles/*` → `src/styles/*`
 
 **`scripts/generate-llms.mjs`** runs before `astro build` and concatenates all `.md`/`.mdx` content into `public/llms-full.txt` for AI indexing. It is a plain Node.js ESM script — no build tools. It parses frontmatter with its own naive line-splitting regex, not a YAML parser, so multi-line or nested frontmatter values won't survive into the dump.
 
@@ -90,16 +82,7 @@ Create a `.md` file in the appropriate `src/content/{collection}/{country}/` sub
 
 ## The submit function
 
-`src/components/forms/SubmitForm.astro` posts to `/api/forms/submit`, a DigitalOcean Functions web action (`functions/packages/forms/submit/submit.js`) that emails submissions via the Resend API and redirects (303) to `/submit/thanks/`, or to the branded `/submit/error/` page on failure. Form fields normally arrive as properties of `args`; the function falls back to decoding `args.__ow_body` (base64) when DO doesn't parse them, and reads the verb from `args.http.method` (`__ow_method` is the legacy fallback). The functions component is declared in `.do/app.yaml` (route prefix `/api`) with runtime `nodejs:18` in `functions/project.yml` (`nodejs:20` is rejected by DO Functions). Two secrets must be set in the DigitalOcean control panel: `RESEND_API_KEY` (send-only key scoped to concretecomeback.com) and `SUBMIT_NOTIFY_EMAIL` (inbox that receives submissions). Sending is from `submissions@concretecomeback.com`, which requires the domain to be verified in Resend.
-
-**Deploy/verify** — DigitalOcean does **not** re-read `.do/app.yaml` on git push; it deploys the *stored* app spec. If the stored spec drifts (e.g. a manual "app spec updated" that drops the `api` component → `/api` returns `Couldn't route the request`), re-apply with `doctl apps update <app-id> --spec .do/app.yaml`. After any deploy, smoke-test the wiring without submitting a real listing:
-
-```bash
-curl "https://concretecomeback.com/api/forms/submit?health=1"
-# {"ok":true,"hasApiKey":true,"hasNotify":true}
-```
-
-The health check is GET-only (so a POST carrying a `health` field can't divert a real submission) and only checks env-var presence — it makes no outbound call. A send-only Resend key can only be validated by actually sending, so confirm the key itself with one real test submission. Note: DO masks any 5xx function response with a generic error page and run logs are often unreachable (`doctl apps logs --type run` → "websocket: bad handshake"), so the health check plus a test submission are the practical way to diagnose config.
+`SubmitForm.astro` posts to the DO Functions web action `functions/packages/forms/submit/submit.js` (Resend email, 303 redirect). Runtime, secrets, deploy-drift repair and the health-check smoke test are in `functions/CLAUDE.md`. DigitalOcean deploys the *stored* app spec, not `.do/app.yaml` — if `/api` stops routing (`Couldn't route the request`), re-apply it with `doctl apps update <app-id> --spec .do/app.yaml`.
 
 ## The newsletter signup
 
@@ -111,18 +94,7 @@ The health check is GET-only (so a POST carrying a `health` field can't divert a
 
 The inline CTA is server-rendered and always visible, so it submits even when the client bundle never runs. The signup POST therefore **303s to `/newsletter/pending/` (or `/newsletter/error/`) when the request prefers `text/html`**, and keeps its JSON response for everything else — the fetch path sends `Accept: application/json`, and a caller sending no Accept at all still gets JSON. `/newsletter/pending/` writes the same `cc-newsletter-*` keys the fetch path records, so the CTAs stand down for a no-JS visitor too. `/newsletter/error/` renders the inline CTA for the same reason: it is the retry path a no-JS visitor is sent to, and the popup — hidden until a script reveals it — cannot be one. Popup analytics distinguish the two exits: `newsletter_popup_dismissed` is the visitor closing it, `newsletter_popup_stood_down` is the coordinated retreat after an inline signup.
 
-`src/components/marketing/NewsletterSignup.astro` posts to `/api/forms/newsletter` (`functions/packages/forms/newsletter/newsletter.js`) and runs double opt-in: the POST only sends a signed, two-hour confirmation link. The link is a GET that renders a page which immediately submits the confirming POST via inline script (the button stays as a no-JS fallback), so a person is subscribed in one click while an email security scanner — which fetches every link but does not run scripts — cannot confirm anyone. The Resend Contact is only ever created by that POST. It needs two more secrets on the `api` component: `RESEND_CONTACTS_API_KEY` (a Resend key with Contacts access — the send-only `RESEND_API_KEY` still delivers the confirmation email) and `NEWSLETTER_CONFIRM_SECRET` (32+ random bytes used to sign links; rotating it invalidates every link in flight).
-
-**Set both secrets in the DigitalOcean control panel before merging anything that references them.** `functions/project.yml` substitutes `${VAR}` at deploy time, and the deployer aborts the whole `forms` package — the submit function included — on an unresolved name, while the previous deployment stays live so nothing in that push ships. The `SECRET` entries in `.do/app.yaml` don't help on their own: DO deploys the stored spec, not the file.
-
-Every confirmed subscriber is placed in the Resend segment **"Concrete Comeback"** (`35b5b4f0-ac74-4ffa-b7d3-620e4f0014ed`, hard-coded as `DEFAULT_SEGMENT_ID` in `newsletter.js`, overridable with `NEWSLETTER_SEGMENT_ID`), because the Resend team is shared with other sites and account-wide contacts include their lists too. Read the subscriber count from that segment, not from total contacts. The ID is deliberately not a `${VAR}` in `functions/project.yml`: an unresolved name there aborts the whole `forms` deploy. New contacts get the segment in the create call; returning contacts get a follow-up add-to-segment call whose failure is logged but does not block the confirmation.
-
-Confirmation links live for two hours and are never invalidated (the function is stateless), so the TTL is the entire replay window; `PENDING_MS` in `newsletter-signup.js` mirrors it so the prompt can return once a link is dead. Confirming always reactivates the contact — PATCH first, create on 404 — because Resend returns 2xx for a duplicate create and a create cannot be trusted to un-unsubscribe anyone. There is **no rate limit** on the signup POST beyond the honeypot and a per-address, per-TTL-bucket idempotency key; the endpoint emails visitor-chosen addresses, so a real limit belongs at the edge (a Cloudflare rate-limiting rule on `/api/forms/newsletter`) rather than in the stateless function.
-
-```bash
-curl "https://concretecomeback.com/api/forms/newsletter?health=1"
-# {"ok":true,"hasSendKey":true,"hasContactsKey":true,"hasConfirmSecret":true}
-```
+**Newsletter function** (double opt-in, Resend segment, link TTL, health check): see `functions/CLAUDE.md`. **Set `RESEND_CONTACTS_API_KEY` / `NEWSLETTER_CONFIRM_SECRET` (or any new `${VAR}` in `functions/project.yml`) in the DigitalOcean control panel before merging anything that references them** — an unresolved name aborts the whole `forms` deploy, submit function included.
 
 **Any browser `fetch` to `/api/forms/*` must send `application/x-www-form-urlencoded`** — never a raw `FormData` object. DO Functions parses only JSON and form-urlencoded bodies into a web action's `args`; a multipart body arrives base64-encoded in `__ow_body` with a boundary the `URLSearchParams` fallback in each function cannot decode, so every field reads as undefined and the request fails validation. Use `body: new URLSearchParams(new FormData(form))` and let the browser set the content type. Unit tests that call `main()` with pre-parsed args cannot catch this; cover the encoded-body path instead.
 
@@ -134,8 +106,4 @@ curl "https://concretecomeback.com/api/forms/newsletter?health=1"
 
 The roundup is **weekly** (it was monthly); every signup surface, the confirmation email and `/privacy` say so, and `src/scripts/newsletter-cadence-copy.test.js` keeps it that way. Full operator detail is in `docs/weekly-newsletter.md`.
 
-**The repo drafts; it never sends.** `scripts/newsletter/generate-draft.mjs` (run Wednesday 09:00 New York by `newsletter-draft.yml`, or by hand) writes `draft.md`, `draft.html` and `manifest.json`. Thursday 10:00 New York is a send *policy* for an operator following the approval checklist — don't add a sender, a scheduled send, a Resend call or a contacts write to this pipeline. The draft workflow keeps `contents: read`, SHA-pinned actions, `persist-credentials: false`, no secrets, no npm install and no `${{ }}` inside `run:`; `scripts/newsletter/workflow.test.mjs` enforces all of that.
-
-**Sent history is the committed ledger `newsletter/issues/<issueId>.json`**, written only by `scripts/newsletter/record-sent.mjs` after a send is confirmed in Resend. It sets the next newness window and blocks repeats by canonical URL. Never hand-write a record, never record a draft, and never move history into workflow artifacts (they expire). Generating a draft cannot write there — it refuses an output directory inside the ledger.
-
-**Everything fails closed**: one malformed post frontmatter (the reader is stricter than YAML — one-line `key: value` only), one bad ledger file, an invalid `send-requirements.json`, or one new post not confirmed live by a public GET stops the run with no draft. The live check only ever requests `https://concretecomeback.com/blog/<slug>/` for new, non-draft, non-future posts and validates every redirect before following it; keep the origin a constant, not a flag or env var. The weekend section quotes a practical section verbatim and never from a health-tagged post — don't make it generate text.
+**The repo drafts; it never sends** — never add a sender, a scheduled send, a Resend call or a contacts write to the draft pipeline. **Sent history** is the committed ledger `newsletter/issues/<issueId>.json`, written only by `scripts/newsletter/record-sent.mjs` after a confirmed send — never hand-write or draft-record one, and never move sent history into workflow artifacts (they expire). `newsletter-draft.yml` stays read-only: `contents: read`, SHA-pinned actions, `persist-credentials: false`, no secrets (`scripts/newsletter/workflow.test.mjs` enforces it). Pipeline detail (workflow hardening, fail-closed rules, live check) is in `scripts/newsletter/CLAUDE.md`.
