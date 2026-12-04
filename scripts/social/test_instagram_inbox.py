@@ -150,6 +150,12 @@ class PostRetryTests(unittest.TestCase):
 
 
 class DownloadTests(unittest.TestCase):
+    def test_ids_sharing_a_long_prefix_get_distinct_folders(self) -> None:
+        a, b = "a" * 100 + "1", "a" * 100 + "2"
+        self.assertNotEqual(mod.item_dir_name(a), mod.item_dir_name(b))
+        self.assertEqual(mod.item_dir_name(a), mod.item_dir_name(a))
+        self.assertNotIn("/", mod.item_dir_name("x/../y="))
+
     def test_partial_or_empty_files_are_not_treated_as_downloaded(self) -> None:
         with tempfile.TemporaryDirectory() as d:
             item_dir = Path(d)

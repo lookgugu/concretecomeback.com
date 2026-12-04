@@ -37,6 +37,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import hashlib
 import importlib.util
 import json
 import mimetypes
@@ -317,6 +318,12 @@ def cmd_whoami(_args: argparse.Namespace) -> int:
     return 0
 
 
+def item_dir_name(message_id: str) -> str:
+    """Readable prefix plus a hash of the full ID, so distinct IDs never share a folder."""
+    prefix = re.sub(r"[^A-Za-z0-9_-]", "_", message_id)[:40]
+    return f"{prefix}-{hashlib.sha256(message_id.encode('utf-8')).hexdigest()[:16]}"
+
+
 def needs_fetch(entry: dict | None) -> bool:
     """New messages, and staged ones whose media download failed, are (re)fetched.
     Posted, skipped and ignored items are final."""
@@ -340,7 +347,7 @@ def cmd_fetch(args: argparse.Namespace) -> int:
         if username_of(msg.get("from")) != username:
             state["items"][mid] = {"status": "ignored", "reason": "not from source account"}
             continue
-        item_dir = INBOX_DIR / re.sub(r"[^A-Za-z0-9_-]", "_", mid)[:80]
+        item_dir = INBOX_DIR / item_dir_name(mid)
         item_dir.mkdir(parents=True, exist_ok=True)
         (item_dir / "message.json").write_text(json.dumps(msg, indent=2) + "\n", encoding="utf-8")
         files, errors = [], []
