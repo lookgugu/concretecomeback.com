@@ -111,8 +111,8 @@ class PostRetryTests(unittest.TestCase):
         mod.REPO_ROOT, mod.STATE_FILE, mod.load_social_module, mod.upload_media = self.saved
         self.tmp.cleanup()
 
-    def post(self, platforms: str) -> int:
-        args = mod.argparse.Namespace(message_id="m1", caption_file=str(self.caption), platforms=platforms, dry_run=False)
+    def post(self, platforms: str, allow_partial: bool = False) -> int:
+        args = mod.argparse.Namespace(message_id="m1", caption_file=str(self.caption), platforms=platforms, dry_run=False, allow_partial=allow_partial)
         with contextlib.redirect_stdout(io.StringIO()):
             return mod.cmd_post(args)
 
@@ -147,6 +147,15 @@ class PostRetryTests(unittest.TestCase):
         self.assertEqual(self.post("instagram"), 0)
         self.assertEqual([c for c in self.fake.calls if c.startswith("create")], ["create:instagram"])
         self.assertEqual(self.item()["status"], "posted")
+
+    def test_item_with_failed_downloads_is_not_posted_without_override(self) -> None:
+        state = mod.load_state()
+        state["items"]["m1"]["errors"] = ["attachment: timed out"]
+        mod.save_state(state)
+        with self.assertRaises(SystemExit):
+            self.post("instagram")
+        self.assertEqual(self.fake.calls, [])
+        self.assertEqual(self.post("instagram", allow_partial=True), 0)
 
     def test_posted_item_can_go_to_another_platform_later(self) -> None:
         self.assertEqual(self.post("instagram"), 0)

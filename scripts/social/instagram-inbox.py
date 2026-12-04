@@ -464,6 +464,11 @@ def cmd_post(args: argparse.Namespace) -> int:
     files = [REPO_ROOT / f for f in item.get("files", [])]
     if not files:
         raise SystemExit(f"{args.message_id} has no media to post")
+    if item.get("errors") and not args.allow_partial:
+        raise SystemExit(
+            f"{args.message_id} is missing media ({'; '.join(item['errors'])}). "
+            "Run `fetch` to retry the download, or pass --allow-partial to post only what arrived."
+        )
     caption = Path(args.caption_file).read_text(encoding="utf-8").strip()
     if not caption:
         raise SystemExit("caption file is empty")
@@ -544,6 +549,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--caption-file", required=True)
     p.add_argument("--platforms", default="instagram")
     p.add_argument("--dry-run", action="store_true")
+    p.add_argument("--allow-partial", action="store_true", help="post even though some attachments failed to download")
     p.set_defaults(func=cmd_post)
     sub.add_parser("refresh-token").set_defaults(func=cmd_refresh_token)
     args = parser.parse_args(argv)
