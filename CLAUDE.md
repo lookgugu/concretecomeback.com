@@ -12,6 +12,7 @@ npm test           # node --test over the submit-function, form and newsletter u
 npx astro check    # TypeScript/Astro diagnostics
 npm run newsletter:draft -- --out <dir>   # weekly newsletter draft (live GETs; never sends)
 python3 scripts/social/post-blog-to-social.py --max-posts 1  # repurpose next unposted live blog post to Instagram & X via PostEverywhere
+python3 scripts/social/instagram-inbox.py fetch   # stage media DM'd to @concretecomeback by INSTAGRAM_SOURCE_USERNAME; `post <id> --caption-file f` reposts it (show the owner the caption first)
 ```
 
 `astro check` and `npm test` are deliberately not part of `npm run build` — CI runs them as separate steps. To run a single test file: `node --test src/scripts/submit-form.test.js`. There is no linter.
