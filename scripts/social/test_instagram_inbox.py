@@ -148,8 +148,52 @@ class PostRetryTests(unittest.TestCase):
         self.assertEqual([c for c in self.fake.calls if c.startswith("create")], ["create:instagram"])
         self.assertEqual(self.item()["status"], "posted")
 
+    def test_posted_item_can_go_to_another_platform_later(self) -> None:
+        self.assertEqual(self.post("instagram"), 0)
+        self.assertEqual(self.post("x"), 0)
+        platforms = self.item()["posted"]["platforms"]
+        self.assertEqual({k: v["state"] for k, v in platforms.items()}, {"instagram": "published", "x": "published"})
+        with self.assertRaises(SystemExit):
+            self.post("instagram,x")
+        self.assertEqual([c for c in self.fake.calls if c.startswith("create")], ["create:instagram", "create:x"])
+
+    def test_retrying_only_the_successful_platform_does_not_hide_the_failed_one(self) -> None:
+        self.fake.create_fails = {"x"}
+        self.assertEqual(self.post("instagram,x"), 1)
+        with self.assertRaises(SystemExit):
+            self.post("instagram")
+        self.fake.create_fails = set()
+        self.assertEqual(self.post("x"), 0)
+        self.assertEqual(self.item()["posted"]["platforms"]["x"]["state"], "published")
+
 
 class DownloadTests(unittest.TestCase):
+    def test_short_read_against_content_length_is_rejected(self) -> None:
+        class ShortResp:
+            headers = {"Content-Type": "image/jpeg", "Content-Length": "1000"}
+
+            def __init__(self) -> None:
+                self.chunks = [b"1234567"]
+
+            def read(self, n):
+                return self.chunks.pop() if self.chunks else b""
+
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *a):
+                return False
+
+        saved = mod.urllib.request.urlopen
+        mod.urllib.request.urlopen = lambda *a, **k: ShortResp()
+        try:
+            with tempfile.TemporaryDirectory() as d:
+                with self.assertRaises(RuntimeError):
+                    mod.download("https://cdn/x.jpg", Path(d) / "media-1")
+                self.assertEqual(list(Path(d).iterdir()), [])
+        finally:
+            mod.urllib.request.urlopen = saved
+
     def test_ids_sharing_a_long_prefix_get_distinct_folders(self) -> None:
         a, b = "a" * 100 + "1", "a" * 100 + "2"
         self.assertNotEqual(mod.item_dir_name(a), mod.item_dir_name(b))

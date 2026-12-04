@@ -295,6 +295,9 @@ def download(url: str, dest_stem: Path) -> Path:
                     f.write(chunk)
             if size == 0:
                 raise RuntimeError("empty download")
+            expected = (resp.headers.get("Content-Length") or "").strip()
+            if expected.isdigit() and int(expected) != size:
+                raise RuntimeError(f"truncated download: got {size} of {expected} bytes")
             part.replace(dest)
         except BaseException:
             part.unlink(missing_ok=True)
@@ -458,8 +461,6 @@ def cmd_post(args: argparse.Namespace) -> int:
     item = state["items"].get(args.message_id)
     if not item:
         raise SystemExit(f"unknown item {args.message_id}; run `fetch` first")
-    if item.get("status") == "posted" and not args.dry_run:
-        raise SystemExit(f"{args.message_id} was already posted: {item.get('posted')}")
     files = [REPO_ROOT / f for f in item.get("files", [])]
     if not files:
         raise SystemExit(f"{args.message_id} has no media to post")
@@ -470,9 +471,11 @@ def cmd_post(args: argparse.Namespace) -> int:
     if "x" in platforms and len(caption) > 280:
         raise SystemExit(f"caption is {len(caption)} chars; X allows 280")
 
+    prior = (item.get("posted") or {}).get("platforms", {}) if not args.dry_run else {}
+    if all(prior.get(p, {}).get("state", "created") == "published" and p in prior for p in platforms):
+        raise SystemExit(f"{args.message_id} is already published on {', '.join(platforms)}: {prior}")
     social = load_social_module()
     social.require_accounts(platforms, args.dry_run)
-    prior = (item.get("posted") or {}).get("platforms", {}) if not args.dry_run else {}
     results = {k: dict(v) for k, v in prior.items()}
     media_ids: list[str] | None = None
     for platform in platforms:
@@ -500,6 +503,8 @@ def cmd_post(args: argparse.Namespace) -> int:
         record_posted(state, item, results, caption, args.dry_run)
     ok = all(results.get(p, {}).get("state") == "published" for p in platforms)
     if ok and not args.dry_run:
+        # "posted" only takes the item out of the review queue; adding another
+        # platform later is still allowed and is decided per platform above.
         item["status"] = "posted"
         save_state(state)
     print(json.dumps({"dry_run": args.dry_run, "message_id": args.message_id, "complete": ok, "results": results}, indent=2))
