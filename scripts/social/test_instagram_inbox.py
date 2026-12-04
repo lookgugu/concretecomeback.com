@@ -61,57 +61,133 @@ class FetchRetryTests(unittest.TestCase):
         self.assertFalse(mod.needs_fetch({"status": "staged", "errors": ["x"], "posted": {"platforms": {"instagram": {}}}}))
 
 
-class PartialPostTests(unittest.TestCase):
-    def test_failure_on_second_platform_keeps_first_and_retry_skips_it(self) -> None:
-        calls: list[str] = []
+class FakeSocial:
+    """PostEverywhere stand-in: per-platform create/poll outcomes are scripted."""
 
-        class FakeSocial:
-            fail_x = True
+    def __init__(self) -> None:
+        self.calls: list[str] = []
+        self.create_fails: set[str] = set()
+        self.poll_outcome: dict[str, str] = {}  # post_id -> published | failed | pending
+        self.n = 0
 
-            def require_accounts(self, platforms, dry_run):
-                return {}
+    def require_accounts(self, platforms, dry_run):
+        return {}
 
-            def create_platform_post(self, platform, caption, ids, dry_run):
-                calls.append(platform)
-                if platform == "x" and self.fail_x:
-                    raise RuntimeError("X down")
-                return f"pe-{platform}", {}
+    def create_platform_post(self, platform, caption, ids, dry_run):
+        self.calls.append(f"create:{platform}")
+        if platform in self.create_fails:
+            raise RuntimeError("POST /posts failed: HTTP 500")
+        self.n += 1
+        return f"pe-{platform}-{self.n}", {}
 
-            def poll_post_results(self, post_id, dry_run):
-                return {}
+    def poll_post_results(self, post_id, dry_run):
+        self.calls.append(f"poll:{post_id}")
+        outcome = self.poll_outcome.get(post_id, "published")
+        if outcome == "failed":
+            raise RuntimeError(f"Post {post_id} failed on destination: rejected")
+        if outcome == "pending":
+            raise RuntimeError(f"Post {post_id} did not reach published state after 8 attempts: {{}}")
+        return {}
 
-            def extract_platform_post_id(self, platform, created, polled):
-                return f"native-{platform}"
+    def extract_platform_post_id(self, platform, created, polled):
+        return f"native-{platform}"
 
-        fake = FakeSocial()
+
+class PostRetryTests(unittest.TestCase):
+    def setUp(self) -> None:
+        self.tmp = tempfile.TemporaryDirectory()
+        root = Path(self.tmp.name)
+        (root / "m.jpg").write_bytes(b"x")
+        self.caption = root / "c.txt"
+        self.caption.write_text("Caption", encoding="utf-8")
+        self.fake = FakeSocial()
+        self.saved = (mod.REPO_ROOT, mod.STATE_FILE, mod.load_social_module, mod.upload_media)
+        mod.REPO_ROOT, mod.STATE_FILE = root, root / "state.json"
+        mod.load_social_module = lambda: self.fake
+        mod.upload_media = lambda social, f, dry_run: "media-1"
+        mod.save_state({"items": {"m1": {"status": "staged", "files": ["m.jpg"]}}})
+
+    def tearDown(self) -> None:
+        mod.REPO_ROOT, mod.STATE_FILE, mod.load_social_module, mod.upload_media = self.saved
+        self.tmp.cleanup()
+
+    def post(self, platforms: str) -> int:
+        args = mod.argparse.Namespace(message_id="m1", caption_file=str(self.caption), platforms=platforms, dry_run=False)
+        with contextlib.redirect_stdout(io.StringIO()):
+            return mod.cmd_post(args)
+
+    def item(self) -> dict:
+        return mod.load_state()["items"]["m1"]
+
+    def test_second_platform_create_failure_keeps_first_and_retry_skips_it(self) -> None:
+        self.fake.create_fails = {"x"}
+        self.assertEqual(self.post("instagram,x"), 1)
+        self.assertEqual(self.item()["status"], "staged")
+        self.assertEqual(self.item()["posted"]["platforms"]["instagram"]["state"], "published")
+        self.fake.create_fails = set()
+        self.assertEqual(self.post("instagram,x"), 0)
+        self.assertEqual([c for c in self.fake.calls if c.startswith("create")], ["create:instagram", "create:x", "create:x"])
+        self.assertEqual(self.item()["status"], "posted")
+
+    def test_rejected_publication_is_not_counted_as_posted_and_is_recreated(self) -> None:
+        self.fake.poll_outcome = {"pe-instagram-1": "failed"}
+        self.assertEqual(self.post("instagram"), 1)
+        self.assertEqual(self.item()["posted"]["platforms"]["instagram"]["state"], "failed")
+        self.assertEqual(self.item()["status"], "staged")
+        self.assertEqual(self.post("instagram"), 0)
+        self.assertEqual(self.item()["posted"]["platforms"]["instagram"]["post_id"], "pe-instagram-2")
+        self.assertEqual(self.item()["status"], "posted")
+
+    def test_still_pending_post_is_reconciled_not_duplicated(self) -> None:
+        self.fake.poll_outcome = {"pe-instagram-1": "pending"}
+        self.assertEqual(self.post("instagram"), 1)
+        self.assertEqual(self.item()["posted"]["platforms"]["instagram"]["state"], "created")
+        self.assertEqual(self.post("instagram"), 1)  # still pending: no new post
+        self.fake.poll_outcome = {}
+        self.assertEqual(self.post("instagram"), 0)
+        self.assertEqual([c for c in self.fake.calls if c.startswith("create")], ["create:instagram"])
+        self.assertEqual(self.item()["status"], "posted")
+
+
+class DownloadTests(unittest.TestCase):
+    def test_partial_or_empty_files_are_not_treated_as_downloaded(self) -> None:
         with tempfile.TemporaryDirectory() as d:
-            root = Path(d)
-            media = root / "m.jpg"
-            media.write_bytes(b"x")
-            caption = root / "c.txt"
-            caption.write_text("Caption", encoding="utf-8")
-            saved = (mod.REPO_ROOT, mod.STATE_FILE, mod.load_social_module, mod.upload_media)
-            mod.REPO_ROOT, mod.STATE_FILE = root, root / "state.json"
-            mod.load_social_module = lambda: fake
-            mod.upload_media = lambda social, f, dry_run: "media-1"
-            try:
-                mod.save_state({"items": {"m1": {"status": "staged", "files": ["m.jpg"]}}})
-                args = mod.argparse.Namespace(message_id="m1", caption_file=str(caption), platforms="instagram,x", dry_run=False)
-                with self.assertRaises(RuntimeError):
-                    mod.cmd_post(args)
-                item = mod.load_state()["items"]["m1"]
-                self.assertEqual(item["status"], "staged")
-                self.assertIn("instagram", item["posted"]["platforms"])
+            item_dir = Path(d)
+            (item_dir / "media-1.jpg.part").write_bytes(b"half")
+            (item_dir / "media-2.jpg").write_bytes(b"")
+            (item_dir / "media-3.jpg").write_bytes(b"ok")
+            self.assertIsNone(mod.completed_download(item_dir, 1))
+            self.assertIsNone(mod.completed_download(item_dir, 2))
+            self.assertEqual(mod.completed_download(item_dir, 3), item_dir / "media-3.jpg")
 
-                fake.fail_x = False
-                with contextlib.redirect_stdout(io.StringIO()):
-                    mod.cmd_post(args)
-                item = mod.load_state()["items"]["m1"]
-                self.assertEqual(calls, ["instagram", "x", "x"])
-                self.assertEqual(item["status"], "posted")
-                self.assertEqual(item["posted"]["platforms"]["x"]["platform_post_id"], "native-x")
-            finally:
-                mod.REPO_ROOT, mod.STATE_FILE, mod.load_social_module, mod.upload_media = saved
+    def test_interrupted_download_leaves_no_file_behind(self) -> None:
+        class BrokenResp:
+            headers = {"Content-Type": "image/jpeg"}
+
+            def __init__(self) -> None:
+                self.sent = False
+
+            def read(self, n):
+                if not self.sent:
+                    self.sent = True
+                    return b"partial"
+                raise TimeoutError("read timed out")
+
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *a):
+                return False
+
+        saved = mod.urllib.request.urlopen
+        mod.urllib.request.urlopen = lambda *a, **k: BrokenResp()
+        try:
+            with tempfile.TemporaryDirectory() as d:
+                with self.assertRaises(TimeoutError):
+                    mod.download("https://cdn/x.jpg", Path(d) / "media-1")
+                self.assertEqual(list(Path(d).iterdir()), [])
+        finally:
+            mod.urllib.request.urlopen = saved
 
 
 class EnvFileTests(unittest.TestCase):

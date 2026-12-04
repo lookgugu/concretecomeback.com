@@ -276,21 +276,36 @@ EXT_BY_TYPE = {"image/jpeg": ".jpg", "image/png": ".png", "image/webp": ".webp",
 
 
 def download(url: str, dest_stem: Path) -> Path:
+    """Download to a .part file and rename only when complete, so an interrupted
+    download never leaves a media-N file that a later fetch mistakes for success."""
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, context=CTX, timeout=180) as resp:
         ctype = (resp.headers.get("Content-Type") or "").split(";")[0].strip().lower()
         ext = EXT_BY_TYPE.get(ctype) or mimetypes.guess_extension(ctype) or Path(urllib.parse.urlparse(url).path).suffix or ".bin"
         dest = dest_stem.with_suffix(ext)
-        size = 0
-        with dest.open("wb") as f:
-            while chunk := resp.read(1 << 20):
-                size += len(chunk)
-                if size > MAX_MEDIA_BYTES:
-                    f.close()
-                    dest.unlink(missing_ok=True)
-                    raise RuntimeError(f"media larger than {MAX_MEDIA_BYTES} bytes")
-                f.write(chunk)
+        part = dest.with_name(dest.name + ".part")
+        try:
+            size = 0
+            with part.open("wb") as f:
+                while chunk := resp.read(1 << 20):
+                    size += len(chunk)
+                    if size > MAX_MEDIA_BYTES:
+                        raise RuntimeError(f"media larger than {MAX_MEDIA_BYTES} bytes")
+                    f.write(chunk)
+            if size == 0:
+                raise RuntimeError("empty download")
+            part.replace(dest)
+        except BaseException:
+            part.unlink(missing_ok=True)
+            raise
     return dest
+
+
+def completed_download(item_dir: Path, index: int) -> Path | None:
+    for path in sorted(item_dir.glob(f"media-{index}.*")):
+        if path.suffix != ".part" and path.stat().st_size > 0:
+            return path
+    return None
 
 
 # ---------------------------------------------------------------- commands
@@ -330,9 +345,9 @@ def cmd_fetch(args: argparse.Namespace) -> int:
         (item_dir / "message.json").write_text(json.dumps(msg, indent=2) + "\n", encoding="utf-8")
         files, errors = [], []
         for i, m in enumerate(media_urls(msg), 1):
-            existing = sorted(item_dir.glob(f"media-{i}.*"))
+            existing = completed_download(item_dir, i)
             if existing:  # downloaded on an earlier run; only failures are retried
-                files.append(str(existing[0].relative_to(REPO_ROOT)))
+                files.append(str(existing.relative_to(REPO_ROOT)))
                 continue
             try:
                 files.append(str(download(m["url"], item_dir / f"media-{i}").relative_to(REPO_ROOT)))
@@ -413,6 +428,24 @@ def record_posted(state: dict, item: dict, results: dict, caption: str, dry_run:
     save_state(state)
 
 
+def settle(social, platform: str, rec: dict, created: dict, dry_run: bool) -> None:
+    """Poll a created post and set rec["state"]: published, failed, or (still) created."""
+    try:
+        polled = social.poll_post_results(rec["post_id"], dry_run)
+    except RuntimeError as exc:
+        if "did not reach published state" in str(exc):
+            rec["state"] = "created"  # still pending: never create a second post for it
+            rec["note"] = "still publishing; re-run post later to reconcile"
+        else:
+            rec["state"] = "failed"
+            rec["error"] = str(exc)[:500]
+        return
+    rec["state"] = "published"
+    rec["platform_post_id"] = social.extract_platform_post_id(platform, created, polled)
+    rec.pop("note", None)
+    rec.pop("error", None)
+
+
 def cmd_post(args: argparse.Namespace) -> int:
     state = load_state()
     item = state["items"].get(args.message_id)
@@ -432,27 +465,38 @@ def cmd_post(args: argparse.Namespace) -> int:
 
     social = load_social_module()
     social.require_accounts(platforms, args.dry_run)
-    done = (item.get("posted") or {}).get("platforms", {}) if not args.dry_run else {}
-    todo = [p for p in platforms if p not in done]
-    if not todo:
-        raise SystemExit(f"{args.message_id} is already on {', '.join(platforms)}: {done}")
-    media_ids = [upload_media(social, f, args.dry_run) for f in files[:10]]
-    results = dict(done)
-    for platform in todo:
+    prior = (item.get("posted") or {}).get("platforms", {}) if not args.dry_run else {}
+    results = {k: dict(v) for k, v in prior.items()}
+    media_ids: list[str] | None = None
+    for platform in platforms:
+        rec = results.get(platform)
+        if rec and rec.get("state", "created") == "created":
+            # A post from an earlier run: find out what happened before creating another.
+            settle(social, platform, rec, {}, args.dry_run)
+            record_posted(state, item, results, caption, args.dry_run)
+        if rec and rec.get("state") in ("published", "created"):
+            continue
+        if media_ids is None:
+            media_ids = [upload_media(social, f, args.dry_run) for f in files[:10]]
         ids = media_ids[:4] if platform == "x" else media_ids
-        post_id, created = social.create_platform_post(platform, caption, ids, args.dry_run)
-        # Record the post the moment it exists, so a later failure (polling, or the
-        # next platform) can never lead a retry to publish it twice.
-        results[platform] = {"post_id": post_id, "platform_post_id": ""}
+        try:
+            post_id, created = social.create_platform_post(platform, caption, ids, args.dry_run)
+        except RuntimeError as exc:  # nothing was created, so a retry may create it
+            results[platform] = {"state": "failed", "error": str(exc)[:500]}
+            record_posted(state, item, results, caption, args.dry_run)
+            continue
+        # Record the post the moment it exists, so a crash or failure later in this
+        # run can never lead a retry to publish it twice.
+        rec = results[platform] = {"post_id": post_id, "platform_post_id": "", "state": "created"}
         record_posted(state, item, results, caption, args.dry_run)
-        polled = social.poll_post_results(post_id, args.dry_run)
-        results[platform]["platform_post_id"] = social.extract_platform_post_id(platform, created, polled)
+        settle(social, platform, rec, created, args.dry_run)
         record_posted(state, item, results, caption, args.dry_run)
-    if not args.dry_run and all(p in results for p in platforms):
+    ok = all(results.get(p, {}).get("state") == "published" for p in platforms)
+    if ok and not args.dry_run:
         item["status"] = "posted"
         save_state(state)
-    print(json.dumps({"dry_run": args.dry_run, "message_id": args.message_id, "results": results}, indent=2))
-    return 0
+    print(json.dumps({"dry_run": args.dry_run, "message_id": args.message_id, "complete": ok, "results": results}, indent=2))
+    return 0 if ok else 1
 
 
 def cmd_refresh_token(_args: argparse.Namespace) -> int:
