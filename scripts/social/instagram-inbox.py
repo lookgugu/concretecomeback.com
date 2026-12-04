@@ -302,6 +302,14 @@ def cmd_whoami(_args: argparse.Namespace) -> int:
     return 0
 
 
+def needs_fetch(entry: dict | None) -> bool:
+    """New messages, and staged ones whose media download failed, are (re)fetched.
+    Posted, skipped and ignored items are final."""
+    if entry is None:
+        return True
+    return entry.get("status") in ("staged", "no_media") and bool(entry.get("errors")) and not entry.get("posted")
+
+
 def cmd_fetch(args: argparse.Namespace) -> int:
     username = require_env("INSTAGRAM_SOURCE_USERNAME").lstrip("@").lower()
     state = load_state()
@@ -311,7 +319,7 @@ def cmd_fetch(args: argparse.Namespace) -> int:
     staged = []
     for stub in msgs[:20]:
         mid = stub.get("id")
-        if not mid or mid in state["items"]:
+        if not mid or not needs_fetch(state["items"].get(mid)):
             continue
         msg = get_message(mid)
         if username_of(msg.get("from")) != username:
@@ -322,9 +330,13 @@ def cmd_fetch(args: argparse.Namespace) -> int:
         (item_dir / "message.json").write_text(json.dumps(msg, indent=2) + "\n", encoding="utf-8")
         files, errors = [], []
         for i, m in enumerate(media_urls(msg), 1):
+            existing = sorted(item_dir.glob(f"media-{i}.*"))
+            if existing:  # downloaded on an earlier run; only failures are retried
+                files.append(str(existing[0].relative_to(REPO_ROOT)))
+                continue
             try:
                 files.append(str(download(m["url"], item_dir / f"media-{i}").relative_to(REPO_ROOT)))
-            except Exception as exc:  # keep going; the item is still worth seeing
+            except Exception as exc:  # keep going; the next fetch retries it
                 errors.append(f"{m['source']}: {exc}")
         entry = {
             "status": "staged" if files else "no_media",
@@ -394,6 +406,13 @@ def upload_media(social, path: Path, dry_run: bool) -> str:
     return d["media_id"]
 
 
+def record_posted(state: dict, item: dict, results: dict, caption: str, dry_run: bool) -> None:
+    if dry_run:
+        return
+    item["posted"] = {"at": datetime.now(timezone.utc).isoformat(), "platforms": results, "caption": caption}
+    save_state(state)
+
+
 def cmd_post(args: argparse.Namespace) -> int:
     state = load_state()
     item = state["items"].get(args.message_id)
@@ -413,16 +432,24 @@ def cmd_post(args: argparse.Namespace) -> int:
 
     social = load_social_module()
     social.require_accounts(platforms, args.dry_run)
+    done = (item.get("posted") or {}).get("platforms", {}) if not args.dry_run else {}
+    todo = [p for p in platforms if p not in done]
+    if not todo:
+        raise SystemExit(f"{args.message_id} is already on {', '.join(platforms)}: {done}")
     media_ids = [upload_media(social, f, args.dry_run) for f in files[:10]]
-    results = {}
-    for platform in platforms:
+    results = dict(done)
+    for platform in todo:
         ids = media_ids[:4] if platform == "x" else media_ids
         post_id, created = social.create_platform_post(platform, caption, ids, args.dry_run)
+        # Record the post the moment it exists, so a later failure (polling, or the
+        # next platform) can never lead a retry to publish it twice.
+        results[platform] = {"post_id": post_id, "platform_post_id": ""}
+        record_posted(state, item, results, caption, args.dry_run)
         polled = social.poll_post_results(post_id, args.dry_run)
-        results[platform] = {"post_id": post_id, "platform_post_id": social.extract_platform_post_id(platform, created, polled)}
-    if not args.dry_run:
+        results[platform]["platform_post_id"] = social.extract_platform_post_id(platform, created, polled)
+        record_posted(state, item, results, caption, args.dry_run)
+    if not args.dry_run and all(p in results for p in platforms):
         item["status"] = "posted"
-        item["posted"] = {"at": datetime.now(timezone.utc).isoformat(), "platforms": results, "caption": caption}
         save_state(state)
     print(json.dumps({"dry_run": args.dry_run, "message_id": args.message_id, "results": results}, indent=2))
     return 0

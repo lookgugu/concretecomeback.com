@@ -3,7 +3,9 @@
 
 from __future__ import annotations
 
+import contextlib
 import importlib.util
+import io
 import tempfile
 import unittest
 from pathlib import Path
@@ -45,6 +47,71 @@ class ConversationMatchTests(unittest.TestCase):
 
     def test_missing_participants_is_unknown_not_false(self) -> None:
         self.assertIsNone(mod.conversation_has_user({"id": "1"}, "x"))
+
+
+class FetchRetryTests(unittest.TestCase):
+    def test_only_new_or_failed_downloads_are_refetched(self) -> None:
+        self.assertTrue(mod.needs_fetch(None))
+        self.assertTrue(mod.needs_fetch({"status": "staged", "errors": ["image: timeout"]}))
+        self.assertTrue(mod.needs_fetch({"status": "no_media", "errors": ["image: timeout"]}))
+        self.assertFalse(mod.needs_fetch({"status": "staged", "errors": []}))
+        self.assertFalse(mod.needs_fetch({"status": "no_media", "errors": []}))
+        self.assertFalse(mod.needs_fetch({"status": "skipped", "errors": ["x"]}))
+        self.assertFalse(mod.needs_fetch({"status": "ignored"}))
+        self.assertFalse(mod.needs_fetch({"status": "staged", "errors": ["x"], "posted": {"platforms": {"instagram": {}}}}))
+
+
+class PartialPostTests(unittest.TestCase):
+    def test_failure_on_second_platform_keeps_first_and_retry_skips_it(self) -> None:
+        calls: list[str] = []
+
+        class FakeSocial:
+            fail_x = True
+
+            def require_accounts(self, platforms, dry_run):
+                return {}
+
+            def create_platform_post(self, platform, caption, ids, dry_run):
+                calls.append(platform)
+                if platform == "x" and self.fail_x:
+                    raise RuntimeError("X down")
+                return f"pe-{platform}", {}
+
+            def poll_post_results(self, post_id, dry_run):
+                return {}
+
+            def extract_platform_post_id(self, platform, created, polled):
+                return f"native-{platform}"
+
+        fake = FakeSocial()
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            media = root / "m.jpg"
+            media.write_bytes(b"x")
+            caption = root / "c.txt"
+            caption.write_text("Caption", encoding="utf-8")
+            saved = (mod.REPO_ROOT, mod.STATE_FILE, mod.load_social_module, mod.upload_media)
+            mod.REPO_ROOT, mod.STATE_FILE = root, root / "state.json"
+            mod.load_social_module = lambda: fake
+            mod.upload_media = lambda social, f, dry_run: "media-1"
+            try:
+                mod.save_state({"items": {"m1": {"status": "staged", "files": ["m.jpg"]}}})
+                args = mod.argparse.Namespace(message_id="m1", caption_file=str(caption), platforms="instagram,x", dry_run=False)
+                with self.assertRaises(RuntimeError):
+                    mod.cmd_post(args)
+                item = mod.load_state()["items"]["m1"]
+                self.assertEqual(item["status"], "staged")
+                self.assertIn("instagram", item["posted"]["platforms"])
+
+                fake.fail_x = False
+                with contextlib.redirect_stdout(io.StringIO()):
+                    mod.cmd_post(args)
+                item = mod.load_state()["items"]["m1"]
+                self.assertEqual(calls, ["instagram", "x", "x"])
+                self.assertEqual(item["status"], "posted")
+                self.assertEqual(item["posted"]["platforms"]["x"]["platform_post_id"], "native-x")
+            finally:
+                mod.REPO_ROOT, mod.STATE_FILE, mod.load_social_module, mod.upload_media = saved
 
 
 class EnvFileTests(unittest.TestCase):
