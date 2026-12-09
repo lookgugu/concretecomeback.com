@@ -20,4 +20,4 @@ lastVerified: 2026-09-30
 tags: ["lit", "free", "diy"]
 ---
 
-Often referred to as a "skate garden", this 14,000-square-foot park was built on a previously vacant lot. The space is lined with local artwork and features practical elements for all levels. With lighting and late operating hours, it's an ideal choice for older skaters fitting a ride into their busy week.
+Often referred to as a "skate garden", this 14,000-square-foot park was built on a previously vacant lot. The space is lined with local artwork and features practical elements for all levels. With lighting and late operating hours, it's an ideal choice for older skaters fitting a ride into their busy week. West across the Missouri River in St. Charles County, you can also catch monthly 21+ morning sessions, a lit asphalt pump track, and Missouri's largest concrete skatepark at [Kinetic Park](/directory/parks/us/kinetic-park-dardenne-prairie-mo) in Dardenne Prairie.

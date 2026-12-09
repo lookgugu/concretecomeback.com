@@ -144,6 +144,11 @@
     "lng": -106.6608,
     "source": "Saskatoon, Saskatchewan, Canada"
   },
+  "UK||bristol": {
+    "lat": 51.443,
+    "lng": -2.5817,
+    "source": "City of Bristol, West of England, England, United Kingdom"
+  },
   "UK|derbyshire|derby": {
     "lat": 52.9233,
     "lng": -1.4765,
@@ -165,7 +170,7 @@
     "source": "London Borough of Havering, Greater London, England, United Kingdom"
   },
   "UK|england|haywards heath": {
-    "lat": 51.0,
+    "lat": 51,
     "lng": -0.105,
     "source": "Haywards Heath, Mid Sussex, West Sussex, England, United Kingdom"
   },
@@ -239,11 +244,6 @@
     "lng": -3.9459,
     "source": "Swansea, Cymru / Wales, SA1 3BN, United Kingdom"
   },
-  "UK||bristol": {
-    "lat": 51.443,
-    "lng": -2.5817,
-    "source": "City of Bristol, West of England, England, United Kingdom"
-  },
   "US|alabama|alabaster": {
     "lat": 33.2443,
     "lng": -86.8164,
@@ -288,6 +288,11 @@
     "lat": 33.3062,
     "lng": -111.8412,
     "source": "Chandler, Maricopa County, Arizona, United States"
+  },
+  "US|arizona|gilbert": {
+    "lat": 33.3528,
+    "lng": -111.789,
+    "source": "Gilbert, Maricopa County, Arizona, United States"
   },
   "US|arizona|mesa": {
     "lat": 33.4151,
@@ -443,6 +448,11 @@
     "lat": 28.5421,
     "lng": -81.379,
     "source": "Orlando, Orange County, Florida, United States"
+  },
+  "US|florida|pensacola": {
+    "lat": 30.4213,
+    "lng": -87.2169,
+    "source": "Pensacola, Escambia County, Florida, United States"
   },
   "US|florida|st. petersburg": {
     "lat": 27.7712,
@@ -764,6 +774,11 @@
     "lng": -92.3337,
     "source": "Columbia, Columbia Township, Boone County, Missouri, United States"
   },
+  "US|missouri|dardenne prairie": {
+    "lat": 38.7695,
+    "lng": -90.729,
+    "source": "Dardenne Prairie, Saint Charles County, Missouri, United States"
+  },
   "US|missouri|kansas city": {
     "lat": 39.1001,
     "lng": -94.5781,
@@ -904,6 +919,11 @@
     "lng": -73.8283,
     "source": "Queens, Queens County, New York, United States"
   },
+  "US|new york|rochester": {
+    "lat": 43.1573,
+    "lng": -77.6152,
+    "source": "City of Rochester, Monroe County, New York, United States"
+  },
   "US|north carolina|apex": {
     "lat": 35.7325,
     "lng": -78.8506,
@@ -918,6 +938,11 @@
     "lat": 35.7874,
     "lng": -78.7812,
     "source": "Cary, Wake County, North Carolina, United States"
+  },
+  "US|north carolina|charlotte": {
+    "lat": 35.2272,
+    "lng": -80.8431,
+    "source": "Charlotte, Mecklenburg County, North Carolina, United States"
   },
   "US|north carolina|mooresville": {
     "lat": 35.5849,
@@ -1104,6 +1129,11 @@
     "lng": -97.7437,
     "source": "Austin, Travis County, Texas, United States"
   },
+  "US|texas|dallas": {
+    "lat": 32.7763,
+    "lng": -96.7969,
+    "source": "Dallas, Dallas County, Texas, United States"
+  },
   "US|texas|grand prairie": {
     "lat": 32.746,
     "lng": -96.9978,
@@ -1184,6 +1214,11 @@
     "lng": -78.4767,
     "source": "Charlottesville, Virginia, United States"
   },
+  "US|virginia|leesburg": {
+    "lat": 39.1155,
+    "lng": -77.5646,
+    "source": "Leesburg, Loudoun County, Virginia, United States"
+  },
   "US|virginia|virginia beach": {
     "lat": 36.8497,
     "lng": -75.9761,
@@ -1198,6 +1233,11 @@
     "lat": 48.1181,
     "lng": -123.4307,
     "source": "Port Angeles, Clallam County, Washington, 98362, United States"
+  },
+  "US|washington|redmond": {
+    "lat": 47.6694,
+    "lng": -122.1239,
+    "source": "Redmond, King County, Washington, 98052, United States"
   },
   "US|washington|seattle": {
     "lat": 47.6038,
@@ -1295,8 +1335,8 @@
     "source": "derived: mean of 19 listed UK cities"
   },
   "US": {
-    "lat": 39.2167,
-    "lng": -94.2233,
-    "source": "derived: mean of 204 listed US cities"
+    "lat": 39.1542,
+    "lng": -94.1804,
+    "source": "derived: mean of 212 listed US cities"
   }
 }
