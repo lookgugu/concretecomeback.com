@@ -21,4 +21,4 @@ tags: ["concrete", "free", "hampden"]
 ---
 Located in Hampden's Roosevelt Park, this volunteer-driven public facility features a world-class deep bowl and a sprawling street section with plenty of smooth concrete for carving and flatground practice.
 
-While peak afternoon hours can be hectic, older skaters frequently gather during quiet weekday or early weekend mornings. Additionally, local programs like Discovery Skate offer tailored lessons on-site, providing adult beginners with a structured path to get comfortable on their boards.
+While peak afternoon hours can be hectic, older skaters frequently gather during quiet weekday or early weekend mornings. Additionally, local programs like Discovery Skate offer tailored lessons on-site, providing older beginners with a structured path to get comfortable on their boards. For a larger concrete day trip up I-83 across the Pennsylvania line, pair a session here with [Reid Menzer Memorial Skatepark](/directory/parks/us/reid-menzer-memorial-skatepark-york-pa) in York.

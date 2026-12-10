@@ -454,6 +454,11 @@
     "lng": -87.2169,
     "source": "Pensacola, Escambia County, Florida, United States"
   },
+  "US|florida|sarasota": {
+    "lat": 27.3366,
+    "lng": -82.5309,
+    "source": "Sarasota, Sarasota County, Florida, United States"
+  },
   "US|florida|st. petersburg": {
     "lat": 27.7712,
     "lng": -82.634,
@@ -473,6 +478,11 @@
     "lat": 32.4611,
     "lng": -84.988,
     "source": "Columbus, Muscogee County, Georgia, United States"
+  },
+  "US|georgia|dacula": {
+    "lat": 33.9887,
+    "lng": -83.898,
+    "source": "Dacula, Gwinnett County, Georgia, United States"
   },
   "US|georgia|dunwoody": {
     "lat": 33.9464,
@@ -554,6 +564,11 @@
     "lng": -85.1386,
     "source": "Fort Wayne, Allen County, Indiana, United States"
   },
+  "US|indiana|greenwood": {
+    "lat": 39.6137,
+    "lng": -86.1095,
+    "source": "Greenwood, Johnson County, Indiana, 46143, United States"
+  },
   "US|indiana|indianapolis": {
     "lat": 39.7683,
     "lng": -86.1584,
@@ -593,6 +608,11 @@
     "lat": 38.9914,
     "lng": -94.6333,
     "source": "Prairie Village, Johnson County, Kansas, United States"
+  },
+  "US|kansas|topeka": {
+    "lat": 39.049,
+    "lng": -95.6776,
+    "source": "Topeka, Shawnee County, Kansas, United States"
   },
   "US|kansas|wichita": {
     "lat": 37.6922,
@@ -879,6 +899,11 @@
     "lng": -74.0475,
     "source": "Jersey City, Hudson County, New Jersey, United States"
   },
+  "US|new jersey|ocean city": {
+    "lat": 39.2789,
+    "lng": -74.5763,
+    "source": "Ocean City, Cape May County, New Jersey, United States"
+  },
   "US|new jersey|pennsauken": {
     "lat": 39.9562,
     "lng": -75.058,
@@ -1014,6 +1039,11 @@
     "lng": -121.3153,
     "source": "Bend, Deschutes County, Oregon, United States"
   },
+  "US|oregon|corvallis": {
+    "lat": 44.5646,
+    "lng": -123.262,
+    "source": "Corvallis, Benton County, Oregon, United States"
+  },
   "US|oregon|eugene": {
     "lat": 44.0505,
     "lng": -123.0951,
@@ -1053,6 +1083,11 @@
     "lat": 40.4237,
     "lng": -79.8828,
     "source": "Swissvale, Allegheny County, Pennsylvania, 15218, United States"
+  },
+  "US|pennsylvania|york": {
+    "lat": 39.9625,
+    "lng": -76.7277,
+    "source": "York, York County, Pennsylvania, 17401, United States"
   },
   "US|rhode island|newport": {
     "lat": 41.49,
@@ -1168,6 +1203,11 @@
     "lat": 40.7596,
     "lng": -111.8868,
     "source": "Salt Lake City, Salt Lake County, Utah, United States"
+  },
+  "US|utah|sandy": {
+    "lat": 40.571,
+    "lng": -111.8954,
+    "source": "Sandy, Salt Lake County, Utah, United States"
   },
   "US|utah|st. george": {
     "lat": 37.1099,
@@ -1335,8 +1375,8 @@
     "source": "derived: mean of 19 listed UK cities"
   },
   "US": {
-    "lat": 39.1542,
-    "lng": -94.1804,
-    "source": "derived: mean of 212 listed US cities"
+    "lat": 39.1131,
+    "lng": -94.1842,
+    "source": "derived: mean of 219 listed US cities"
   }
 }
