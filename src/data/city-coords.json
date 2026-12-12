@@ -399,6 +399,11 @@
     "lng": -105.077,
     "source": "Fort Collins, Larimer County, Colorado, United States"
   },
+  "US|colorado|parker": {
+    "lat": 39.5185,
+    "lng": -104.7613,
+    "source": "Parker, Douglas County, Colorado, 80134, United States"
+  },
   "US|connecticut|bristol": {
     "lat": 41.6712,
     "lng": -72.943,
@@ -544,6 +549,11 @@
     "lng": -88.7714,
     "source": "DeKalb County, Illinois, United States"
   },
+  "US|illinois|elk grove village": {
+    "lat": 42.0036,
+    "lng": -88.0038,
+    "source": "Elk Grove Village, Elk Grove Township, Cook County, Illinois, United States"
+  },
   "US|illinois|round lake": {
     "lat": 42.3534,
     "lng": -88.0934,
@@ -594,6 +604,11 @@
     "lng": -90.6648,
     "source": "Dubuque, Dubuque Township, Dubuque County, Iowa, United States"
   },
+  "US|iowa|muscatine": {
+    "lat": 41.4776,
+    "lng": -91.121,
+    "source": "Muscatine County, Iowa, United States"
+  },
   "US|kansas|lawrence": {
     "lat": 38.9719,
     "lng": -95.2359,
@@ -634,6 +649,11 @@
     "lng": -85.7594,
     "source": "Louisville, Jefferson County, Kentucky, United States"
   },
+  "US|kentucky|owensboro": {
+    "lat": 37.7742,
+    "lng": -87.1133,
+    "source": "Owensboro, Daviess County, Kentucky, United States"
+  },
   "US|kentucky|paducah": {
     "lat": 37.0834,
     "lng": -88.6,
@@ -658,6 +678,11 @@
     "lat": 29.9561,
     "lng": -90.0734,
     "source": "New Orleans, Orleans Parish, Louisiana, United States"
+  },
+  "US|louisiana|shreveport": {
+    "lat": 32.5135,
+    "lng": -93.7478,
+    "source": "Shreveport, Caddo Parish, Louisiana, United States"
   },
   "US|maine|bangor": {
     "lat": 44.8016,
@@ -1064,6 +1089,11 @@
     "lng": -122.6742,
     "source": "Portland, Multnomah County, Oregon, United States"
   },
+  "US|oregon|salem": {
+    "lat": 44.9392,
+    "lng": -123.0331,
+    "source": "Salem, Marion County, Oregon, United States"
+  },
   "US|pennsylvania|allentown": {
     "lat": 40.6023,
     "lng": -75.4716,
@@ -1259,6 +1289,11 @@
     "lng": -77.5646,
     "source": "Leesburg, Loudoun County, Virginia, United States"
   },
+  "US|virginia|roanoke": {
+    "lat": 37.271,
+    "lng": -79.9414,
+    "source": "Roanoke, Virginia, United States"
+  },
   "US|virginia|virginia beach": {
     "lat": 36.8497,
     "lng": -75.9761,
@@ -1375,8 +1410,8 @@
     "source": "derived: mean of 19 listed UK cities"
   },
   "US": {
-    "lat": 39.1131,
-    "lng": -94.1842,
-    "source": "derived: mean of 219 listed US cities"
+    "lat": 39.1207,
+    "lng": -94.2215,
+    "source": "derived: mean of 226 listed US cities"
   }
 }
