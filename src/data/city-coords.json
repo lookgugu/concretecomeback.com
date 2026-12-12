@@ -605,9 +605,9 @@
     "source": "Dubuque, Dubuque Township, Dubuque County, Iowa, United States"
   },
   "US|iowa|muscatine": {
-    "lat": 41.4776,
-    "lng": -91.121,
-    "source": "Muscatine County, Iowa, United States"
+    "lat": 41.4246,
+    "lng": -91.0437,
+    "source": "Muscatine, Fruitland Township, Muscatine County, Iowa, 52761, United States"
   },
   "US|kansas|lawrence": {
     "lat": 38.9719,
@@ -1410,8 +1410,8 @@
     "source": "derived: mean of 19 listed UK cities"
   },
   "US": {
-    "lat": 39.1207,
-    "lng": -94.2215,
+    "lat": 39.1204,
+    "lng": -94.2212,
     "source": "derived: mean of 226 listed US cities"
   }
 }
