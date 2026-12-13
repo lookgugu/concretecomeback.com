@@ -2,7 +2,7 @@
 # Generated for LLM and AI agent ingestion
 # Source: https://concretecomeback.com
 # llms.txt: https://concretecomeback.com/llms.txt
-# Date: 2026-12-13T01:19:10.239Z
+# Date: 2026-12-13T15:18:13.065Z
 #
 # This file contains all blog posts and directory listings in plain text.
 # Use /llms.txt for a concise summary. Use this file for complete content.
@@ -3349,7 +3349,7 @@ None of the examples above started as an organization. The Brooklyn group grew o
 
 
 ### How to Start Skateboarding in Your 60s: A Practical Guide for Retirees
-How retirees and beginners in their 60s can start skateboarding safely: flatground progression, bone-density checks, balance prep, and protective gear.
+Skateboarding tips for seniors and retirees starting in their 60s: flatground progression, bone-density checks, balance prep, and protective gear.
 
 Yes, you can start or return to skateboarding in your 60s, provided you match the progression and setup to a sixty-something body instead of copying a twenty-year-old's street routine. For most retirees and beginners over 60, a safe start centers on four adjustments: getting a physician's clearance if you manage bone-density loss or joint replacements, building single-leg balance off the board alongside your first flatground sessions, riding a wide deck (8.5 to 9.25 inches) with soft 78A to 87A cruiser wheels in full protective gear, and spending your first four to eight weeks mastering pushing, carving, and controlled foot-braking on smooth, level pavement.
 
@@ -3746,7 +3746,7 @@ Most of what this site writes about is coming *back* to skateboarding — pickin
 
 Urbizu took up skateboarding at 70, in retirement, partly because it was cheaper than the snow sports he'd loved for years. At 88 he was still rolling around a concrete skatepark in Bilbao, in northern Spain, and in 2025 clips of him skating went viral well beyond the skateboarding world — the kind of story that reaches people who've never thought about a skatepark in their life.
 
-If you've been telling yourself you're "too old to start," Urbizu isn't a novelty account. He's a genuinely useful case study in what starting from zero, decades later than usual, actually looks like when it's done carefully.
+If you've been telling yourself you're "too old to start," Urbizu isn't a novelty account. He's a genuinely useful case study in what starting from zero, decades later than usual, actually looks like when it's done carefully. For a plan aimed at people starting late, see [how to start skateboarding in your 60s](/blog/how-to-start-skateboarding-in-your-60s/).
 
 ## He didn't skip the boring part
 
@@ -4070,7 +4070,7 @@ A 15-year-old has fast reflexes, a body that heals in days, and effectively no f
 
 His very first ride ended in a fall that hurt his wrist, and he drew the obvious conclusion. By his own account he now rides in a helmet, wrist guards and elbow pads every time, with knee pads some of the time. The gear didn't make him invincible. He broke his wrist on the board at 80, and a few years later broke his arm — a compound fracture — badly enough that his doctor suggested it was time to stop. By his own account, he did go back once he'd healed, but on different terms: tentatively, on gentle slopes, without pushing hard. That is the late-starter's deal in one sentence: you can't skip the falls, so you plan for them, you let the recovery take as long as it takes, and you come back to easier terrain than you left. [Our guide to falling safely after 40](/blog/how-to-fall-safely-after-40/) covers the technique side of that plan.
 
-That's the actual takeaway for anyone reading this who's 50 or 60 and wondering if they've missed the window: the window late starters use isn't the teenage one. It's a different one, built on managing risk deliberately instead of relying on a young body to absorb mistakes for free.
+That's the actual takeaway for anyone reading this who's 50 or 60 and wondering if they've missed the window: the window late starters use isn't the teenage one. It's a different one, built on managing risk deliberately instead of relying on a young body to absorb mistakes for free. Our guides to [starting in your 60s](/blog/how-to-start-skateboarding-in-your-60s/) and [skateboarding equipment for retirees](/blog/skateboarding-equipment-for-retirees-over-60/) cover the pacing and the gear.
 
 ## What he does differently because he started late
 
@@ -6450,6 +6450,8 @@ Keep showing up. The board was always going to be good for your legs and your mo
 Why skateboarding trains reactive perturbation balance, ankle proprioception, and hip stability after 40, and how to manage the fall risk honestly.
 
 Proprioception, ankle stabilization speed, and hip abductor strength decline gradually from midlife onward, yet most healthy people in their 40s and 50s stop doing clinic-style balance exercises within a few weeks because standing on one leg in a kitchen is boring. Skateboarding demands continuous, real-time postural corrections on a rolling surface, training ankle proprioception, lateral hip control, and dual-task visual attention every time you push across concrete. At the same time, riding a board introduces acute fall risks that clinic exercises do not, so understanding what skateboarding actually trains (and what protective gear is mandatory) matters before treating board time as balance work.
+
+If you are in your 60s or retired and want a starting plan, read [how to start skateboarding in your 60s](/blog/how-to-start-skateboarding-in-your-60s/) first, then use the [equipment checklist for retirees and skaters over 60](/blog/skateboarding-equipment-for-retirees-over-60/) to choose a board and pads.
 
 ## What clinical balance research actually measures
 

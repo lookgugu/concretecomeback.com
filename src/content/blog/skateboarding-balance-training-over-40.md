@@ -13,6 +13,8 @@ draft: false
 
 Proprioception, ankle stabilization speed, and hip abductor strength decline gradually from midlife onward, yet most healthy people in their 40s and 50s stop doing clinic-style balance exercises within a few weeks because standing on one leg in a kitchen is boring. Skateboarding demands continuous, real-time postural corrections on a rolling surface, training ankle proprioception, lateral hip control, and dual-task visual attention every time you push across concrete. At the same time, riding a board introduces acute fall risks that clinic exercises do not, so understanding what skateboarding actually trains (and what protective gear is mandatory) matters before treating board time as balance work.
 
+If you are in your 60s or retired and want a starting plan, read [how to start skateboarding in your 60s](/blog/how-to-start-skateboarding-in-your-60s/) first, then use the [equipment checklist for retirees and skaters over 60](/blog/skateboarding-equipment-for-retirees-over-60/) to choose a board and pads.
+
 ## What clinical balance research actually measures
 
 The [2019 Cochrane review by Cathie Sherrington and colleagues](https://pubmed.ncbi.nlm.nih.gov/30703272/) pooled 108 randomized controlled trials with more than 23,000 community-dwelling people aged 60 and over. Exercise of any kind reduced the rate of falls by 23%. Programs built on balance and functional exercises reduced it by 24% (39 trials, high-certainty evidence), and programs that combined those with resistance training by 34% (11 smaller trials, moderate-certainty evidence).

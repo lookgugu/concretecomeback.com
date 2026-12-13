@@ -14,7 +14,7 @@ Most of what this site writes about is coming *back* to skateboarding — pickin
 
 Urbizu took up skateboarding at 70, in retirement, partly because it was cheaper than the snow sports he'd loved for years. At 88 he was still rolling around a concrete skatepark in Bilbao, in northern Spain, and in 2025 clips of him skating went viral well beyond the skateboarding world — the kind of story that reaches people who've never thought about a skatepark in their life.
 
-If you've been telling yourself you're "too old to start," Urbizu isn't a novelty account. He's a genuinely useful case study in what starting from zero, decades later than usual, actually looks like when it's done carefully.
+If you've been telling yourself you're "too old to start," Urbizu isn't a novelty account. He's a genuinely useful case study in what starting from zero, decades later than usual, actually looks like when it's done carefully. For a plan aimed at people starting late, see [how to start skateboarding in your 60s](/blog/how-to-start-skateboarding-in-your-60s/).
 
 ## He didn't skip the boring part
 
