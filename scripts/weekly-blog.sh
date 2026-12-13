@@ -201,7 +201,7 @@ for writer in "${WRITERS[@]}"; do
     done_count=$((done_count + 1))
     {
       jq -r '"**\(.title)** (`/blog/\(.slug)/`)\n\n- **Reader:** \(.intent)\n- **Main search:** \(.query)\n- **Evidence:** \(.evidence)"' <<<"$topic"
-      jq -r '"- **Validated by agy:** voice, humanizer, facts and reader intent all passed.\(if .notes == "" then "" else " Its notes: " + .notes end)"' "$WORK/review.json"
+      jq -r '"- **Validated by agy:** voice, humanizer, facts and reader intent all passed.\(if .notes == "" then "" else "\n\n<details><summary>Reviewer notes</summary>\n\n" + .notes + "\n\n</details>" end)"' "$WORK/review.json"
       if [ -s "$WORK/notes.md" ]; then printf '\n<details><summary>Sources and things to check</summary>\n\n'; cat "$WORK/notes.md"; printf '\n\n</details>\n'; fi
     } >>"$body"
   else
@@ -221,8 +221,9 @@ log "Posts saved on local branch $BRANCH."
 npx astro check
 npm test
 npm run build
-git add public/llms-full.txt
-git commit -q -m "chore(blog): regenerate llms-full.txt"
+# Every deploy regenerates this file. Committing it would conflict with each parks
+# update that merges while this pull request waits for review.
+git restore public/llms-full.txt
 
 if $DRY_RUN; then
   log "Dry run: nothing pushed. $done_count of ${#WRITERS[@]} posts passed."

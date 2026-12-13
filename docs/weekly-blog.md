@@ -23,7 +23,8 @@ says why. Lowering the bar to fill the slot is not an option.
   it has no merge step. `agy` runs read-only, and any file it changes is discarded.
 - **It waits.** While an earlier weekly pull request is open, it skips the week.
 - **It reports failure** by opening a "Weekly blog run failed" issue.
-- **OpenSEO credits:** the topic step is told to spend about 350 and never more than 500.
+- **OpenSEO credits:** the first two runs used about 240 each. The topic step is told never to
+  spend more than 500.
   Nothing enforces that, so check the balance now and then.
 - **The safety check** runs before the Codex review finishes, so it fails at first.
   Re-run it once Codex has commented.

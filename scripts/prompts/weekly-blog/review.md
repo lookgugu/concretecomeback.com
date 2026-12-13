@@ -19,6 +19,7 @@ writer's exemplar posts, one exemplar from each other writer, and
   unsourced statistic, invented experience, invented person, or risky health advice.
 - `intent`: would the reader in the brief get their answer, early, without padding?
 
-A check fails only for a problem worth sending back. Matters of taste go in `notes`. For
+A check fails only for a problem worth sending back. Matters of taste go in
+`notes`, under 120 words: only what the owner might want to change, not why it passed. For
 each failure, add to `problems` the exact text, what is wrong and what would fix it. Set
 `verdict` to PASS only if all four checks pass.
