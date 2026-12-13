@@ -16,6 +16,13 @@ const CONFIRM_BUDGET_MS = 12000;
 const DEFAULT_REQUEST_TIMEOUT_MS = 8000;
 const MIN_REQUEST_TIMEOUT_MS = 1000;
 const SITE_URL = 'https://concretecomeback.com';
+const SITE_ORIGINS = [SITE_URL, 'https://www.concretecomeback.com'];
+// Burst limits on confirmation emails. They live in this instance's memory, so
+// they reset on a cold start and are not shared between instances: they blunt a
+// burst, and cannot stop a slow or distributed one.
+const RATE_WINDOW_MS = 60 * 60 * 1000;
+const MAX_SENDS_PER_CLIENT = 3;
+const MAX_SENDS_TOTAL = 20;
 // Resend segment that separates this site's subscribers from the other lists in
 // the shared Resend team. Not a secret, so it is hard-coded rather than injected
 // through functions/project.yml, where an unresolved ${VAR} aborts the deploy of
@@ -42,14 +49,51 @@ function redirect(location) {
   return { statusCode: 303, headers: { location, 'cache-control': 'no-store' }, body: '' };
 }
 
+function requestHeaders(rawArgs) {
+  return (rawArgs.http && rawArgs.http.headers) || rawArgs.__ow_headers || null;
+}
+
+function header(rawArgs, name) {
+  const headers = requestHeaders(rawArgs) || {};
+  const key = Object.keys(headers).find((candidate) => candidate.toLowerCase() === name);
+  return key ? String(headers[key] || '') : '';
+}
+
+// Browsers send Origin or Sec-Fetch-Site on every form POST, with or without
+// JavaScript, so a signup carrying neither came from a script. A script can forge
+// both; this only turns away the ones that do not bother. An invocation with no
+// headers at all is not a web request and is left alone.
+function isFromSite(rawArgs) {
+  if (!requestHeaders(rawArgs)) return true;
+  return header(rawArgs, 'sec-fetch-site') === 'same-origin'
+    || SITE_ORIGINS.includes(header(rawArgs, 'origin'));
+}
+
+// Set by the proxies in front of the app. X-Forwarded-For is not used because a
+// caller can prepend its own value.
+function clientAddress(rawArgs) {
+  return header(rawArgs, 'do-connecting-ip') || header(rawArgs, 'cf-connecting-ip');
+}
+
+function createSendLimiter({ perClient = MAX_SENDS_PER_CLIENT, total = MAX_SENDS_TOTAL } = {}) {
+  let sends = [];
+  return function allow(client, now = Date.now()) {
+    sends = sends.filter((send) => now - send.at < RATE_WINDOW_MS);
+    if (sends.length >= total) return false;
+    if (client && sends.filter((send) => send.client === client).length >= perClient) return false;
+    sends.push({ client, at: now });
+    return true;
+  };
+}
+const allowSend = createSendLimiter();
+
 // The signup form is server-rendered and always visible, so it still submits
 // when the client bundle never runs, and a browser navigation must land on a
 // page rather than on raw JSON. Only an explicit `text/html` preference is
 // treated that way: the fetch path sends `Accept: application/json`, and any
 // caller that sends no Accept at all keeps the JSON contract it had before.
 function prefersHtml(rawArgs) {
-  const headers = (rawArgs.http && rawArgs.http.headers) || rawArgs.__ow_headers || {};
-  const accept = String(headers.accept || headers.Accept || '').toLowerCase();
+  const accept = header(rawArgs, 'accept').toLowerCase();
   return accept.includes('text/html') && !accept.includes('application/json');
 }
 
@@ -102,19 +146,16 @@ function confirmationPage(token) {
   const safeToken = String(token).replace(/[&<>"']/g, (character) => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
   })[character]);
-  // The page submits itself as soon as it runs, so a person lands on the welcome
-  // page in one click from the email. Email security scanners fetch the GET
-  // without running scripts, so they stop here and never confirm anyone. The
-  // button remains for browsers without JavaScript, and is re-enabled if the
-  // automatic submit stalls so nobody is left stranded on a disabled control.
+  // Nothing on this page may submit the form by itself. It used to, and company
+  // email scanners that run scripts are the likely reason a dozen strangers were
+  // confirmed in December 2026. Pressing the button is the consent.
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex"><title>Confirming your subscription | Concrete Comeback</title>
-<style>body{margin:0;background:#f7f6f3;color:#292724;font:18px/1.6 system-ui,sans-serif}.card{max-width:38rem;margin:10vh auto;padding:2rem;background:#fff;border:1px solid #ddd8d0;border-radius:1rem;box-shadow:0 8px 30px #0001}h1{font-family:Impact,system-ui,sans-serif;line-height:1.1}button{min-height:48px;border:0;border-radius:.6rem;background:#e66b24;color:#fff;padding:.75rem 1.2rem;font:700 1rem system-ui;cursor:pointer}button[disabled]{opacity:.6;cursor:default}a{color:#292724}</style></head>
-<body><main class="card"><p>CONCRETE COMEBACK</p><h1>Confirming your subscription</h1><p>One moment — you will land on your welcome page in a second. If nothing happens, use the button below.</p>
+<meta name="robots" content="noindex"><title>Confirm your subscription | Concrete Comeback</title>
+<style>body{margin:0;background:#f7f6f3;color:#292724;font:18px/1.6 system-ui,sans-serif}.card{max-width:38rem;margin:10vh auto;padding:2rem;background:#fff;border:1px solid #ddd8d0;border-radius:1rem;box-shadow:0 8px 30px #0001}h1{font-family:Impact,system-ui,sans-serif;line-height:1.1}button{min-height:48px;border:0;border-radius:.6rem;background:#e66b24;color:#fff;padding:.75rem 1.2rem;font:700 1rem system-ui;cursor:pointer}a{color:#292724}</style></head>
+<body><main class="card"><p>CONCRETE COMEBACK</p><h1>Confirm your subscription</h1><p>Press the button to start getting the weekly roundup. If you did not sign up, close this page and you will not be subscribed.</p>
 <form method="post" action="/api/forms/newsletter" id="confirm"><input type="hidden" name="confirmation_token" value="${safeToken}"><button type="submit">Confirm my subscription</button></form>
 <p><a href="/">Return to Concrete Comeback</a></p></main>
-<script>(function(){var f=document.getElementById('confirm'),b=f.querySelector('button'),t=b.textContent;b.disabled=true;b.textContent='Confirming\u2026';setTimeout(function(){b.disabled=false;b.textContent=t;},10000);f.submit();})();</script>
 </body></html>`;
 }
 
@@ -147,7 +188,7 @@ function idempotencyKey(email, secret, now = Date.now()) {
   return `newsletter-confirmation/${sign(`${email}:${Math.floor(now / IDEMPOTENCY_BUCKET_MS)}`, secret)}`;
 }
 
-async function startSignup(args) {
+async function startSignup(args, client) {
   const email = String(args.email || '').trim().toLowerCase();
   if (args._gotcha) return response(202, { ok: true, status: 'pending' });
   if (!EMAIL_RE.test(email) || email.length > 254 || args.consent !== 'yes') {
@@ -162,6 +203,10 @@ async function startSignup(args) {
   }
 
   const now = Date.now();
+  if (!allowSend(client, now)) {
+    console.warn('Newsletter signup rate limited', { code: 'rate_limited' });
+    return response(429, { ok: false, error: 'Too many signups right now. Please try again in an hour.' });
+  }
   const token = createToken(email, secret, now);
   const confirmUrl = `${SITE_URL}/api/forms/newsletter?token=${encodeURIComponent(token)}`;
   const payload = {
@@ -277,7 +322,9 @@ async function main(rawArgs) {
   }
   if (method !== 'post') return response(405, { ok: false, error: 'Method not allowed.' });
   if (args.confirmation_token) return confirmSignup(String(args.confirmation_token));
-  const result = await startSignup(args);
+  const result = isFromSite(rawArgs)
+    ? await startSignup(args, clientAddress(rawArgs))
+    : response(403, { ok: false, error: 'Please sign up from the form on concretecomeback.com.' });
   return prefersHtml(rawArgs) ? asPage(result) : result;
 }
 
@@ -286,6 +333,8 @@ exports.createToken = createToken;
 exports.readToken = readToken;
 exports.idempotencyKey = idempotencyKey;
 exports.timeoutBudget = timeoutBudget;
+exports.createSendLimiter = createSendLimiter;
+exports.RATE_WINDOW_MS = RATE_WINDOW_MS;
 exports.TOKEN_TTL_MS = TOKEN_TTL_MS;
 exports.IDEMPOTENCY_BUCKET_MS = IDEMPOTENCY_BUCKET_MS;
 exports.DEFAULT_SEGMENT_ID = DEFAULT_SEGMENT_ID;

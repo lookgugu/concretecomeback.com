@@ -1,7 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const { createHmac } = require('node:crypto');
-const { main, createToken, readToken, idempotencyKey, timeoutBudget, TOKEN_TTL_MS, IDEMPOTENCY_BUCKET_MS } = require('./newsletter');
+const { main, createToken, readToken, idempotencyKey, timeoutBudget, createSendLimiter, RATE_WINDOW_MS, TOKEN_TTL_MS, IDEMPOTENCY_BUCKET_MS } = require('./newsletter');
 
 const ENV_KEYS = ['RESEND_API_KEY', 'RESEND_CONTACTS_API_KEY', 'NEWSLETTER_CONFIRM_SECRET'];
 
@@ -122,11 +122,10 @@ test('an unencoded urlencoded body is decoded too', async () => {
   });
 });
 
-// The link in the email is a GET. It must not subscribe anyone by itself —
-// email security scanners fetch every link — but a person should not have to
-// click twice, so the page submits its own POST and keeps the button as a
-// no-JavaScript fallback.
-test('confirmation link renders a self-submitting confirmation form', async () => {
+// The link in the email is a GET. It must not subscribe anyone by itself, and
+// neither may the page it renders: some email security scanners run scripts, so
+// a page that submits itself confirms people who never asked.
+test('confirmation link waits for a person to press the button', async () => {
   let calls = 0;
   await withEnvironment(async () => { calls += 1; return { ok: true, status: 200 }; }, async () => {
     const token = createToken('skater@example.com', process.env.NEWSLETTER_CONFIRM_SECRET);
@@ -136,8 +135,7 @@ test('confirmation link renders a self-submitting confirmation form', async () =
     assert.match(result.body, /method="post" action="\/api\/forms\/newsletter"/);
     assert.match(result.body, /name="confirmation_token"/);
     assert.match(result.body, /<button type="submit">Confirm my subscription<\/button>/);
-    assert.match(result.body, /f\.submit\(\)/);
-    // The GET alone never touches Resend; only the POST it triggers does.
+    assert.doesNotMatch(result.body, /<script|\bon\w+=|http-equiv/i);
     assert.equal(calls, 0);
   });
 });
@@ -299,7 +297,7 @@ test('a no-JS form submission lands on a branded page instead of raw JSON', asyn
     return { ok: true, status: 200 };
   }, async () => {
     const result = await main({
-      http: { method: 'POST', headers: { accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8' } },
+      http: { method: 'POST', headers: { origin: 'https://concretecomeback.com', accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8' } },
       email: 'skater@example.com',
       consent: 'yes',
     });
@@ -313,7 +311,7 @@ test('a no-JS form submission lands on a branded page instead of raw JSON', asyn
 test('a failed no-JS submission lands on the branded error page', async () => {
   await withEnvironment(async () => ({ ok: false, status: 500, text: async () => 'nope' }), async () => {
     const result = await main({
-      http: { method: 'POST', headers: { accept: 'text/html' } },
+      http: { method: 'POST', headers: { origin: 'https://concretecomeback.com', accept: 'text/html' } },
       email: 'skater@example.com',
       consent: 'yes',
     });
@@ -325,7 +323,7 @@ test('a failed no-JS submission lands on the branded error page', async () => {
 test('the fetch path keeps JSON, and so does a caller that sends no Accept header', async () => {
   await withEnvironment(async () => ({ ok: true, status: 200 }), async () => {
     const asJson = await main({
-      http: { method: 'POST', headers: { accept: 'application/json' } },
+      http: { method: 'POST', headers: { origin: 'https://concretecomeback.com', accept: 'application/json' } },
       email: 'skater@example.com',
       consent: 'yes',
     });
@@ -335,4 +333,46 @@ test('the fetch path keeps JSON, and so does a caller that sends no Accept heade
     const headerless = await main({ http: { method: 'POST' }, email: 'other@example.com', consent: 'yes' });
     assert.equal(headerless.statusCode, 202);
   });
+});
+
+test('a signup that did not come from the site sends nothing', async () => {
+  let calls = 0;
+  await withEnvironment(async () => { calls += 1; return { ok: true, status: 200 }; }, async () => {
+    const signup = (headers) => main({ http: { method: 'POST', headers }, email: 'skater@example.com', consent: 'yes' });
+    assert.equal((await signup({ accept: '*/*' })).statusCode, 403);
+    assert.equal((await signup({ origin: 'https://example.com' })).statusCode, 403);
+    assert.equal((await signup({ origin: 'https://example.com', accept: 'text/html' })).headers.location, '/newsletter/error/');
+    assert.equal(calls, 0);
+    assert.equal((await signup({ Origin: 'https://www.concretecomeback.com' })).statusCode, 202);
+    assert.equal((await signup({ 'sec-fetch-site': 'same-origin' })).statusCode, 202);
+    assert.equal(calls, 2);
+  });
+});
+
+test('one visitor address cannot trigger a run of confirmation emails', async () => {
+  let calls = 0;
+  const warnings = await captureWarnings(() => withEnvironment(async () => { calls += 1; return { ok: true, status: 200 }; }, async () => {
+    const statuses = [];
+    for (let i = 0; i < 4; i += 1) {
+      const result = await main({
+        http: { method: 'POST', headers: { origin: 'https://concretecomeback.com', 'do-connecting-ip': '203.0.113.7' } },
+        email: `skater${i}@example.com`,
+        consent: 'yes',
+      });
+      statuses.push(result.statusCode);
+    }
+    assert.deepEqual(statuses, [202, 202, 202, 429]);
+    assert.equal(calls, 3);
+  }));
+  assert.doesNotMatch(JSON.stringify(warnings), /203\.0\.113|example\.com/);
+});
+
+test('the send limiter caps the total and recovers after the window', () => {
+  const allow = createSendLimiter({ perClient: 2, total: 3 });
+  assert.equal(allow('a', 0), true);
+  assert.equal(allow('a', 1), true);
+  assert.equal(allow('a', 2), false);
+  assert.equal(allow('b', 3), true);
+  assert.equal(allow('c', 4), false, 'the total applies to everyone');
+  assert.equal(allow('a', RATE_WINDOW_MS + 4), true);
 });
