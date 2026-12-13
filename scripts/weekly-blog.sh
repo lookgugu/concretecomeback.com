@@ -75,7 +75,8 @@ no em or en dashes, even where an older sample has them. Finish only when
 \`node scripts/check-humanizer.mjs $1\` reports nothing."
 }
 
-review() { # post brief; writes $WORK/review.json, succeeds only on PASS
+ask_agy() { # post brief; writes $WORK/review.json only if agy returned a usable verdict
+  rm -f "${WORK:?}/review.json" "${WORK:?}/review-raw.json"
   timeout 20m agy -p "$(cat "$PROMPTS/review.md")
 
 ## Brief
@@ -86,7 +87,14 @@ $2" --model "$REVIEW_MODEL" --mode plan --sandbox --output-format json \
     log "The reviewer changed files; discarding that."; git reset -q --hard; git clean -fdq src
     return 1
   fi
-  jq -e '.structured_output' "$WORK/review-raw.json" >"$WORK/review.json" || return 1
+  # agy exits 0 with a null verdict when it could not finish, which is not a rejection.
+  jq -e '.structured_output | select(type == "object" and (.problems | type) == "array")' \
+    "$WORK/review-raw.json" >"$WORK/review-new.json" || return 1
+  mv "$WORK/review-new.json" "$WORK/review.json"
+}
+
+review() { # post brief; succeeds only on PASS
+  ask_agy "$1" "$2" || { log "agy gave no verdict, asking once more"; ask_agy "$1" "$2"; } || return 1
   # Do not take the verdict on trust if one of its own checks failed.
   jq -e '.verdict == "PASS" and .voice and .human and .facts and .intent' "$WORK/review.json" >/dev/null
 }
@@ -140,7 +148,6 @@ Problems: $(jq .problems "$WORK/review.json")" || return 1
     humanize "$post" "$writer" || return 1
     if git status --porcelain | grep -vxF " M $post"; then log "Revision touched other files."; return 1; fi
     commit_post --amend --no-edit || return 1
-    rm -f "${WORK:?}/review.json" "${WORK:?}/review-raw.json"
   done
 
   node scripts/check-humanizer.mjs "$post" || return 1
