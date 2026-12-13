@@ -1,16 +1,19 @@
 ---
-title: "How to Pump a Mini Ramp and Bowl Without Dropping In First"
-description: "Learn to pump a mini ramp and skatepark bowl starting from the flat bottom, building transition speed and knee timing before you ever try a coping drop-in."
+title: "How to Pump a Half Pipe or Mini Ramp Without Dropping In"
+description: "How to pump a half pipe on a skateboard: start on the flat bottom in a crouch, extend your legs through each curve, and build height before you drop in."
 pubDate: 2026-11-06
+updatedDate: 2026-12-13
 author: "Sam Torres"
-authorAge: 47
-authorBio: "Skated in her teens, picked it back up at 44 after taking her kids to the local park. Writes about the mental side, the community, and finding your people."
+authorAge: 44
+authorBio: "Came back to skating at 40. Community organiser and one of the founders of the Portland Adult Skate Sessions."
 tags: ["transition", "getting-started", "beginner", "technique", "confidence"]
 featured: false
 draft: false
 ---
 
-One of the most stubborn myths in skatepark culture is that you cannot skate a mini ramp or a bowl until you are ready to stand on top of the coping, stomp the nose down, and drop in from the deck. Starting at the top of a four-foot or five-foot wall when your legs have not yet learned how transition radius pushes back against your feet is backwards. Learning to **pump from the flat bottom first** lets you build speed all the way up to the coping, feel how your trucks track on curved concrete or birch ply, and skate an entire session with zero drop-in slams.
+To pump a half pipe on a skateboard, take one small push across the flat bottom, drop into a low crouch, then extend your legs as your wheels travel up the curve. Soften your knees at the top of your roll, and press down through the curve again on the way back. Repeat that on each wall and you build height without another push or a drop-in.
+
+A mini ramp is a small half pipe, so the timing is the same on both, and it carries over to bowls. Start on the smallest, mellowest ramp you can find, because taller walls give you less time to react. Learning from the flat bottom lets you feel how your trucks track on curved concrete or birch ply before you ever stand on the coping.
 
 ## Why starting from the flat bottom works better for older skaters
 
@@ -18,7 +21,7 @@ Dropping in dumps you at maximum speed into the bottom pocket of a transition be
 
 You also skip the psychological freeze at the coping. At historic transition parks like [Kona Skatepark in Jacksonville](/directory/parks/us/kona-skatepark-jacksonville-fl), where mellow concrete banks and snake-run walls blend into deeper bowls, or indoor beginner transitions like the birch-ply mini ramp at [Campus Pool Skatepark in Bristol](/directory/parks/uk/campus-pool-skatepark-bristol) (or even [a backyard mini ramp](/blog/building-a-backyard-mini-ramp/)), starting from the bottom lets you take twenty productive runs in the time it would take to talk yourself into one nervous drop-in. Having a stable [14.25-inch to 14.75-inch wheelbase](/blog/skateboard-wheelbase-deck-length-stance-guide/) under your feet makes those early transition runs feel even calmer.
 
-## The mechanics of a transition pump: two pumps per wall
+## How to pump a half pipe: two pumps per wall
 
 If you watch someone who makes a bowl look effortless, they are not kicking the tail or pushing with a foot on the flat bottom. They are using the curved transition wall the same way a kid uses a playground swing: making themselves light as they enter the curve and pressing into the wall at its tightest radius.
 
@@ -34,7 +37,7 @@ The moment your front wheels cross the **transition seam** (where the flat botto
 
 ### 3. Coming back down: drive through the curve into the flat bottom
 
-As gravity reverses your direction (either rolling backward into fakie or coming out of a kickturn), stay gently compressed at the top of the arc, then **extend and press your legs down against the ramp surface right as you pass through the middle of the curve** heading back into the flat bottom. That downward press through the tightest part of the radius is where 70% of your speed comes from. Once all four wheels are back on the flat bottom, absorb and reset into your crouched preload for the opposite wall.
+As gravity reverses your direction (either rolling backward into fakie or coming out of a kickturn), stay gently compressed at the top of the arc, then **extend and press your legs down against the ramp surface right as you pass through the middle of the curve** heading back into the flat bottom. That downward press through the tightest part of the radius is what carries you higher up the opposite wall. Once all four wheels are back on the flat bottom, absorb and reset into your crouched preload for the opposite wall.
 
 ## The three timing mistakes that kill your speed
 
