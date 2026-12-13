@@ -59,8 +59,8 @@ timeout 90m claude -p "$(cat scripts/prompts/weekly-blog-prompt.md)" \
   --no-session-persistence \
   --allowedTools \
     "Read(./**)" "Glob" "Grep" "WebSearch" "WebFetch" \
-    "Edit(src/content/blog/**)" "Write(src/content/blog/**)" \
-    "Edit(.agent-state/weekly-blog/**)" "Write(.agent-state/weekly-blog/**)" \
+    "Edit(src/content/blog/**)" \
+    "Edit(.agent-state/weekly-blog/**)" \
     "Bash(python3 .claude/skills/blog-research/scripts/discover_topics.py *)" \
     "Bash(node scripts/check-humanizer.mjs *)" \
     "Bash(node scripts/check-duplicate-posts.mjs *)" \
