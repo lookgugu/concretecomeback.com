@@ -1,7 +1,7 @@
 const { createHmac, timingSafeEqual } = require('node:crypto');
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-// Deliberately short. The function is stateless, so nothing invalidates a link
+// Deliberately short. Used links are not recorded, so nothing invalidates a link
 // once it has been used: the TTL *is* the window in which a confirmation can be
 // replayed, including to re-subscribe someone who unsubscribed in between.
 const TOKEN_TTL_MS = 2 * 60 * 60 * 1000;
@@ -71,21 +71,30 @@ function isFromSite(rawArgs) {
 
 // Set by the proxies in front of the app. X-Forwarded-For is not used because a
 // caller can prepend its own value.
-function clientAddress(rawArgs) {
-  return header(rawArgs, 'do-connecting-ip') || header(rawArgs, 'cf-connecting-ip');
+const CLIENT_ADDRESS_HEADERS = ['do-connecting-ip', 'cf-connecting-ip'];
+function clientAddressHeader(rawArgs) {
+  return CLIENT_ADDRESS_HEADERS.find((name) => header(rawArgs, name)) || null;
 }
 
+function clientAddress(rawArgs) {
+  const name = clientAddressHeader(rawArgs);
+  return name ? header(rawArgs, name) : '';
+}
+
+// Returns a function that gives the slot back, or null when the limit is reached.
+// The slot is taken before the send so that concurrent requests cannot all pass.
 function createSendLimiter({ perClient = MAX_SENDS_PER_CLIENT, total = MAX_SENDS_TOTAL } = {}) {
   let sends = [];
-  return function allow(client, now = Date.now()) {
+  return function reserve(client, now = Date.now()) {
     sends = sends.filter((send) => now - send.at < RATE_WINDOW_MS);
-    if (sends.length >= total) return false;
-    if (client && sends.filter((send) => send.client === client).length >= perClient) return false;
-    sends.push({ client, at: now });
-    return true;
+    if (sends.length >= total) return null;
+    if (client && sends.filter((send) => send.client === client).length >= perClient) return null;
+    const slot = { client, at: now };
+    sends.push(slot);
+    return () => { sends = sends.filter((send) => send !== slot); };
   };
 }
-const allowSend = createSendLimiter();
+const reserveSend = createSendLimiter();
 
 // The signup form is server-rendered and always visible, so it still submits
 // when the client bundle never runs, and a browser navigation must land on a
@@ -98,6 +107,7 @@ function prefersHtml(rawArgs) {
 }
 
 function asPage(result) {
+  if (result.statusCode === 429) return redirect('/newsletter/busy/');
   return redirect(result.statusCode < 400 ? '/newsletter/pending/' : '/newsletter/error/');
 }
 
@@ -154,7 +164,7 @@ function confirmationPage(token) {
 <meta name="robots" content="noindex"><title>Confirm your subscription | Concrete Comeback</title>
 <style>body{margin:0;background:#f7f6f3;color:#292724;font:18px/1.6 system-ui,sans-serif}.card{max-width:38rem;margin:10vh auto;padding:2rem;background:#fff;border:1px solid #ddd8d0;border-radius:1rem;box-shadow:0 8px 30px #0001}h1{font-family:Impact,system-ui,sans-serif;line-height:1.1}button{min-height:48px;border:0;border-radius:.6rem;background:#e66b24;color:#fff;padding:.75rem 1.2rem;font:700 1rem system-ui;cursor:pointer}a{color:#292724}</style></head>
 <body><main class="card"><p>CONCRETE COMEBACK</p><h1>Confirm your subscription</h1><p>Press the button to start getting the weekly roundup. If you did not sign up, close this page and you will not be subscribed.</p>
-<form method="post" action="/api/forms/newsletter" id="confirm"><input type="hidden" name="confirmation_token" value="${safeToken}"><button type="submit">Confirm my subscription</button></form>
+<form method="post" action="/api/forms/newsletter"><input type="hidden" name="confirmation_token" value="${safeToken}"><button type="submit">Confirm my subscription</button></form>
 <p><a href="/">Return to Concrete Comeback</a></p></main>
 </body></html>`;
 }
@@ -203,7 +213,8 @@ async function startSignup(args, client) {
   }
 
   const now = Date.now();
-  if (!allowSend(client, now)) {
+  const releaseSend = reserveSend(client, now);
+  if (!releaseSend) {
     console.warn('Newsletter signup rate limited', { code: 'rate_limited' });
     return response(429, { ok: false, error: 'Too many signups right now. Please try again in an hour.' });
   }
@@ -228,15 +239,18 @@ async function startSignup(args, client) {
       // public response indistinguishable from a first request, but leave a
       // trace: a visitor whose first email bounced is told "check your inbox"
       // with nothing arriving, and this line is the only evidence of why.
+      releaseSend();
       console.warn('Newsletter signup deduplicated', { code: 'confirmation_email_suppressed' });
       return response(202, { ok: true, status: 'pending' });
     }
     if (!result.ok) {
+      releaseSend();
       console.error('Newsletter signup failed', { code: 'confirmation_email_failed', status: result.status });
       return response(502, { ok: false, error: 'We could not send the confirmation email. Please try again.' });
     }
     return response(202, { ok: true, status: 'pending' });
   } catch (error) {
+    releaseSend();
     console.error('Newsletter signup failed', { code: 'confirmation_request_failed', name: error instanceof Error ? error.name : 'UnknownError' });
     return response(502, { ok: false, error: 'We could not send the confirmation email. Please try again.' });
   }
@@ -314,6 +328,8 @@ async function main(rawArgs) {
         hasSendKey,
         hasContactsKey,
         hasConfirmSecret,
+        // Which header the per-visitor limit reads; null means it is not working.
+        clientAddressHeader: clientAddressHeader(rawArgs),
       });
     }
     const token = String(args.token || '');

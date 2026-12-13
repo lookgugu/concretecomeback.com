@@ -149,7 +149,11 @@ test('health check reports all newsletter configuration without making an outbou
       hasSendKey: true,
       hasContactsKey: true,
       hasConfirmSecret: true,
+      clientAddressHeader: null,
     });
+    const behindProxy = await main({ http: { method: 'GET', headers: { 'cf-connecting-ip': '203.0.113.9' } }, health: '1' });
+    assert.equal(JSON.parse(behindProxy.body).clientAddressHeader, 'cf-connecting-ip');
+    assert.doesNotMatch(behindProxy.body, /203\.0\.113/);
     assert.equal(calls, 0);
   });
 });
@@ -367,12 +371,56 @@ test('one visitor address cannot trigger a run of confirmation emails', async ()
   assert.doesNotMatch(JSON.stringify(warnings), /203\.0\.113|example\.com/);
 });
 
-test('the send limiter caps the total and recovers after the window', () => {
-  const allow = createSendLimiter({ perClient: 2, total: 3 });
-  assert.equal(allow('a', 0), true);
-  assert.equal(allow('a', 1), true);
-  assert.equal(allow('a', 2), false);
-  assert.equal(allow('b', 3), true);
-  assert.equal(allow('c', 4), false, 'the total applies to everyone');
-  assert.equal(allow('a', RATE_WINDOW_MS + 4), true);
+test('a send that fails or is deduplicated does not use up the limit', async () => {
+  const replies = [500, 500, 500, 409, 409, 409, 'throw', 200];
+  const statuses = [];
+  const originalError = console.error;
+  console.error = () => {};
+  try {
+    await captureWarnings(() => withEnvironment(async () => {
+      const status = replies.shift();
+      if (status === 'throw') throw new Error('network');
+      return { ok: status === 200, status };
+    }, async () => {
+      for (let i = 0; i < 8; i += 1) {
+        const result = await main({
+          http: { method: 'POST', headers: { origin: 'https://concretecomeback.com', 'do-connecting-ip': '203.0.113.20' } },
+          email: 'skater@example.com',
+          consent: 'yes',
+        });
+        statuses.push(result.statusCode);
+      }
+    }));
+  } finally { console.error = originalError; }
+  assert.deepEqual(statuses, [502, 502, 502, 202, 202, 202, 502, 202]);
+});
+
+test('a no-JS visitor over the limit is told to wait, not to request another link', async () => {
+  await captureWarnings(() => withEnvironment(async () => ({ ok: true, status: 200 }), async () => {
+    let result;
+    for (let i = 0; i < 4; i += 1) {
+      result = await main({
+        http: { method: 'POST', headers: { origin: 'https://concretecomeback.com', accept: 'text/html', 'do-connecting-ip': '203.0.113.30' } },
+        email: `skater${i}@example.com`,
+        consent: 'yes',
+      });
+    }
+    assert.equal(result.statusCode, 303);
+    assert.equal(result.headers.location, '/newsletter/busy/');
+  }));
+});
+
+test('the send limiter caps the total, gives slots back and recovers after the window', () => {
+  const reserve = createSendLimiter({ perClient: 2, total: 3 });
+  const release = reserve('a', 0);
+  assert.ok(release);
+  assert.ok(reserve('a', 1));
+  assert.equal(reserve('a', 2), null);
+  release();
+  release();
+  assert.ok(reserve('a', 2), 'a released slot can be used again, once');
+  assert.equal(reserve('a', 2), null);
+  assert.ok(reserve('b', 3));
+  assert.equal(reserve('c', 4), null, 'the total applies to everyone');
+  assert.ok(reserve('a', RATE_WINDOW_MS + 4));
 });

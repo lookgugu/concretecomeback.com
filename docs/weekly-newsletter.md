@@ -243,8 +243,8 @@ weekly is handled without re-consent shortcuts:
   recorded as sent.
 - Send only to contacts that are currently subscribed in the segment. Never
   re-add, import or PATCH `unsubscribed: false` on anyone who left; the
-  confirm endpoint's reactivation exists only for a person who clicks their
-  own fresh confirmation link.
+  confirm endpoint's reactivation exists only for a person who opens their
+  own fresh confirmation link and presses the button.
 - If the owner judges the change too large for a notice, send a one-off
   "we're going weekly" email (also via the approval checklist) before the
   first weekly issue instead.

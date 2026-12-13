@@ -1,0 +1,15 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+---
+<!-- Where a signup refused by the hourly limit lands without JavaScript. No form
+     here: submitting again straight away would only be refused again. -->
+<BaseLayout title="Signups are busy" description="Newsletter signups are paused for a short while. Please try again in an hour." noIndex={true}>
+  <section class="max-w-2xl mx-auto px-4 sm:px-6 py-16 text-center">
+    <h1 class="font-display text-4xl text-concrete-900 mb-4">Please try again in an hour</h1>
+    <p class="text-lg text-concrete-600 mb-8">
+      We've had too many signups in a short time, so we haven't sent you a confirmation email for this one.
+      You're not subscribed yet. Come back in an hour and the form will be working again.
+    </p>
+    <a href="/blog" class="inline-block px-6 py-3 bg-skate-orange text-concrete-900 font-bold rounded-lg no-underline">Read something while you wait</a>
+  </section>
+</BaseLayout>
