@@ -1,6 +1,6 @@
 ---
 title: "How to Start Skateboarding in Your 60s: A Practical Guide for Retirees"
-description: "How retirees and beginners in their 60s can start skateboarding safely: flatground progression, bone-density checks, balance prep, and protective gear."
+description: "Skateboarding tips for seniors and retirees starting in their 60s: flatground progression, bone-density checks, balance prep, and protective gear."
 pubDate: 2026-09-21
 updatedDate: 2026-11-18
 author: "Sam Torres"

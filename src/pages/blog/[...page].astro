@@ -14,10 +14,21 @@ export async function getStaticPaths({ paginate }: GetStaticPathsOptions) {
 }
 
 const page = Astro.props.page as Page<CollectionEntry<'blog'>>;
+
+// Every list page shared one title and description, so search engines saw
+// duplicates. Page 1 keeps the plain version.
+const isFirstPage = page.currentPage === 1;
+const title = isFirstPage
+  ? 'Blog | Tips for Returning Older Skaters'
+  : `Blog, Page ${page.currentPage} | Tips for Returning Older Skaters`;
+const baseDescription = 'Practical guides, gear advice, safety tips, and stories for older adults getting back into skateboarding after years away from the sport.';
+const description = isFirstPage
+  ? baseDescription
+  : `Page ${page.currentPage} of ${page.lastPage}: ${baseDescription}`;
 ---
 <BaseLayout
-  title="Blog | Tips for Returning Older Skaters"
-  description="Practical guides, gear advice, safety tips, and stories for older adults getting back into skateboarding after years away from the sport."
+  title={title}
+  description={description}
 >
   <div class="max-w-6xl mx-auto px-4 sm:px-6 pb-16">
     <Breadcrumb crumbs={[{ label: 'Blog', href: '/blog' }]} />

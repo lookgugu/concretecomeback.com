@@ -22,7 +22,7 @@ A 15-year-old has fast reflexes, a body that heals in days, and effectively no f
 
 His very first ride ended in a fall that hurt his wrist, and he drew the obvious conclusion. By his own account he now rides in a helmet, wrist guards and elbow pads every time, with knee pads some of the time. The gear didn't make him invincible. He broke his wrist on the board at 80, and a few years later broke his arm — a compound fracture — badly enough that his doctor suggested it was time to stop. By his own account, he did go back once he'd healed, but on different terms: tentatively, on gentle slopes, without pushing hard. That is the late-starter's deal in one sentence: you can't skip the falls, so you plan for them, you let the recovery take as long as it takes, and you come back to easier terrain than you left. [Our guide to falling safely after 40](/blog/how-to-fall-safely-after-40/) covers the technique side of that plan.
 
-That's the actual takeaway for anyone reading this who's 50 or 60 and wondering if they've missed the window: the window late starters use isn't the teenage one. It's a different one, built on managing risk deliberately instead of relying on a young body to absorb mistakes for free.
+That's the actual takeaway for anyone reading this who's 50 or 60 and wondering if they've missed the window: the window late starters use isn't the teenage one. It's a different one, built on managing risk deliberately instead of relying on a young body to absorb mistakes for free. Our guides to [starting in your 60s](/blog/how-to-start-skateboarding-in-your-60s/) and [skateboarding equipment for retirees](/blog/skateboarding-equipment-for-retirees-over-60/) cover the pacing and the gear.
 
 ## What he does differently because he started late
 
