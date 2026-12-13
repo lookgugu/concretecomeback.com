@@ -6,7 +6,8 @@ Instructions for the scheduled cloud routine "CC newsletter funnel check".
 ## Why this exists
 
 The newsletter is double opt-in: a visitor submits the form, receives a signed
-confirmation link, and becomes a Resend contact **only** after clicking it.
+confirmation link, and becomes a Resend contact **only** after opening it and
+pressing the button on that page.
 
 As of 2026-09-26, roughly 1,400 visitors over 30 days had produced **zero** form
 submissions — while the form itself was verified working end to end (submit →
@@ -40,7 +41,8 @@ Comeback").
 List recently sent emails and count those with the subject **"Confirm your
 Concrete Comeback roundup"** in the last 24 hours.
 
-Each one means a visitor submitted the form. Zero means nobody did — which
+Each one means the form was submitted, by a visitor or a bot (193 went out in an
+abuse run from 2026-11-30 to 2026-12-03). Zero means nobody did — which
 distinguishes "nobody submitted" from "people submitted but never confirmed".
 Those two have completely different fixes, so always report this separately from
 the subscriber count.
@@ -61,7 +63,7 @@ has to be read by hand in the GA4 app (property `543447613`).
 |---|---|---|
 | Submissions 0 for days, `newsletter_impression` ≈ 0 (read manually) | The CTAs are rarely seen. The homepage and park directory carry an inline form near the top; the popup waits five seconds and for no inline form to be on screen. | Check traffic quality before changing placement |
 | `newsletter_impression` healthy, submissions 0 | People see it and decline. | Offer and copy problem, not plumbing |
-| Submissions > 0, subscribers 0 | People submit but never confirm. | Investigate deliverability and the confirm step |
+| Submissions > 0, subscribers 0 | People submit but never confirm. | Investigate deliverability, then whether people press the confirm button |
 
 ## Reporting
 
