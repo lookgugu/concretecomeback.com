@@ -2,7 +2,7 @@
 # Generated for LLM and AI agent ingestion
 # Source: https://concretecomeback.com
 # llms.txt: https://concretecomeback.com/llms.txt
-# Date: 2026-12-13T15:18:13.065Z
+# Date: 2026-12-13T18:48:04.391Z
 #
 # This file contains all blog posts and directory listings in plain text.
 # Use /llms.txt for a concise summary. Use this file for complete content.
@@ -639,6 +639,62 @@ Your brain hasn't lost the capacity to do this — [it hasn't stopped being able
 The slow middle stretch of a plateau is exactly when it's easiest to feel like nothing's happening, because the thing you're measuring — did I land it — is the slowest-moving metric available. [Tracking your sessions](/blog/tracking-skate-sessions-for-progress/) more broadly — how close you got, what specifically broke down, how the movement felt compared to two weeks ago — gives you evidence of progress that "landed it or didn't" simply can't show you yet.
 
 A plateau isn't the absence of progress. It's progress happening somewhere you can't see it directly — underneath the surface, in the nervous system pathways that eventually let the whole movement click at once. [Staying confident through that stretch](/blog/building-confidence-at-40/) mostly means trusting that the unglamorous, repetitive middle is doing exactly what it's supposed to, right up until the week it isn't a plateau anymore.
+
+
+### Broken Wrist From Skateboarding: Recovery Timeline and Return to the Board
+A broken wrist is usually 4 to 6 weeks in a cast, about 3 months to everyday use, and 3 to 6 months before demanding sport. Where skating fits in that.
+
+The forum reply that says four weeks and the one that says twelve are describing different stages of the same recovery. For the most common broken wrist, a fracture of the distal radius, the [American Academy of Orthopaedic Surgeons' patient guidance](https://www.orthoinfo.org/en/diseases--conditions/distal-radius-fractures-broken-wrist/) puts cast removal at about 4 to 6 weeks, use of the wrist for all activities at about 3 months, and more demanding activities, with skiing and football as its examples, at between 3 and 6 months after the injury. Skateboarding is not named in that guidance. I would place it with the demanding group, because a fall onto the hands is a normal part of it, and I would treat the date itself as your fracture clinic's decision.
+
+## How long does a broken wrist take to heal?
+
+The published figures look inconsistent because each one counts to a different point. The AAOS guidance says a cast usually comes off about 4 to 6 weeks after the fracture. That is where "four weeks" comes from. It marks the end of the cast, and the same page says most distal radius fractures take about 3 months to heal enough for the wrist to be used for all activities.
+
+The [NHS page on a broken arm or wrist](https://www.nhs.uk/conditions/broken-arm-or-wrist/) says recovery usually takes around 6 to 12 weeks, and longer if the arm or wrist was severely damaged. That is the "twelve weeks".
+
+Beyond that, the AAOS guidance says full recovery can take up to a year. Each of these is an average for wrist fractures in general. None of them was measured in skateboarders, and none of them can see your X-ray.
+
+## What the cast period covers
+
+The cast holds the bone still while it heals. The AAOS page says a splint is usually used for the first few weeks after the injury, and that without surgery you might need X-rays every week for the first 3 weeks and another at 6 weeks. So the cast period is also a period of being watched, and the plan can change during it.
+
+Some fractures are fixed in an operation with metal plates, screws or pins that hold the bone steady while it heals. The same guidance says that after surgery, physical therapy may start within a few days to weeks if your doctor thinks you need it. It gives the same 1 to 2 month window for light activity whether you count from surgery or from the cast coming off, and it does not give people with plates a shorter route back to demanding sport.
+
+While you are in the cast, the NHS advice is not to drive or lift heavy items until you have been told it is safe. Both sources list the symptoms that need urgent attention, and they are worth reading in full on the pages linked above: pain that is severe or getting worse, a cast that feels too tight, and fingers that go numb or tingle.
+
+## Why the wrist is still stiff and weak after the cast comes off
+
+The NHS says the arm or wrist may be stiff and weak once the cast is removed, that a physiotherapist can help, and that these problems can sometimes last several months or more. The AAOS guidance says almost all patients have some stiffness, that it usually improves in the month or two after the cast comes off or after surgery, and that it keeps improving for at least 2 years.
+
+The four-week answer skips this stage. The cast protects the bone. Movement and grip strength are rebuilt afterwards, and they are what you would rely on to push up off the ground, carry a board, or get a hand out of the way in a fall.
+
+## When can I skateboard after a broken wrist?
+
+The AAOS guidance separates two levels of activity. Most patients can return to light activities, such as swimming or lower-body exercise in the gym, within 1 to 2 months after the cast comes off or after surgery. More demanding activities may be resumed between 3 and 6 months after the injury.
+
+No published timeline that I can find addresses skateboarding after a wrist fracture specifically, so what follows is my reading of general guidance. Rolling slowly on smooth flat ground asks very little of a wrist. Falling onto a hand asks a great deal, and it is [how most skating wrist fractures happen](/blog/how-to-fall-without-breaking-your-wrist/) in the first place. So the question to put to your clinician is when the wrist can take a fall. If you want a planning figure before that conversation, the 3 to 6 month range for demanding activity is the one I would use, and where you sit inside it depends on your fracture and how your therapy is going.
+
+The scaphoid, a small bone on the thumb side of the wrist, follows a different schedule. The [AAOS guidance on scaphoid fractures](https://www.orthoinfo.org/en/diseases--conditions/scaphoid-fracture-of-the-wrist/) says these tend to heal slowly, that a cast or splint may be needed for up to 6 months, and that a suspected fracture may be splinted for 2 to 3 weeks and X-rayed again. If that is your diagnosis, the figures above do not apply to you.
+
+## What to ask the fracture clinic or physio
+
+Clearance for daily life and clearance to fall on the wrist are separate decisions, and clinics usually answer the first unless you ask about the second. Our guide on [how to talk to your doctor about skateboarding](/blog/how-to-talk-to-your-doctor-about-skateboarding-after-40/) covers how to describe what your riding involves. For a wrist, I would take these questions:
+
+- Which bone broke, and did the fracture run into the joint?
+- Is the bone healed enough to take a fall onto the hand, or only everyday use?
+- What range of movement and grip strength should I have, compared with the other side, before I ride?
+- If I have a plate, does it change what a second fall could do?
+- Should my bones be tested?
+
+The last question matters more with age. The AAOS guidance says a doctor may recommend bone testing after a distal radius fracture, and that one fragility fracture almost doubles the risk of another, with the risk highest in the first year or two. In the UK, the NHS says people over 50 who break an arm or wrist can be helped by a fracture liaison service. If your wrist broke in a slow tip off a board that was barely moving, tell the clinic exactly that when you ask. The surgeons themselves work from a clinician-facing document, the [2020 AAOS clinical practice guideline on distal radius fractures](https://www.aaos.org/quality/quality-programs/distal-radius-fractures/), which you can name if you want to know how your treatment plan was chosen. Our piece on [bone density and skateboarding](/blog/osteoporosis-bone-density-skateboarding/) explains what a DEXA result would change.
+
+## Staging the return so a second fall lands on a healed wrist
+
+Once you are cleared, the order follows the two levels in the guidance: light activity first, demanding activity later. Off the board, that is the exercise your therapist sets. On the board, it is flat, smooth, slow riding at a pace you can step off from, held there until the wrist matches the checks in our [return-to-play guide](/blog/return-to-play-decision-adult-skaters/). That guide says plainly that after a fracture the clearance should come from a physiotherapist or surgeon and that there is no validated home strength number for a wrist.
+
+Before transition or anything with speed, rehearse falling without putting a hand down, using the mat-and-grass progression in the falling guide linked above, and only once your clinician is happy for you to practise it. Read what the research says [wrist guards](/blog/wrist-guards-for-adult-skaters/) can and cannot do before you rely on one over a recently healed bone. If you find yourself flinching on ordinary pushes, Sam Torres's piece on [fear after a bad fall](/blog/fear-after-a-bad-fall/) deals with that part of the return.
+
+If you are reading this in week two, write the falling question down and take it to your next fracture clinic appointment.
 
 
 ### Can You Build a Mini Ramp in Your Backyard? A Starter Guide
@@ -2096,7 +2152,7 @@ Skating alone is fine. Skating with people your own age — who know what it's l
 
 ## Start at the park, at the right time
 
-Most adult skaters at public parks show up during off-peak hours — weekday mornings and early afternoons, before school lets out. If you show up at 3pm on a Saturday, you're skating with teenagers. Show up at 9am on a Tuesday, and you'll often find a handful of adults in their 30s, 40s, and 50s.
+Most adult skaters at public parks show up during off-peak hours — weekday mornings and early afternoons, before school lets out. If you show up at 3pm on a Saturday, you're skating with teenagers. Show up at 9am on a Tuesday, and you'll often find a handful of adults in their 30s, 40s, and 50s. (If you're at the young end of that range and wondering whether you count, see [is 30 too old to start skateboarding?](/blog/is-30-too-old-to-start-skateboarding/))
 
 Be patient. Show up consistently. Introduce yourself. The adult skater network at any given park is informal, but it exists.
 
@@ -2793,6 +2849,68 @@ A few practical notes if it's been a while:
 - **Nobody's grading your first session.** The mainstream audience watching Olympic skateboarding isn't at your local park, but the shift in who's welcome there is real, and it includes you.
 
 If the version of skate culture that's been keeping you off a board is a couple of decades out of date, that's genuinely good news. Go see what's actually there now.
+
+
+### How Tight Should Skateboard Trucks Be? A Returner's Guide to Loose vs Tight
+Start with the kingpin nut flush, adjust a quarter turn at a time and match both trucks. What tight and loose cost older skaters, and when to change bushings.
+
+Your trucks should be tight enough that the board holds a straight line while you push, and loose enough that leaning on your toes or heels turns it without a fight. Start with the kingpin nut flush with the top of the kingpin, which is where a new set of [bushings](/blog/skateboard-truck-bushings-durometer-weight-guide/) should sit, and move a quarter turn at a time from there. Clockwise tightens, counterclockwise loosens, and both trucks get the same setting.
+
+The temptation when you come back is to crank the nut down until the deck stops moving under you, on the theory that a board that won't tilt can't throw you. After twenty years off, a deck that leans reads as a deck that's about to leave. The theory is half right. The lean is also how a skateboard steers, and a board you can't steer goes straight at the crack, the pebble and whoever just walked across the flat.
+
+## Which nut to turn, and which way
+
+The kingpin nut is the large one in the middle of each truck, on the bolt that runs down through the two urethane bushings. A skate tool fits it, and an adjustable wrench or a spanner will do the job if you don't have one. Clockwise tightens the truck and steadies the board. Counterclockwise loosens it and makes turning easier.
+
+Leave the other nuts alone. The four on each baseplate hold the truck to the deck and the ones on the axle ends hold the wheels on. Neither changes how the board turns.
+
+## How much to turn at a time
+
+Move the nut a quarter turn at a time. That's small enough to undo and large enough to feel. Turn both trucks, roll on flat ground, [carve a few slow turns each way](/blog/carving-first-skill-adult-returners-skip/) and then decide whether you want another quarter.
+
+Don't judge a fresh complete on the first roll. New bushings feel stiff for the first twenty minutes while the urethane seats, so a board that's reluctant to turn out of the box may only be new. Give it two short flatground sessions before you add any tension.
+
+Expect to go back and forth a few times before you find the spot. Once a setting feels roughly right, settle on it and skate. The nut is a tool for the first week or two. After that, changing it before every session mostly tells you about your mood.
+
+## Match the front and back trucks
+
+[Warehouse Skateboards' truck maintenance page](https://warehouseskateboards.com/help/h-truck-maintenance.asp) says you usually want both trucks at the same tightness, and gives a way to get there by counting, which is more reliable than feel. Back both kingpin nuts right off, count the rotations as you tighten one to where you want it, then give the other truck the same number.
+
+That's worth doing once on a new or rebuilt board, since you have no idea how evenly it was assembled. From then on, every quarter turn goes on both trucks.
+
+## What tight trucks cost you, and what loose trucks cost you
+
+[SkatePro's truck adjustment guide](https://www.skatepro.com/en-us/a1010.htm) puts the trade in one line: "Going tighter, you win control, but lose agility and vice versa." Tight trucks take more force to turn. Loose trucks turn easily and ask more skill of whoever is standing on them.
+
+So the returner's instinct buys something real. A tighter board is steadier to stand on and push. What it charges is the ability to change direction with a lean, and an older skater who can't steer ends up stepping off the board to avoid things.
+
+### Do tighter trucks help with tricks?
+
+A tighter truck is a steadier platform to pop from, so if your pop is inconsistent, a little more tension is worth trying. You pay for it in steering, as with everything else here, which is why skaters split on it and the setting comes down to preference. If you're still getting comfortable rolling and turning, set the board up for that first.
+
+### Wheel bite
+
+Wheel bite is the deck touching a wheel in the middle of a turn, and the board stopping while you carry on. Looser trucks lean further, so they bite sooner, and tightening does reduce the risk.
+
+It's also the most expensive fix, because you pay for it in turning. Risers and smaller wheels are the other two. My [riser pad guide](/blog/skateboard-riser-pads-vs-shock-pads-older-skaters/) has the clearance chart, and explains why a heavier rider reaches bite earlier than the usual charts assume: more weight pushes the bushings further into the lean. If wheel bite is your only reason for tightening, a riser solves it and leaves the steering alone.
+
+### Why are my trucks so wobbly?
+
+Speed wobble proper is a high-speed problem, and tighter trucks do help you stay in control when you're going fast. If you're wobbling at pushing speed, look at three other things before you reach for the tool.
+
+Start with your ankles. Our [six-month timeline for returners](/blog/first-six-months-back-what-to-expect/) lists ankle wobble on flat ground among the surprises of week one, and no nut setting fixes ankles that haven't stood on a board in years. Then check the pivot cup. On an old board, a perished cup lets the hanger rock in the baseplate however tight the kingpin nut is, which the [refurbishing guide](/blog/refurbishing-an-old-skateboard/) covers. The last is bushings that are too soft for your weight.
+
+## How to tell the nut is past its useful range
+
+At the tight end, the sign is the top washer. If you have tightened so far that the washer is bending into a cup or wearing into the top bushing, stop and fit harder bushings. There's a second check you can do without taking anything apart: a well-matched bushing leaves one or two threads of the kingpin showing above the nut, and three or four threads means you're squeezing the urethane to do a job it's too soft for.
+
+At the loose end, I stop at flush. The nut holds its position with a nylon ring at its top, and I want the kingpin all the way through that ring. If you've loosened the nut that far and the board still feels stiff, you need softer bushings.
+
+## When the answer is different bushings
+
+The kingpin nut only fine-tunes bushings that already suit you. Stock cushions run around 88A to 90A, which suits a rider of roughly 130 to 155 pounds, and from about 160 pounds up they start giving way under a full carve. That describes a lot of older skaters on a new complete, and it explains why the board feels twitchy however many turns you add.
+
+My [bushings guide](/blog/skateboard-truck-bushings-durometer-weight-guide/) has the durometer brackets by weight, and a set costs $10 to $15. If you're buying the board from a shop, [ask them to swap the bushings](/blog/choosing-a-local-skate-shop-older-returning-skater/) while they build it. If you already own it and three or four threads are showing above the nut after a week, put the tool down and order the bushings.
 
 
 ### How to Build a Portable DIY Slappy Curb for Your Driveway or Garage
@@ -3683,6 +3801,52 @@ If your nearest indoor park does not advertise a 30+ or 18+ night on its calenda
 Most indoor parks require an online waiver on file before your first visit. Fill it out at home the night before so you are not squinting at a tablet at the counter while a queue forms behind you. Ask the staff at the desk where the mellowest transition or warmup flatground sits; indoor park staff watch beginners walk in every day and will gladly point out which ramp has the gentlest radius or which corner stays clear of fast lines.
 
 Take five minutes on the deck to watch the rotation order before dropping in, [just as you would at an outdoor park](/blog/first-session-back-skatepark-anxiety/). Because unheated warehouse parks often start chilly and warm up quickly once you start pumping, check our guide to [cold-weather skate layering with pads](/blog/cold-weather-skate-layering-winter-sessions-with-pads/) so you can peel back a layer after your first ten minutes. In a tighter indoor room, making eye contact from the platform and calling your run keeps everyone's lines clean and turns a noisy warehouse into a remarkably welcoming winter routine.
+
+
+### Is 30 Too Old to Start Skateboarding? What Your Thirties Change
+No, 30 is not too old to start skateboarding. What your thirties change is your time, what a fall costs you and how watched you feel. Here is how to begin.
+
+No, 30 is not too old to start skateboarding, and neither is 35 or 40. You can learn to push, turn, stop and roll around a park in your thirties having never stood on a board before. What the decade changes is how much time you have, what a fall costs you on Monday morning, and how watched you feel when you walk in. All three can be planned for.
+
+I came back to skating at 40, which is ten years past the age you are worried about, and I help run sessions for older skaters in Portland. So I will give you my bias up front: I think "too old" is the wrong question, and the useful one is where you fit. That one has a concrete answer in my own city. [Commonwealth Skateboarding](https://cwskate.com/skatepark-sessions), an indoor park in southeast Portland, closes to everyone under 30 for two hours every Wednesday night. The park's schedule calls it 30+ Nights, also known as Old Man Night, and says it exists to give parents a safe place to keep skating. Thirty is the age on the door. In skatepark terms you are the youngest person the older crowd has, and there is a session with your decade's name on it.
+
+## Who is skating in their thirties and forties
+
+Enough people that sociologists have studied them. Paul O'Connor's paper on [middle-aged skateboarders](https://doi.org/10.1177/1012690217691780), published in the *International Review for the Sociology of Sport*, drew on interviews, time spent watching skaters and a reading of skate media. He found that skating was a central part of these people's identities, and that their accounts challenge the picture of skateboarding as a youth culture. A second paper, [Skateboarding and the "Tired Generation"](https://doi.org/10.1177/0038038518776886), co-written by Indigo Willing and published in *Sociology* in 2019, looked at a skate video whose skaters are older and mostly middle-aged men. It names four things that keep older skaters feeling included: modification, dedication, humour and homage. The authors argue that ageing in skateboarding should be understood as adapting, and that it is time to stop treating it as the start of leaving.
+
+Both papers are about people who already skate, so neither can tell you how a first-timer of 33 will get on. They do settle whether anyone your age is there. They are, and peer-reviewed journals have published studies of them. And Willing is her own answer to the beginner part: she stood on a board for the first time at 41, which I covered in [my profile of her](/blog/indigo-willing-sociologist-skateboarder/).
+
+The same research is a fair reply to the other thing people search for, which is what age you should stop. Neither abstract names one, and the second paper argues against reading age as a countdown in the first place.
+
+## What your thirties change
+
+### Time
+
+This is the big one, and it is the part O'Connor's paper speaks to most directly. He describes time as a resource older skaters have to manage and schedule in order to keep skating at all. A teenager can spend a whole summer at the park. You probably have a job, maybe small children, and a calendar somebody else also has a say in.
+
+So plan for small amounts. Our post on [15-minute sessions](/blog/short-skate-sessions-adult-learners/) makes the case for skating briefly and often over waiting for a free Saturday, and if the hard part is the conversation at home, [how to get skate time when you have a family](/blog/finding-skate-time-with-a-family-at-home/) is about exactly that.
+
+### What a fall costs
+
+I have no evidence that a thirty-something body is fragile, and you would not believe me if I said it was. What has changed is the bill. A sore wrist at 15 is a story. At 34 it is a week of typing badly and not being able to pick up your kid, and that is a reasonable thing to weigh.
+
+Weigh it with real information. Jo Fairweather's breakdown of [skateboarding injury statistics](/blog/skateboarding-injury-statistics-for-adults/) explains which injuries are most common, where the serious ones happen and what the numbers cannot tell you, and her [protective gear guide](/blog/safety-gear-guide/) covers what to wear. I would read both before your first push.
+
+### Feeling watched
+
+At a busy park on a Saturday afternoon you may well be the oldest beginner there, and it is uncomfortable to be new at something in front of people half your age. That discomfort is fair, and it is also the one item on this list you can remove almost completely by choosing when and where you go. My post on [the first session and the anxiety around it](/blog/first-session-back-skatepark-anxiety/) was written for people returning after years away, but the plan in it works just as well if you are starting from nothing.
+
+If you are reading this at 50 and wondering whether the answer still holds, it does. I have made that case separately in [why 52 might be the right age to start](/blog/why-52-is-the-right-age-to-start-skateboarding/).
+
+## A first step for this week
+
+Pick one of two things.
+
+The first is to look for a session with an age on the door. Search your city plus "30+ skate night" or "old man night", ask at the nearest skate shop, and check the [groups directory](/directory/groups/) on this site. If you are in Portland, the [Commonwealth 30+ Night listing](/directory/groups/us/commonwealth-30-plus-night-portland-or/) has the details, including the waiver you need on file before you skate. Our guide to [finding other older skaters in your city](/blog/finding-other-adult-skaters/) covers the other places to look.
+
+The second, if nothing like that exists near you, is to take a board to a park or an empty stretch of smooth pavement at the quietest hour your week allows, and spend twenty minutes pushing and rolling in a straight line. That counts as a first session.
+
+Whichever you choose, say hello to the nearest person when you arrive. In a month or two somebody newer than you will turn up looking unsure of themselves, and you can say hello to them as well.
 
 
 ### What Supplements Actually Help Adult Skaters' Joints
@@ -5283,7 +5447,7 @@ Before you judge the deck, peel off the old grip tape and unbolt both trucks. Gr
 
 With the bare deck in your hands, press along the edges, nose, tail, and mounting holes, then sight down the length of the board from nose to tail and set it on a flat table or floor to check for warping. Years of heat and humidity swings in a garage or basement can weaken the glue between the maple plies or twist the wood out of plane. If the board simply feels a little flat or has lost its old pop, that is a performance compromise rather than an immediate hazard. Any crack anywhere on the wood, any soft give, any separation between the layers, or any twist that keeps the two truck mounting surfaces from sitting in the same flat plane is a reason to retire the deck to the wall. A warped deck leaves the trucks misaligned so the board rocks or tracks unpredictably, and a structurally compromised deck can snap suddenly under your weight.
 
-Metal trucks hold up to sitting far better than wood, so they are usually the part worth saving if you take them apart first. The urethane bushings and the small urethane pivot cup inside the baseplate harden, crack, or crumble with age. A bad pivot cup lets the hanger rock loosely in the baseplate and makes steering unpredictable even when the kingpin nut is tight, so swap both the bushings and the pivot cups before you ride.
+Metal trucks hold up to sitting far better than wood, so they are usually the part worth saving if you take them apart first. The urethane bushings and the small urethane pivot cup inside the baseplate harden, crack, or crumble with age. A bad pivot cup lets the hanger rock loosely in the baseplate and makes steering unpredictable even when [the kingpin nut is tight](/blog/how-tight-should-skateboard-trucks-be/), so swap both the bushings and the pivot cups before you ride.
 
 While the trucks are disassembled, check the metal itself. Make sure the kingpin isn't bent, cracked, or stripped, and check that the kingpin nut still tightens down firmly. Sight down each hanger and baseplate to see that nothing is bent or stress-cracked; light surface rust cleans off, but deep pitting or a crack means retiring the truck. If one truck fails inspection and you cannot find the exact same model, axle width, and height to replace it, replace both trucks as a matched pair so the board doesn't steer asymmetrically or sit at two different heights. Spin a wheel on each axle to check that the axle is straight and the threads and axle nuts hold tight, and replace worn mounting bolts.
 
@@ -5337,7 +5501,7 @@ Passing this check means you're ready to start reloading the joint under real co
 
 Treat the three checks above as warning signs, not a clearance you can grant yourself. Failing one tells you clearly that you're not ready. Passing all three is more limited than it feels — it rules out the obvious red flags, but a professional assessment covers ground this checklist can't: injury-specific diagnosis, actual stability testing rather than a felt sense of "not wobbly," proprioception, and functional tests built around the specific movement that hurt you. That gap matters most for anything beyond a mild strain — a sprain that never fully swelled down, a tendon that's been nagging for weeks, anything where you're not entirely sure how bad it was to begin with.
 
-Get an actual clearance from a physiotherapist or your surgeon, rather than relying on this checklist alone, if you had a fracture, a joint that felt unstable, swelling that lasted more than a few days, a ligament or tendon injury that's taken more than a couple of weeks to feel normal, or you're returning after any surgery. This self-check is a reasonable sanity check for a minor, short-lived strain that's already resolved — it is not a substitute for a professional's eyes on anything more serious than that.
+Get an actual clearance from a physiotherapist or your surgeon, rather than relying on this checklist alone, if you had a fracture, a joint that felt unstable, swelling that lasted more than a few days, a ligament or tendon injury that's taken more than a couple of weeks to feel normal, or you're returning after any surgery. For a wrist specifically, the [broken wrist recovery timeline](/blog/broken-wrist-skateboarding-recovery-return/) lays out the stages and the questions to take to that appointment. This self-check is a reasonable sanity check for a minor, short-lived strain that's already resolved — it is not a substitute for a professional's eyes on anything more serious than that.
 
 The instinct to trust "it doesn't hurt anymore" is understandable — it's the most obvious signal available, and for most of life, it's a perfectly good one. Skating just asks more of a joint than most daily activity does, which is exactly why it needs a better test than pain alone.
 
@@ -6189,7 +6353,7 @@ Cupped metal washers wrap around the top edge of the bushing and restrict how fa
 
 When you pick up new bushings at a [core skate shop](/directory/shops/), check that the bushing height matches your truck brand. Independent, Ace, and Venture use standard height bushings, while Thunder trucks and low-geometry trucks use slightly shorter cushions; forcing a tall bushing onto a short kingpin leaves the nylon lock ring unengaged.
 
-Tighten the new kingpin nut until it sits flush with the top of the kingpin bolt and no urethane is bulging over the washer lip. New bushings always feel slightly stiff for the first twenty minutes as the urethane seats into the hanger pocket. Skate two short flatground sessions before adding a quarter-turn of tension, and add a [1/8-inch riser or shock pad](/blog/skateboard-riser-pads-vs-shock-pads-older-skaters/) if you run [wheels 56mm or larger](/blog/wheel-hardness-guide-for-adult-skaters/) so your bushings can do their job without wheel bite.
+Tighten the new kingpin nut until it sits flush with the top of the kingpin bolt and no urethane is bulging over the washer lip. New bushings always feel slightly stiff for the first twenty minutes as the urethane seats into the hanger pocket. Skate two short flatground sessions before [adding a quarter-turn of tension](/blog/how-tight-should-skateboard-trucks-be/), and add a [1/8-inch riser or shock pad](/blog/skateboard-riser-pads-vs-shock-pads-older-skaters/) if you run [wheels 56mm or larger](/blog/wheel-hardness-guide-for-adult-skaters/) so your bushings can do their job without wheel bite.
 
 
 ### Skateboard Truck Mounting Holes: Old-School vs New-School Bolt Patterns
@@ -8577,7 +8741,7 @@ The case against 'too late': lower ego investment, sharper risk judgment, and st
 
 I run a weekly session that's brought in a steady trickle of first-timers over the years, and the ones who ask the most careful, most apologetic version of "is this a stupid idea at my age" are almost always in their early 50s. Not the 60-somethings — they've usually already made peace with not caring what anyone thinks. The 52-year-olds are the ones still doing the math, still half-convinced they missed the window.
 
-I want to make the opposite case directly: 52 isn't an age you're stuck starting at despite everything working against you. In several concrete ways, it's a genuinely good age to start from scratch, not just an acceptable one.
+I want to make the opposite case directly: 52 isn't an age you're stuck starting at despite everything working against you. In several concrete ways, it's a genuinely good age to start from scratch, not just an acceptable one. (If you're asking the same question two decades earlier, I've answered it separately in [is 30 too old to start skateboarding?](/blog/is-30-too-old-to-start-skateboarding/))
 
 ## You're not fighting your own ego
 
@@ -8984,7 +9148,7 @@ What guards change is narrower. On the falls where a hand does make contact desp
 
 ## What to actually buy
 
-This site's [protective gear guide](/blog/safety-gear-guide/) covers specific brands and the full buying criteria. The one addition worth calling out here: guards don't all size the same way — some go by wrist circumference, others by hand or palm circumference around the knuckles — so measure against the specific model's chart rather than assuming, since a guard sized off the wrong measurement lets the splint shift out of position exactly when you need it. Expect to pay roughly $25–45 for a basic pair with a proper rigid splint, and more for the leather glove-style guards that guide also recommends — small money either way against six to eight weeks in a cast, which is the realistic recovery time for a broken wrist in your 40s or 50s, often longer than it would have taken at 16.
+This site's [protective gear guide](/blog/safety-gear-guide/) covers specific brands and the full buying criteria. The one addition worth calling out here: guards don't all size the same way — some go by wrist circumference, others by hand or palm circumference around the knuckles — so measure against the specific model's chart rather than assuming, since a guard sized off the wrong measurement lets the splint shift out of position exactly when you need it. Expect to pay roughly $25–45 for a basic pair with a proper rigid splint, and more for the leather glove-style guards that guide also recommends — small money either way against six to eight weeks in a cast, which is the realistic recovery time for a broken wrist in your 40s or 50s, often longer than it would have taken at 16. (If you are already in that cast, the [broken wrist recovery timeline](/blog/broken-wrist-skateboarding-recovery-return/) covers what comes next.)
 
 ## The part that's entirely up to you
 
