@@ -24,6 +24,8 @@ flock -n 9 || { log "Another run is in progress."; exit 0; }
 
 cleanup() {
   local code=$?
+  # gh cannot run from a directory that no longer exists.
+  cd "$REPO"
   git worktree remove --force "$TREE" 2>/dev/null || true
   if [ "$code" -ne 0 ]; then
     log "Failed with exit code $code."
