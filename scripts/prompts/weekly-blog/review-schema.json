@@ -1,0 +1,13 @@
+{
+  "type": "object",
+  "properties": {
+    "verdict": { "type": "string", "enum": ["PASS", "FAIL"] },
+    "voice": { "type": "boolean" },
+    "human": { "type": "boolean" },
+    "facts": { "type": "boolean" },
+    "intent": { "type": "boolean" },
+    "problems": { "type": "array", "items": { "type": "string" } },
+    "notes": { "type": "string" }
+  },
+  "required": ["verdict", "voice", "human", "facts", "intent", "problems", "notes"]
+}
