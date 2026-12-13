@@ -11,7 +11,8 @@ DRY_RUN=false
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 BASE="${WEEKLY_BLOG_BASE:-origin/main}"   # overridden only to rehearse an unmerged version
 STATE="$REPO/.agent-state/weekly-blog"
-TREE="$STATE/tree"
+# Outside the repo: nested inside it, the build picks up the parent checkout's tsconfig.
+TREE="${XDG_CACHE_HOME:-$HOME/.cache}/concretecomeback-weekly-blog/tree"
 WORK=".agent-state/weekly-blog"           # inside the worktree, gitignored
 PROMPTS="scripts/prompts/weekly-blog"
 BRANCH="blog/weekly-$(date -u +%F)"
@@ -19,7 +20,7 @@ WRITERS=("Sam Torres" "Jo Fairweather" "Marcus Webb")
 MAX_REVISIONS=2
 REVIEW_MODEL="gemini-4-neon-high"         # a different maker's model from the one that writes
 ISSUE_TITLE="Weekly blog run failed"
-mkdir -p "$STATE"
+mkdir -p "$STATE" "$(dirname "$TREE")"
 cd "$REPO"
 
 log() { echo "[$(date -u +%FT%TZ)] $*"; }
@@ -213,13 +214,15 @@ for writer in "${WRITERS[@]}"; do
   fi
 done
 [ "$done_count" -gt 0 ] || { log "No post passed."; exit 1; }
+# Name the branch now, so a failure below does not lose the finished posts.
+git switch -q -C "$BRANCH"
+log "Posts saved on local branch $BRANCH."
 
 npx astro check
 npm test
 npm run build
 git add public/llms-full.txt
 git commit -q -m "chore(blog): regenerate llms-full.txt"
-git switch -q -C "$BRANCH"
 
 if $DRY_RUN; then
   log "Dry run: nothing pushed. $done_count of ${#WRITERS[@]} posts passed."
