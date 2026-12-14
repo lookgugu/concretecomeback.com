@@ -414,6 +414,11 @@
     "lng": -72.902,
     "source": "Hamden, South Central Connecticut Planning Region, Connecticut, United States"
   },
+  "US|connecticut|manchester": {
+    "lat": 41.7834,
+    "lng": -72.5232,
+    "source": "Manchester, Capitol Planning Region, Connecticut, United States"
+  },
   "US|connecticut|new haven": {
     "lat": 41.3082,
     "lng": -72.9251,
@@ -499,6 +504,11 @@
     "lng": -84.6155,
     "source": "Kennesaw, Cobb County, Georgia, United States"
   },
+  "US|georgia|newnan": {
+    "lat": 33.3807,
+    "lng": -84.7997,
+    "source": "Newnan, Coweta County, Georgia, United States"
+  },
   "US|hawaii|honolulu": {
     "lat": 21.3045,
     "lng": -157.8557,
@@ -583,6 +593,11 @@
     "lat": 39.7683,
     "lng": -86.1584,
     "source": "Indianapolis, Center Township, Marion County, Indiana, United States"
+  },
+  "US|indiana|valparaiso": {
+    "lat": 41.4673,
+    "lng": -87.0604,
+    "source": "Valparaiso, Porter County, Indiana, United States"
   },
   "US|iowa|ames": {
     "lat": 42.0268,
@@ -748,6 +763,11 @@
     "lat": 42.1924,
     "lng": -70.7262,
     "source": "Scituate, Plymouth County, Massachusetts, United States"
+  },
+  "US|massachusetts|taunton": {
+    "lat": 41.9019,
+    "lng": -71.0931,
+    "source": "Taunton, Bristol County, Massachusetts, United States"
   },
   "US|massachusetts|weymouth": {
     "lat": 42.2212,
@@ -1004,6 +1024,11 @@
     "lng": -78.6391,
     "source": "Raleigh, Wake County, North Carolina, United States"
   },
+  "US|north carolina|spindale": {
+    "lat": 35.3575,
+    "lng": -81.9312,
+    "source": "Spindale, Rutherford County, North Carolina, 28160, United States"
+  },
   "US|north dakota|bismarck": {
     "lat": 46.8083,
     "lng": -100.7837,
@@ -1038,6 +1063,11 @@
     "lat": 40.0581,
     "lng": -82.4013,
     "source": "Newark, Licking County, Ohio, 43055, United States"
+  },
+  "US|ohio|wilmington": {
+    "lat": 39.4453,
+    "lng": -83.8285,
+    "source": "Wilmington, Clinton County, Ohio, 45177, United States"
   },
   "US|oklahoma|broken arrow": {
     "lat": 36.0526,
@@ -1103,6 +1133,11 @@
     "lat": 40.4087,
     "lng": -80.0834,
     "source": "Carnegie, Allegheny County, Pennsylvania, United States"
+  },
+  "US|pennsylvania|doylestown": {
+    "lat": 40.31,
+    "lng": -75.1305,
+    "source": "Doylestown, Bucks County, Pennsylvania, 18901, United States"
   },
   "US|pennsylvania|philadelphia": {
     "lat": 39.9527,
@@ -1183,6 +1218,11 @@
     "lat": 35.146,
     "lng": -90.0518,
     "source": "Memphis, Shelby County, West Tennessee, Tennessee, United States"
+  },
+  "US|tennessee|murfreesboro": {
+    "lat": 35.846,
+    "lng": -86.3921,
+    "source": "Murfreesboro, Rutherford County, Middle Tennessee, Tennessee, United States"
   },
   "US|tennessee|nashville": {
     "lat": 36.1623,
@@ -1410,8 +1450,8 @@
     "source": "derived: mean of 19 listed UK cities"
   },
   "US": {
-    "lat": 39.1204,
-    "lng": -94.2212,
-    "source": "derived: mean of 226 listed US cities"
+    "lat": 39.0881,
+    "lng": -93.8356,
+    "source": "derived: mean of 233 listed US cities"
   }
 }

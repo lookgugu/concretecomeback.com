@@ -24,4 +24,4 @@ addedDate: 2025-09-15
 tags: ["beginner-friendly", "city-park", "midwest", "supervised"]
 ---
 
-Grant Park Skate Park is one of the best options for adult beginners in the Chicago area. The layout avoids steep drops and deep bowls, focusing on flowing, navigable terrain that builds confidence without demanding high-level skills.
+Grant Park Skate Park is one of the best options for older beginners in the Chicago area. The layout avoids steep drops and deep bowls, focusing on flowing, navigable terrain that builds confidence without demanding high-level skills. For another lit concrete session southeast across the Indiana state line, pair it with [Flounder & Friends Skatepark](/directory/parks/us/flounder-and-friends-skatepark-valparaiso-in) in Valparaiso.
