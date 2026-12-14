@@ -32,7 +32,6 @@ Derived from the existing corpus and editorial practice. Bios support documented
 * **Tone**: Direct, street/park-grounded, realistic about aging reflexes. Keeps uncertainty and ends on an ordinary practical choice. Avoids guaranteed adaptation timelines, youthful-versus-old stereotypes, and borrowed therapist authority.
 * **Exemplars**:
   * `src/content/blog/kelly-slater-comeback-lessons-for-adult-skaters.md`
-  * `src/content/blog/getting-back-on-board.md`
   * `src/content/blog/building-confidence-at-40.md`
   * `src/content/blog/breaking-the-adult-skating-plateau.md`
 
