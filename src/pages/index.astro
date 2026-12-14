@@ -12,16 +12,9 @@ const allShops  = await getCollection('shops');
 const allGroups = await getCollection('groups');
 const allPosts  = await getCollection('blog', ({ data }) => !data.draft);
 
-const featuredPosts = allPosts
-  .filter((p) => p.data.featured)
+const newestPosts = allPosts
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
   .slice(0, 3);
-
-const fallbackPosts = allPosts
-  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
-  .slice(0, 3);
-
-const displayPosts = featuredPosts.length >= 3 ? featuredPosts : fallbackPosts;
 
 const jsonLd = [
   {
@@ -73,7 +66,7 @@ const jsonLd = [
     shopCount={allShops.length}
     groupCount={allGroups.length}
   />
-  <FeaturedPosts posts={displayPosts} />
+  <FeaturedPosts posts={newestPosts} />
 
   <!-- CTA section -->
   <section class="bg-concrete-800 text-white py-16">
