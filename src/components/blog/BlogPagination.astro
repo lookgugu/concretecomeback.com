@@ -1,6 +1,7 @@
 ---
 import type { Page } from 'astro';
 import type { CollectionEntry } from 'astro:content';
+import { withTrailingSlash } from '../../scripts/internal-href.js';
 
 interface Props {
   page: Page<CollectionEntry<'blog'>>;
@@ -11,7 +12,7 @@ const { page } = Astro.props;
   <nav aria-label="Blog pagination" class="mt-12 flex items-center justify-center gap-4">
     {page.url.prev ? (
       <a
-        href={page.url.prev}
+        href={withTrailingSlash(page.url.prev)}
         rel="prev"
         class="px-5 py-2 border border-concrete-300 rounded-lg text-concrete-600 hover:border-skate-orange hover:text-skate-orange-ink transition-colors font-medium text-sm no-underline whitespace-nowrap"
       >
@@ -27,7 +28,7 @@ const { page } = Astro.props;
 
     {page.url.next ? (
       <a
-        href={page.url.next}
+        href={withTrailingSlash(page.url.next)}
         rel="next"
         class="px-5 py-2 border border-concrete-300 rounded-lg text-concrete-600 hover:border-skate-orange hover:text-skate-orange-ink transition-colors font-medium text-sm no-underline whitespace-nowrap"
       >
