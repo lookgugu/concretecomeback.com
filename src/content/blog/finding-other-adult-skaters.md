@@ -12,7 +12,7 @@ Skating alone is fine. Skating with people your own age — who know what it's l
 
 ## Start at the park, at the right time
 
-Most adult skaters at public parks show up during off-peak hours — weekday mornings and early afternoons, before school lets out. If you show up at 3pm on a Saturday, you're skating with teenagers. Show up at 9am on a Tuesday, and you'll often find a handful of adults in their 30s, 40s, and 50s.
+Most adult skaters at public parks show up during off-peak hours — weekday mornings and early afternoons, before school lets out. If you show up at 3pm on a Saturday, you're skating with teenagers. Show up at 9am on a Tuesday, and you'll often find a handful of adults in their 30s, 40s, and 50s. (If you're at the young end of that range and wondering whether you count, see [is 30 too old to start skateboarding?](/blog/is-30-too-old-to-start-skateboarding/))
 
 Be patient. Show up consistently. Introduce yourself. The adult skater network at any given park is informal, but it exists.
 

@@ -12,7 +12,7 @@ draft: false
 
 I run a weekly session that's brought in a steady trickle of first-timers over the years, and the ones who ask the most careful, most apologetic version of "is this a stupid idea at my age" are almost always in their early 50s. Not the 60-somethings — they've usually already made peace with not caring what anyone thinks. The 52-year-olds are the ones still doing the math, still half-convinced they missed the window.
 
-I want to make the opposite case directly: 52 isn't an age you're stuck starting at despite everything working against you. In several concrete ways, it's a genuinely good age to start from scratch, not just an acceptable one.
+I want to make the opposite case directly: 52 isn't an age you're stuck starting at despite everything working against you. In several concrete ways, it's a genuinely good age to start from scratch, not just an acceptable one. (If you're asking the same question two decades earlier, I've answered it separately in [is 30 too old to start skateboarding?](/blog/is-30-too-old-to-start-skateboarding/))
 
 ## You're not fighting your own ego
 
