@@ -11,7 +11,7 @@ const formattedDate = pubDate.toLocaleDateString('en-US', { year: 'numeric', mon
 ---
 <article class="bg-white border border-concrete-200 rounded-xl overflow-hidden shadow-card hover:shadow-card-hover hover:border-concrete-300 transition-[box-shadow,border-color] flex flex-col">
   {heroImage && (
-    <a href={`/blog/${entry.id}`} class="block overflow-hidden min-h-0 min-w-0 no-underline" tabindex="-1" aria-hidden="true">
+    <a href={`/blog/${entry.id}/`} class="block overflow-hidden min-h-0 min-w-0 no-underline" tabindex="-1" aria-hidden="true">
       <img
         src={heroImage}
         alt={heroImageAlt ?? title}
@@ -30,7 +30,7 @@ const formattedDate = pubDate.toLocaleDateString('en-US', { year: 'numeric', mon
     </div>
 
     <h3 class="font-display text-lg text-concrete-900 leading-snug mb-2">
-      <a href={`/blog/${entry.id}`} class="hover:text-skate-orange-ink transition-colors no-underline">
+      <a href={`/blog/${entry.id}/`} class="hover:text-skate-orange-ink transition-colors no-underline">
         {title}
       </a>
     </h3>

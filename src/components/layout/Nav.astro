@@ -22,7 +22,7 @@ const isActive = (path: string) =>
       <!-- Desktop nav -->
       <div class="hidden md:flex items-center gap-1">
         <a
-          href="/blog"
+          href="/blog/"
           class:list={['nav-link', { 'nav-link--active': isActive('/blog') }]}
         >Blog</a>
 
@@ -36,17 +36,17 @@ const isActive = (path: string) =>
           </summary>
           <ul class="absolute top-full left-0 mt-1 w-44 bg-white rounded-lg shadow-lg border border-concrete-100 py-1 z-50">
             <li>
-              <a href="/directory/parks" class="block px-4 py-2 text-sm text-concrete-700 hover:bg-concrete-50 hover:text-skate-orange-ink">
+              <a href="/directory/parks/" class="block px-4 py-2 text-sm text-concrete-700 hover:bg-concrete-50 hover:text-skate-orange-ink">
                 Skate Parks
               </a>
             </li>
             <li>
-              <a href="/directory/shops" class="block px-4 py-2 text-sm text-concrete-700 hover:bg-concrete-50 hover:text-skate-orange-ink">
+              <a href="/directory/shops/" class="block px-4 py-2 text-sm text-concrete-700 hover:bg-concrete-50 hover:text-skate-orange-ink">
                 Local Shops
               </a>
             </li>
             <li>
-              <a href="/directory/groups" class="block px-4 py-2 text-sm text-concrete-700 hover:bg-concrete-50 hover:text-skate-orange-ink">
+              <a href="/directory/groups/" class="block px-4 py-2 text-sm text-concrete-700 hover:bg-concrete-50 hover:text-skate-orange-ink">
                 Groups
               </a>
             </li>
@@ -54,17 +54,17 @@ const isActive = (path: string) =>
         </details>
 
         <a
-          href="/faq"
+          href="/faq/"
           class:list={['nav-link', { 'nav-link--active': isActive('/faq') }]}
         >FAQ</a>
 
         <a
-          href="/about"
+          href="/about/"
           class:list={['nav-link', { 'nav-link--active': isActive('/about') }]}
         >About</a>
 
         <a
-          href="/submit"
+          href="/submit/"
           class="ml-3 px-4 py-2 bg-skate-orange text-concrete-900 rounded-md font-semibold text-sm hover:opacity-90 transition-opacity min-h-0"
         >
           Submit a Listing
@@ -79,13 +79,13 @@ const isActive = (path: string) =>
           </svg>
         </summary>
         <div class="mobile-nav-panel fixed inset-0 top-16 bg-concrete-900/95 z-30 p-6 flex flex-col gap-4">
-          <a href="/blog" class="mobile-nav-link">Blog</a>
-          <a href="/directory/parks" class="mobile-nav-link">Skate Parks</a>
-          <a href="/directory/shops" class="mobile-nav-link">Local Shops</a>
-          <a href="/directory/groups" class="mobile-nav-link">Groups</a>
-          <a href="/faq" class="mobile-nav-link">FAQ</a>
-          <a href="/about" class="mobile-nav-link">About</a>
-          <a href="/submit" class="mt-2 px-4 py-3 bg-skate-orange text-concrete-900 rounded-md font-semibold text-center whitespace-nowrap">
+          <a href="/blog/" class="mobile-nav-link">Blog</a>
+          <a href="/directory/parks/" class="mobile-nav-link">Skate Parks</a>
+          <a href="/directory/shops/" class="mobile-nav-link">Local Shops</a>
+          <a href="/directory/groups/" class="mobile-nav-link">Groups</a>
+          <a href="/faq/" class="mobile-nav-link">FAQ</a>
+          <a href="/about/" class="mobile-nav-link">About</a>
+          <a href="/submit/" class="mt-2 px-4 py-3 bg-skate-orange text-concrete-900 rounded-md font-semibold text-center whitespace-nowrap">
             Submit a Listing
           </a>
         </div>

@@ -9,19 +9,19 @@ const groups = await getCollection('groups');
 
 const sections = [
   {
-    href: '/directory/parks',
+    href: '/directory/parks/',
     title: 'Skate Parks',
     description: 'Parks welcoming to older skaters across the US, UK, Canada, and Australia, rated for difficulty, surface type, features, and facilities.',
     count: parks.length,
   },
   {
-    href: '/directory/shops',
+    href: '/directory/shops/',
     title: 'Local Skateboard Shops',
     description: 'Brick-and-mortar shops with knowledgeable staff who understand what returning older skaters need.',
     count: shops.length,
   },
   {
-    href: '/directory/groups',
+    href: '/directory/groups/',
     title: 'Groups & Communities',
     description: 'In-person meetup groups and online communities for older skaters.',
     count: groups.length,
@@ -33,7 +33,7 @@ const sections = [
   description="Browse our directory of parks welcoming to older skaters, helpful local skateboard shops, and older-skater communities in the US, UK, Canada, and Australia."
 >
   <div class="max-w-6xl mx-auto px-4 sm:px-6 pb-16">
-    <Breadcrumb crumbs={[{ label: 'Directory', href: '/directory' }]} />
+    <Breadcrumb crumbs={[{ label: 'Directory', href: '/directory/' }]} />
 
     <div class="mb-10">
       <h1 class="text-3xl sm:text-4xl font-display text-concrete-900">Directory</h1>
