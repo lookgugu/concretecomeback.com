@@ -2,7 +2,7 @@
 # Generated for LLM and AI agent ingestion
 # Source: https://concretecomeback.com
 # llms.txt: https://concretecomeback.com/llms.txt
-# Date: 2026-12-14T08:32:45.431Z
+# Date: 2026-12-16T03:27:31.826Z
 #
 # This file contains all blog posts and directory listings in plain text.
 # Use /llms.txt for a concise summary. Use this file for complete content.
@@ -9684,6 +9684,18 @@ The 555 Monroe Skatepark is a vital community space in downtown Grand Rapids, bu
 Because the park opens early at 8 AM, it offers great flexibility for older skaters balancing work and family. Early morning sessions are perfectly viable here when you want to avoid the peak afternoon rush. Be sure to visit **Premier Skateshop** nearby for gear and advice.
 
 
+### 8th Street Gateway Skate Park (Wheelsports Garden)
+Opened in November 2026 inside Bentonville's 110-acre 8th Street Gateway Park, pairing a 40,000-square-foot California Skateparks concrete park with distinct skill-level zones and a separate asphalt pump track in the wider park complex.
+Location: Bentonville, Arkansas, US
+Website: https://www.bentonville.ar.gov/1134/8th-Street-Gateway-Park
+
+Opened in November 2026 as the Wheelsports Garden centerpiece of Bentonville's 110-acre 8th Street Gateway Park, this 40,000-square-foot poured-concrete facility designed and built by California Skateparks is built at a scale that naturally separates riders by comfort level. The footprint spreads out across a street-style plaza (with ledges, rails, stairs, hips, and quarter-pipes), a large flow bowl, a deeper pool bowl with pool steps, and a transition section featuring a cradle, all tucked into landscaped green space with a Central Yard comfort station and shaded seating nearby.
+
+For older skaters easing back into regular sessions, two things stand out. First, the wider 8th Street Gateway Park includes a separate asphalt pump track and paved greenway paths where you can warm up your knees and carving balance on low-impact rollers before rolling onto the main concrete. Second, the generous 40,000-square-foot layout lets you stick to lower perimeter ledges and gentle plaza banks while advanced riders cycle through the deep pool and cradle.
+
+Keep a few practical caveats in mind. Although Bentonville Parks and Trails rules set general park hours from sunrise to 11:00pm and light poles border parts of the complex, the city has not yet published a dedicated skatepark floodlighting schedule online, so verify evening lighting locally before counting on after-dark laps (for guaranteed stadium lights until 11:00pm across town, head to [Memorial Park Skatepark](/directory/parks/us/memorial-park-skatepark-bentonville-ar)). The facility is unsupervised and shared with BMX bikes and scooters, and as a flagship Northwest Arkansas destination it draws heavy weekend afternoon crowds, making weekday mornings the calmest time to ride. You can also pair a regional trip with [Bob Henry Park Skatepark](/directory/parks/us/bob-henry-park-skatepark-siloam-springs-ar) in Siloam Springs.
+
+
 ### Alamosa Skate Park
 A fully lit 35,000-square-foot City of Albuquerque poured-concrete skatepark on the Westside, open until 11pm in summer and 10pm in winter with a plaza-style street course separated from two bowls and a concrete full pipe.
 Location: Albuquerque, New Mexico, US
@@ -9786,7 +9798,7 @@ Website: https://arvada.org/explore/parks-and-trails/arvada-skatepark
 
 The Arvada Skate Park is a massive 40,000-square-foot concrete park located right next to the Apex Center. Its extensive footprint naturally separates different riding zones, meaning returning beginners can comfortably learn in the beginner-friendly mini-ramp and mellow transition areas while advanced skaters use the deep bowls.
 
-Because it operates from sunrise to 10:00 PM with adequate lighting, it is a convenient option for adults fitting in a session before or after the workday. The sheer scale helps thin out the crowds, making it less intimidating for older skaters taking their first drops in years.
+Because it operates from sunrise to 10:00 PM with adequate lighting, it is a convenient option for adults fitting in a session before or after the workday. The sheer scale helps thin out the crowds, making it less intimidating for older skaters taking their first drops in years. Heading west up I-70 into the foothills, you can also catch evening sessions under the lights at [Idaho Springs Skatepark](/directory/parks/us/idaho-springs-skatepark-co).
 
 
 ### Asheville Skatepark
@@ -9828,7 +9840,7 @@ Located roughly 30 minutes northwest of downtown Chicago in Elk Grove Village, A
 
 Both spaces offer approachable starting points. On the outdoor concrete, begin in the lower-impact perimeter section—featuring benches, a wide manual pad/slappy curb, and a low flat bar—before linking into the larger transition and street obstacles. Inside the winter facility, Elk Grove Park District restricts the floor strictly to skateboards, inline skates, and quad skates (no bicycles and no scooters), keeping traffic predictable for returning riders working on ramp fundamentals.
 
-Plan around several important operational caveats. The indoor skatepark is closed every year from April 1 through October 31 and has no interior heat, so staff close the doors whenever outside air temperatures drop below 11 degrees Fahrenheit or weather becomes unsafe—call 847-427-8195 before making a cold-weather drive. Helmets are mandatory at all times on the indoor floor (available to rent for $3 with valid ID, and proof of residency is required for the $4 resident rate). Outside, the concrete park is unsupervised and welcomes BMX bikes and scooters alongside skateboards. Pair a northwest suburban session with Wednesday 30+ nights at [Asylum Skatepark](/directory/parks/us/asylum-skatepark-round-lake-il) in Round Lake, lakefront lights at [Wilson Skate Park](/directory/parks/us/wilson-skate-park-chicago-il), or a gear stop at [Uprise Skateshop](/directory/shops/us/uprise-chicago-il) in Chicago.
+Plan around several important operational caveats. The indoor skatepark is closed every year from April 1 through October 31 and has no interior heat, so staff close the doors whenever outside air temperatures drop below 11 degrees Fahrenheit or weather becomes unsafe—call 847-427-8195 before making a cold-weather drive. Helmets are mandatory at all times on the indoor floor (available to rent for $3 with valid ID, and proof of residency is required for the $4 resident rate). Outside, the concrete park is unsupervised and welcomes BMX bikes and scooters alongside skateboards. Pair a northwest suburban session with Wednesday 30+ nights at [Asylum Skatepark](/directory/parks/us/asylum-skatepark-round-lake-il) in Round Lake, lit concrete until 11pm at [York Commons Skate Park](/directory/parks/us/york-commons-skate-park-elmhurst-il) in Elmhurst, lakefront lights at [Wilson Skate Park](/directory/parks/us/wilson-skate-park-chicago-il), or a gear stop at [Uprise Skateshop](/directory/shops/us/uprise-chicago-il) in Chicago.
 
 
 ### Bachman Lake Skatepark
@@ -9911,6 +9923,18 @@ Website: https://www.jerseycitynj.gov/news/pressreleases2020/jcopensskateparkwit
 Set inside the 17-acre remediated grounds of Berry Lane Park in Jersey City's Bergen-Lafayette neighborhood, Berry Lane Skatepark is a 12,000-square-foot cast-in-place concrete facility designed by SITE Design Group and funded in partnership with the Jersey City Redevelopment Agency, the Hudson County Open Space Trust Fund, and The Skatepark Project. As the first poured-in-place concrete skatepark in Hudson County, the park sits directly adjacent to a 2,000-square-foot park pavilion equipped with public restrooms, benches, walkways, and bike racks, with direct transit access from the Garfield Avenue Hudson-Bergen Light Rail station and nearby Citi Bike docks.
 
 SITE Design Group organized the slab so older skaters can warm up on low-consequence terrain before dropping into deeper transition. One side of the park features a dedicated backyard-style bowl with a clamshell pocket, a built-in bank, and an extended shallow quarter-pipe section that can be ridden back and forth like a mini-ramp, while the street plaza stretches out across flatground corridors with a pump bump, roller, layback bank, hipped quarter-pipes, a bump-to-ledge, an A-frame ledge combo, a split-level A-frame with gap, a flat rail over a gap, and a 3-stair rail. Keep a few operational caveats in mind: the skatepark is an unlit dawn-to-dusk facility without dedicated overhead floodlighting on the concrete, operates as an unsupervised all-wheel park where bikes and scooters share the lines during busy after-school hours, and is best visited on weekday mornings for calm sessions. You can easily pair a Hudson County session here with [Sayreville Skatepark](/directory/parks/us/sayreville-skatepark-nj) down the Turnpike, or hop across the Hudson River into Manhattan to visit [Labor Skateshop](/directory/shops/us/labor-skateshop-new-york-ny) and [Pier 62 Skatepark](/directory/parks/us/pier-62-skatepark-new-york-ny).
+
+
+### Blake Baldwin Skate Park (Andrews Park)
+A 20,000-square-foot American Ramp Company poured-concrete skatepark in Norman's Andrews Park opened in November 2020 with overhead night lighting until 11pm, separating a deep-end bowl from a mini-ramp and an approachable street and transition plaza.
+Location: Norman, Oklahoma, US
+Website: https://www.normanok.gov/residents-visitors/parks-recreation/parks/andrews-park
+
+Opened in November 2020 on the site of Norman's original skatepark inside central Andrews Park, Blake Baldwin Skate Park gives central Oklahoma 20,000 square feet of smooth in-ground poured concrete built by American Ramp Company. The layout spreads its obstacles cleanly across distinct zones: a large bowl with a deep end sits off to one side, separated from a mini-ramp and a wide street plaza lined with ledges, a flat rail, quarter-pipes, banks, kickers, and stair sets with handrails.
+
+For older skaters shaking off rust, the combination of space and evening lighting makes this an easy spot to work back into rhythm. You can warm up on the open flatground, mellow banks, and mini-ramp without crossing into the deeper bowl traffic, and overhead lights keep the concrete lit until 11:00pm so you can skate after work or dodge peak Oklahoma summer heat. Local beginner skaters consistently praise the friendly community feel and manageable obstacle progression.
+
+Plan around a few practical caveats. Multiple visitor reports note that the park's on-site restrooms are sometimes locked, so do not rely on them being open during every session. Andrews Park also hosts a splash pad (Memorial Day through Labor Day), playgrounds, and a 500-seat amphitheater that bring busy weekend family crowds, making weekday mornings or later lit evenings the quietest windows. Like most municipal facilities in Oklahoma, the park is unsupervised and concrete stays slick until dry after storms. Pair a metro session here with [Mat Hoffman Action Sports Park](/directory/parks/us/mat-hoffman-action-sports-park-okc) in Oklahoma City or [Mathis Skate Park](/directory/parks/us/mathis-skate-park-edmond-ok) north of the metro in Edmond.
 
 
 ### Blake Doyle Skatepark
@@ -10108,7 +10132,7 @@ Website: https://www.cdaid.org/government/departments/parks-and-recreation/park-
 
 Set next to the historic Memorial Field grandstand along Northwest Boulevard and Mullan Avenue, Coeur d'Alene Skatepark is a 14,000-square-foot poured-concrete facility designed and built by Evergreen Skateparks as part of the city's Four Corners park renewal. Equipped with overhead lighting for evening sessions, the park replaces the city's original 1995 setup with glass-smooth concrete engineered for continuous, low-impact flow.
 
-What makes the layout especially welcoming for older skaters is Evergreen's two-part design: 10,000 square feet of open street "skate plaza" (banks, ledges, manual pads, flat bars, and stairs) paired with 4,000 square feet of sculpted "moonscape"—a lunar-inspired zone of mellow, rolling bumps, curves, and pocket transitions where you can pump and carve endless laps without committing to vertical coping. Because the park is shared with BMX riders and scooters and serves as a major regional stop along the I-90 corridor, summer afternoons get lively; aim for morning or lit evening sessions for the most room, and note that the adjacent Memorial Park lot enforces seasonal paid parking rates from May through September. You can easily pair an Inland Northwest trip here with [Hillyard Skatepark](/directory/parks/us/hillyard-skatepark-spokane-wa) just across the Washington border in Spokane.
+What makes the layout especially welcoming for older skaters is Evergreen's two-part design: 10,000 square feet of open street "skate plaza" (banks, ledges, manual pads, flat bars, and stairs) paired with 4,000 square feet of sculpted "moonscape"—a lunar-inspired zone of mellow, rolling bumps, curves, and pocket transitions where you can pump and carve endless laps without committing to vertical coping. Because the park is shared with BMX riders and scooters and serves as a major regional stop along the I-90 corridor, summer afternoons get lively; aim for morning or lit evening sessions for the most room, and note that the adjacent Memorial Park lot enforces seasonal paid parking rates from May through September. You can easily pair an Inland Northwest trip here with [Hillyard Skatepark](/directory/parks/us/hillyard-skatepark-spokane-wa) just across the Washington border in Spokane, or head an hour north along US-95 for lit Dreamland concrete at [Concrete Lake Skatepark](/directory/parks/us/concrete-lake-skatepark-sandpoint-id) in Sandpoint.
 
 
 ### Columbia Skate Park & Cosmo Bike Park Pump Tracks (Cosmo Park)
@@ -10129,6 +10153,18 @@ Website: https://commonwealthskateboarding.com
 Commonwealth Skateboarding combines a core skateshop with an impressive indoor concrete park right in the heart of southeast Portland. The park features a tight concrete bowl, a mini-ramp, and an array of street obstacles including ledges and banks, all protected from the Pacific Northwest rain.
 
 Older skaters should circle Wednesday nights on their calendar for the "30+ Only" session from 8–10 PM. This dedicated window provides a perfect opportunity to skate with peers in a laid-back environment without dodging flying teenagers. A signed waiver is mandatory for all skaters, and free parking is available around the corner on Hawthorne Blvd. Be sure to also check out Cal Skate Portland for gear needs.
+
+
+### Concrete Lake Skatepark (Travers Park)
+A Dreamland Skateparks poured-concrete skatepark in Sandpoint's Travers Park expanded by 7,000 square feet in November 2024 with all-abilities terrain and a push-button evening lighting system, backed by free parking and public restrooms.
+Location: Sandpoint, Idaho, US
+Website: https://www.sandpointidaho.gov/parks-and-recreation/page/skatepark-travers-park
+
+Set along Pine Street inside 18-acre Travers Park in North Idaho, Concrete Lake Skatepark started as a 5,500-square-foot Dreamland Skateparks build in 2005 before the City of Sandpoint and the Bonner County Skatepark Association brought Dreamland back to repair the original park in 2021 and open a 7,000-square-foot Phase 2 expansion in November 2024. That addition was designed specifically around community feedback for an inclusive, all-wheeled layout where first-time riders and seasoned locals can both find clean lines without colliding in one tight bowl.
+
+For older skaters getting their legs back, start on the smoother banks, transitions, and open flow features in the newer 2024 expansion before dropping into the original bowl. The November 2024 project also added professional overhead lighting on a push-button timer (running until 10:00pm in season), a major upgrade for fitting sessions in after work when North Idaho daylight drops off early in fall. Travers Park provides an upgraded free parking lot with ADA spaces, adjacent athletic facilities, and public restrooms.
+
+Keep several seasonal caveats in mind before making the drive. The City of Sandpoint closes the permanent Travers Park restrooms during shoulder and winter months to protect pipes from freezing, supplying a portable toilet instead. Snow, ice, and spring melt can keep outdoor concrete slick or unskateable through winter, and the expanded park is an unsupervised all-wheeled facility shared with bikes and scooters (early weekday mornings or lit evening hours tend to be calmest). Fundraising for a future Phase 3 expansion continues, so check the city project page for any temporary work notices. Pair a Panhandle trip here with [Coeur d'Alene Skatepark](/directory/parks/us/coeur-dalene-skatepark-id) about an hour south along US-95, or check out [Tully Park Skatepark](/directory/parks/us/tully-park-skatepark-meridian-id) when visiting southern Idaho.
 
 
 ### Craig Ranch Skatepark
@@ -10180,7 +10216,7 @@ Website: https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-
 
 The sheer size works in a returning skater's favour — there is almost always an underused corner to practise in. Weekday mornings are quietest. The street section's smaller ledges and flat banks are the friendliest starting point; the deeper bowls are best left until your transition confidence is back.
 
-[303 Boards](/directory/shops/us/303-boards-denver-co) — a Denver brick-and-mortar since 1997, with stores on South Broadway and East Colfax — is the shop paired with this park. On the south side of the metro, you can also pair a session here with the lighted beginner bowls and municipal classes at [Railbender Skate & Tennis Park](/directory/parks/us/railbender-skate-park-parker-co) in Parker.
+[303 Boards](/directory/shops/us/303-boards-denver-co) — a Denver brick-and-mortar since 1997, with stores on South Broadway and East Colfax — is the shop paired with this park. On the south side of the metro, you can also pair a session here with the lighted beginner bowls and municipal classes at [Railbender Skate & Tennis Park](/directory/parks/us/railbender-skate-park-parker-co) in Parker, or drive west up I-70 for lit New Line concrete at [Idaho Springs Skatepark](/directory/parks/us/idaho-springs-skatepark-co).
 
 
 ### Desert Breeze Skate Park
@@ -10681,6 +10717,30 @@ Positioned just inside the main entrance of Hurricane City Park at 3511 WV-34 (m
 Posted City of Hurricane Skatepark Rules and Regulations state directly that the park "has been designed for beginner to intermediate skill levels." Rather than intimidating vertical walls, the poured-concrete footprint pairs a roll-in flow and pocket bowl with an open street course of low hubbas, flat rails, manual pads, A-frame banks, and wide flatground runouts where returning older skaters can dial in carving and basic grinds without high-consequence drops. Keep a few city regulations and caveats in mind: the facility is unsupervised ("use at your own risk") and riding is restricted to posted operating hours; protective helmets, knee pads, elbow pads, and wrist guards are strongly recommended; only skateboards, inline skates, roller skates, scooters, and bicycles are permitted (no motorized devices or toys); no glass containers, food, or drinks are allowed on the skating surface; and park restrooms are closed during the winter off-season from late autumn through April 1. Elsewhere in West Virginia, you can pair a road trip here with [Fayetteville Skatepark](/directory/parks/us/fayetteville-skatepark-wv) in the New River Gorge, [Fort Neal Skate Park](/directory/parks/us/fort-neal-skate-park-parkersburg-wv) in Parkersburg, or [Wheeling Skatepark](/directory/parks/us/wheeling-skatepark-wv) in the Northern Panhandle.
 
 
+### Idaho Springs Skatepark
+An 11,500-square-foot New Line Skateparks concrete skatepark opened in September 2025 at the Idaho Springs Sports and Events Complex, featuring daily overhead lighting from dusk until 10pm and a three-lane street-plaza hybrid separated from its backyard pool-style bowl.
+Location: Idaho Springs, Colorado, US
+Website: https://clearcreekrecreation.com/grand-opening-of-the-idaho-springs-skatepark/
+
+Opened on September 27, 2025 as a centerpiece of the Clear Creek Metropolitan Recreation District's Sports and Events Complex redesign right off I-70, the Idaho Springs Skatepark packs 11,500 square feet of smooth New Line Skateparks poured concrete into a scenic mountain-town setting. New Line built the park as a street-course and plaza hybrid with triangular flow and three lanes radiating around a center island, paired with a separate backyard pool-style bowl with an elevated section and generous spectator zones around the edges.
+
+For older skaters traveling the I-70 corridor or living along the Western Front Range, daily evening lighting is the headline feature: the Clear Creek Metropolitan Recreation District Board approved overhead lighting running every day from dusk until 10:00pm, extending usable hours well past early mountain sunsets. Start by pushing around the outer plaza lanes and mellow transitions around the center island to warm up before stepping into the pool-style bowl.
+
+Plan carefully around parking and altitude. CCMRD explicitly warns that on-site parking at 101 East Idaho Springs Road is very limited; the district recommends parking in downtown Idaho Springs and walking or pushing over, or booking a free drop-off on the on-demand Clear Creek Roundabout Bus. At roughly 7,500 feet of elevation, thinner air tires legs faster than Front Range parks, and mountain snow or overnight freeze-thaw cycles keep outdoor concrete wet or icy through winter. Pair a Front Range session down the highway with [Arvada Skate Park](/directory/parks/us/arvada-skate-park-co) or [Denver Skatepark](/directory/parks/us/denver-skatepark-co) (with [303 Boards](/directory/shops/us/303-boards-denver-co) in Denver for gear).
+
+
+### Ithaca Skate Park
+Central New York's original municipal poured-concrete skatepark, expanded by 5,500 square feet in 2015 and outfitted with Park Foundation-funded evening lighting, offering small beginner-friendly ramps, a mini-ramp, ledges, and close downtown parking.
+Location: Ithaca, New York, US
+Website: https://www.visitithaca.com/listing/ithaca-skate-park/2861/
+
+Built in 1999 as the first public poured-concrete skatepark in Central New York and enlarged with a community-funded 5,500-square-foot addition in 2015, Ithaca Skate Park sits off Wood Street just south of downtown Ithaca. The combination of the original concrete layout and the modern expansion gives riders a solid mix of ledges, transitions, a mini-ramp, and street obstacles, with close parking and shaded seating right beside the park.
+
+For older skaters easing back onto a board in the Finger Lakes, two details stand out. First, independent park reviewers consistently highlight the number of smaller, approachable beginner-friendly ramps alongside the larger street features, making it easy to start low and build momentum at your own pace. Second, the City of Ithaca installed overhead park lighting funded through a Park Foundation grant so skaters can keep riding safely after work during Upstate New York's early autumn sunsets.
+
+Keep a few honest caveats in mind before driving over. Local skaters note that parts of the older concrete have drainage issues after rain—standing puddles take time to dry, so check recent weather (or pack a squeegee if you are determined). The concrete carries heavy graffiti, the park is unsupervised and shared with BMX bikes and scooters, and the city does not publish a fixed seasonal evening light shutoff schedule online, so confirm current evening hours locally. Pair an Upstate New York skate trip with the highway-covered concrete at [ROC City Skatepark](/directory/parks/us/roc-city-skatepark-rochester-ny) in Rochester.
+
+
 ### Jackson Hole Skatepark
 High-altitude concrete park in Jackson featuring a dedicated low-impact Grindline street expansion, mellow mini-ramp, and scenic Teton views with uncrowded morning windows.
 Location: Jackson, Wyoming, US
@@ -10829,7 +10889,7 @@ Website: https://www.konaskatepark.com/
 
 If you skated in the late seventies or eighties, Kona is a pilgrimage: the concrete hills and the snake run are the same shapes that skaters crossed the country for in 1977, and the Ramos family have kept the place open since pulling it out of bankruptcy in 1979. It is a paid, staffed park, which for a lot of returning adults is exactly the point — sessions are timed, the place is looked after, and you are not the only grown-up there.
 
-Lessons run at beginner, intermediate and advanced levels and are open to adults, not just kids. One rule to know before you arrive: helmets are mandatory for everyone under 18 and for any beginner or intermediate skater regardless of age, in every area of the park. For advanced adults they are strongly recommended rather than required. Traveling west across the Florida Panhandle, you can also ride under highway cover until midnight at [Blake Doyle Skatepark](/directory/parks/us/blake-doyle-skatepark-pensacola-fl) in Pensacola.
+Lessons run at beginner, intermediate and advanced levels and are open to adults, not just kids. One rule to know before you arrive: helmets are mandatory for everyone under 18 and for any beginner or intermediate skater regardless of age, in every area of the park. For advanced adults they are strongly recommended rather than required. Traveling west across the Florida Panhandle, you can also ride under highway cover until midnight at [Blake Doyle Skatepark](/directory/parks/us/blake-doyle-skatepark-pensacola-fl) in Pensacola, or head southwest to Gainesville for Spohn Ranch concrete lit until 11:30pm at [Possum Creek Skate Park](/directory/parks/us/possum-creek-skate-park-gainesville-fl).
 
 
 ### LaBonte Skate Park
@@ -11062,7 +11122,7 @@ Website: https://www.okc.gov/departments/parks-recreation/parks-trails/mat-hoffm
 
 Mat Hoffman Action Sports Park is a massive concrete facility divided into two distinct primary areas: a flow course featuring varied bowl combinations, and a street course with ledges, rails, and stairs. They are separated by a wide sidewalk, which helps physically separate different riding lines.
 
-While the park features intimidating advanced elements like an 11-foot half pipe, the physical separation means you can stick to your comfort zone. Local sources heavily recommend visiting during the morning hours (8am–11am) to avoid the crowds, making it a viable and welcoming space for older skaters learning or regaining their balance. For another lit concrete session in the Oklahoma City metro, head north up I-35 to [Mathis Skate Park](/directory/parks/us/mathis-skate-park-edmond-ok) at Mitch Park in Edmond.
+While the park features intimidating advanced elements like an 11-foot half pipe, the physical separation means you can stick to your comfort zone. Local sources heavily recommend visiting during the morning hours (8am–11am) to avoid the crowds, making it a viable and welcoming space for older skaters learning or regaining their balance. For other lit concrete sessions across the Oklahoma City metro, head north up I-35 to [Mathis Skate Park](/directory/parks/us/mathis-skate-park-edmond-ok) at Mitch Park in Edmond or south to [Blake Baldwin Skate Park](/directory/parks/us/blake-baldwin-skate-park-norman-ok) in Norman.
 
 
 ### Mathis Skate Park (Mitch Park)
@@ -11072,7 +11132,7 @@ Website: https://www.edmondok.gov/Facilities.aspx?Page=detail&RID=20
 
 Set in the northeast section of 280-acre Mitch Park along West Covell Road, Mathis Skate Park (also known locally as Mathis Brothers Skate Park) is a 17,500-square-foot poured-concrete facility operated by the City of Edmond Parks and Recreation Department. Open daily from 7:00am to 11:00pm with overhead night lighting running seven days a week, the half-acre complex gives older skaters in the northern Oklahoma City metro both quiet early-morning sessions and illuminated evening runs after work, backed by adjacent restrooms, a drinking fountain, and paved multi-use trails.
 
-The concrete footprint spreads across multiple bays of transition and street terrain, allowing returning skaters to warm up on outer flatground aprons, gentle banks, low ledges, and mellow quarter-pipes before stepping up to the larger half-pipe walls and bowl pockets. Keep a few operational caveats in mind: Mathis Skate Park is an unsupervised all-wheel municipal facility shared with inline skaters and BMX riders, and nearby Mitch Park athletic complexes, amphitheater events, and the Edmond YMCA draw heavy family and youth crowds on weekend afternoons—making weekday mornings after 7:00am or lit evening sessions after 8:00pm the calmest times to ride. Skaters exploring central Oklahoma can pair an Edmond session with [Mat Hoffman Action Sports Park](/directory/parks/us/mat-hoffman-action-sports-park-okc) in downtown Oklahoma City or head up the Turner Turnpike to [Gathering Place Skate Park](/directory/parks/us/gathering-place-skate-park-tulsa-ok) in Tulsa.
+The concrete footprint spreads across multiple bays of transition and street terrain, allowing returning skaters to warm up on outer flatground aprons, gentle banks, low ledges, and mellow quarter-pipes before stepping up to the larger half-pipe walls and bowl pockets. Keep a few operational caveats in mind: Mathis Skate Park is an unsupervised all-wheel municipal facility shared with inline skaters and BMX riders, and nearby Mitch Park athletic complexes, amphitheater events, and the Edmond YMCA draw heavy family and youth crowds on weekend afternoons—making weekday mornings after 7:00am or lit evening sessions after 8:00pm the calmest times to ride. Skaters exploring central Oklahoma can pair an Edmond session with [Mat Hoffman Action Sports Park](/directory/parks/us/mat-hoffman-action-sports-park-okc) in downtown Oklahoma City, head south down I-35 to [Blake Baldwin Skate Park](/directory/parks/us/blake-baldwin-skate-park-norman-ok) in Norman, or take the Turner Turnpike to [Gathering Place Skate Park](/directory/parks/us/gathering-place-skate-park-tulsa-ok) in Tulsa.
 
 
 ### Matt Hughes Skate Park
@@ -11092,7 +11152,7 @@ Website: https://www.bentonvillear.com/Facilities/Facility/Details/Memorial-Park
 
 Memorial Park offers a well-rounded concrete facility that caters to riders of all abilities. The park's layout emphasizes flow, featuring mellow wedge transitions and forgiving quarter pipes that provide an excellent starting point for older beginners getting comfortable on their boards.
 
-A major draw for returning skaters is the lighting system, which keeps the park brightly lit until 11:00 pm. This allows for quiet, late-evening sessions when the park is less crowded, making it easier to practice at your own pace without navigating around heavy traffic. Early mornings here are also famously peaceful. Across Northwest Arkansas, you can also pair an evening session here with [Bob Henry Park Skatepark](/directory/parks/us/bob-henry-park-skatepark-siloam-springs-ar) in Siloam Springs.
+A major draw for returning skaters is the lighting system, which keeps the park brightly lit until 11:00 pm. This allows for quiet, late-evening sessions when the park is less crowded, making it easier to practice at your own pace without navigating around heavy traffic. Early mornings here are also famously peaceful. Across Northwest Arkansas, you can also pair a session here with Bentonville's 40,000-square-foot concrete complex and pump track at [8th Street Gateway Skate Park](/directory/parks/us/8th-street-gateway-skate-park-bentonville-ar) or [Bob Henry Park Skatepark](/directory/parks/us/bob-henry-park-skatepark-siloam-springs-ar) in Siloam Springs.
 
 
 ### Memorial Park Skatepark
@@ -11141,7 +11201,7 @@ Website: https://www.modernskate.com
 
 Modern Skate and Surf in Royal Oak is a staple of the Michigan skate scene and a lifesaver during harsh winters. It earns its adult-friendly credentials by regularly hosting 21+ adult-only skate nights and late evening sessions, giving older skaters a relaxed window to ride without dodging a chaotic after-school crowd.
 
-The park is entirely indoor with smooth wooden surfaces, featuring everything from a forgiving mini-ramp section to deep bowls and a varied street course. Be sure to check their website or call ahead for the current week's session schedule and any adult-specific events.
+The park is entirely indoor with smooth wooden surfaces, featuring everything from a forgiving mini-ramp section to deep bowls and a varied street course. Be sure to check their website or call ahead for the current week's session schedule and any 21+ sessions. On dry days across Metro Detroit, pair an indoor visit here with lit Evergreen concrete at [Sterling Heights Skate Park](/directory/parks/us/sterling-heights-skate-park-mi) or the sprawling zones at [Riley Skate Park](/directory/parks/us/riley-skatepark-farmington-hills-mi) in Farmington Hills.
 
 
 ### Mooresville Skate Park
@@ -11309,7 +11369,7 @@ A concrete facility in the Milk District with a dedicated beginner’s area and 
 Location: Orlando, Florida, US
 Website: https://www.orlando.gov/Parks-the-Environment/Directory/Orlando-Skate-Park
 
-Orlando Skate Park provides a welcoming 15,000-square-foot outdoor environment located centrally in the Milk District. For older skaters returning to the sport, the park's explicitly designated beginner’s area offers a safe, physically separated space to warm up away from the deep bowls and advanced flow lines. Extensive lighting allows for cooler evening sessions out of the harsh Florida sun.
+Orlando Skate Park provides a welcoming 15,000-square-foot outdoor environment located centrally in the Milk District. For older skaters returning to the sport, the park's explicitly designated beginner’s area offers a safe, physically separated space to warm up away from the deep bowls and advanced flow lines. Extensive lighting allows for cooler evening sessions out of the harsh Florida sun. Heading north along I-75, you can also catch free concrete sessions lit until 11:30pm at [Possum Creek Skate Park](/directory/parks/us/possum-creek-skate-park-gainesville-fl) in Gainesville.
 
 
 ### Ovid Hazen Wells Skate Park
@@ -11512,6 +11572,18 @@ Set beneath the ponderosa pines at 225 SE 15th Street (near SE Wilson Avenue) in
 What makes Ponderosa especially welcoming for returning older skaters is its split-elevation layout and BPRD's rule prohibiting bicycles and motorized vehicles on the concrete skatepark. Along the upper edge of the facility, Spohn Ranch created a dedicated above-grade "skate path" lined with mellow pump bumps, gentle radiuses, and wide spacing where beginners and rusty returners can roll and carve in a continuous loop without crossing the main street and transition lines below. Once warmed up, you can drop into the lower street plaza of ledges, flat rails, banks, and stairs or pump the transition half-pipe and quarter-pipe pocket. Keep a few caveats in mind: while Ponderosa Park grounds are open daily from 5:00am to 10:00pm, the skatepark has no overhead night floodlighting, so sessions are limited to dry daylight hours; after-school hours draw steady local crowds; and Bend's 3,600-foot elevation brings winter snow and freeze-thaw ice that can close the outdoor concrete until spring. When travelling across the Cascades to the Willamette Valley, pair a Central Oregon trip with the covered, stadium-lit concrete at [WJ Skatepark + Urban Plaza](/directory/parks/us/wj-skatepark-eugene-or) in Eugene or visit [Cal Skate Skateboards](/directory/shops/us/cal-skate-portland-or) and [Ed Benedict Skatepark](/directory/parks/us/ed-benedict-skatepark-portland-or) in Portland.
 
 
+### Possum Creek Skate Park (Possum Creek Park)
+A 20,000-square-foot Spohn Ranch poured-concrete skatepark in Gainesville's 76-acre Possum Creek Park with modern plaza lines, a multi-level bowl, restrooms, parking, and Musco Sports Lighting that keeps the skating area open until 11:30pm.
+Location: Gainesville, Florida, US
+Website: https://www.gainesvillefl.gov/Parks/Possum-Creek-Park
+
+Opened in April 2010 inside 76-acre Possum Creek Park on Gainesville's northwest side, Possum Creek Skate Park is a 20,000-square-foot poured-concrete facility designed and built by Spohn Ranch Skateparks. The triangular layout balances modern street-plaza elements and integrated landscaped islands with a multi-level bowl, giving older skaters wide sightlines and room to pick gentle plaza banks and lower obstacles without getting tangled in deeper bowl runs.
+
+The biggest practical upgrade for older skaters came in 2023, when the City of Gainesville's Wild Spaces & Public Places program completed a Musco Sports Lighting installation covering the skatepark, adjacent parking lot, and restroom walkway. That project extended skatepark hours until 11:30pm specifically so local skaters could ride after work during shorter winter days and avoid brutal North Central Florida midday heat in summer. Free parking, park restrooms, shaded picnic pavilions, and a paved jogging trail sit right beside the concrete.
+
+Keep several practical caveats in mind. The park is unsupervised (helmets and pads are recommended, though not required for riders over 18), and summer afternoon thunderstorms roll through Gainesville frequently, leaving smooth concrete slick until it dries. Note also that the City of Gainesville's general park template still prints "Dawn to dusk daily" for the surrounding nature trails and fields, even though the lighted skate area operates until 11:30pm. For more North and Central Florida sessions, pair a road trip here with [Kona Skatepark](/directory/parks/us/kona-skatepark-jacksonville-fl) in Jacksonville or [Orlando Skate Park](/directory/parks/us/orlando-skate-park-fl) in Orlando.
+
+
 ### Powhatan Springs Skate Park
 Renovated 16,300 sq ft concrete facility in the DC metro area featuring a shallow 4.5ft egg bowl, mellow flow zone, and low street rails isolated from an 11ft pro bowl, with daily floodlights until 10pm.
 Location: Arlington, Virginia, US
@@ -11583,7 +11655,7 @@ Website: https://www.fhgov.com/facilities/riley-skate-park/
 
 Riley Skate Park is one of Southeast Michigan's premier skating hotspots, located within Founders Sports Park. Designed by Site Design Group and Grindline, this massive 29,000-square-foot all-concrete park features smooth, flowing terrain with a diverse mix of street and transition obstacles.
 
-What makes it great for older skaters is its vast, spaced-out layout that physically separates different riding zones. This means you can comfortably stick to the mellower areas while advanced traffic flows elsewhere. The park is equipped with lights for evening sessions, making it practical for those skating after work. Proper safety gear, including a helmet and pads, is highly recommended.
+What makes it great for older skaters is its vast, spaced-out layout that physically separates different riding zones. This means you can comfortably stick to the mellower areas while advanced traffic flows elsewhere. The park is equipped with lights for evening sessions, making it practical for those skating after work. Proper safety gear, including a helmet and pads, is highly recommended. On the east side of Metro Detroit, you can also pair a session here with lit Evergreen concrete at [Sterling Heights Skate Park](/directory/parks/us/sterling-heights-skate-park-mi).
 
 
 ### Rio Vista Skatepark
@@ -11665,7 +11737,7 @@ Built along the Genesee Riverway Trail beneath the Frederick Douglass–Susan B.
 
 For older skaters in Upstate New York, two practical details stand out. First, the highway bridge deck overhead shelters much of the riding surface from direct sun, light rain, and snow, stretching the outdoor season well past uncovered regional parks. Second, daily hours run from 6:00am to 10:00pm, making calm early-morning sessions easy to fit before work, and the park hosts community learn-to-skate programs alongside open sessions. Start on the wide skate promenade, flatground aprons, and lower street ledges added in Phase II before stepping into the deeper bowls.
 
-Keep several practical caveats in mind before driving downtown. There is no dedicated on-site parking lot: enter from the Genesee Riverway Trail via Woodbury Boulevard, Court Street, or Mount Hope Avenue, and use the Court Street parking garage one block north or metered street parking (do not park on medians or in adjacent private business lots, which tow). The skatepark is unsupervised and shared with BMX bikes, scooters, and inline skates, and wind-blown rain or Rochester winter ice can still make concrete slick even under the bridge. For an enclosed wood alternative in Western New York during deep winter, pair a trip here with [Food Court Skatepark](/directory/parks/us/food-court-skatepark-buffalo-ny) in Buffalo.
+Keep several practical caveats in mind before driving downtown. There is no dedicated on-site parking lot: enter from the Genesee Riverway Trail via Woodbury Boulevard, Court Street, or Mount Hope Avenue, and use the Court Street parking garage one block north or metered street parking (do not park on medians or in adjacent private business lots, which tow). The skatepark is unsupervised and shared with BMX bikes, scooters, and inline skates, and wind-blown rain or Rochester winter ice can still make concrete slick even under the bridge. For an enclosed wood alternative in Western New York during deep winter, pair a trip here with [Food Court Skatepark](/directory/parks/us/food-court-skatepark-buffalo-ny) in Buffalo, or head southeast into the Finger Lakes for lit concrete at [Ithaca Skate Park](/directory/parks/us/ithaca-skate-park-ny).
 
 
 ### Rockwell Park Skate Park & Bike Pump Track
@@ -11926,6 +11998,18 @@ Website: https://www.stpeteparksrec.org/parks___facilities/skate_parks.php
 Located at 600 12th Street South at the southern edge of Campbell Park near downtown St. Petersburg and the Pinellas Trail, the St. Petersburg Regional Skatepark is an approximate 22,000-square-foot custom poured-concrete facility designed and built by Team Pain Skate Parks for the City of St. Petersburg Parks and Recreation Department. Open daily from 10:00am to 11:00pm with free admission, overhead evening lighting, on-site parking, and restrooms, it serves as the flagship public concrete skatepark on the Pinellas County side of Tampa Bay.
 
 Team Pain laid out the expansive slab in three distinct sections so older skaters can build momentum at their own pace without wandering into expert vert lines. Returning riders can start across the sprawling street plaza—working on flatground, graduated ledges, manual pads, flat bars, banks, and quarter-pipes—or pump through the long, undulating concrete snake run before stepping up to the separated 12-foot-deep vertical pool/bowl at the far end of the park. Keep several City of St. Petersburg rules and local caveats in mind: posted municipal rules require all skaters to wear a helmet at all times and strongly emphasize full protective gear; police enforce a strict no-trespassing curfew outside the 10:00am–11:00pm operating window; and Florida summer heat and afternoon thunderstorms make morning openings or lit sessions after dark the most comfortable times to ride. Across the Howard Frankland or Gandy bridges, you can pair a Pinellas session here with the indoor wood ramps and annual 30+ Old Man Bowl contest at [Skatepark of Tampa (SPoT)](/directory/parks/us/skatepark-of-tampa-fl) in Tampa, roll south over the Sunshine Skyway to the lit concrete at [Payne Park Skate Park](/directory/parks/us/payne-park-skate-park-sarasota-fl) in Sarasota, or head east along I-4 to [Orlando Skate Park](/directory/parks/us/orlando-skate-park-fl) in Orlando.
+
+
+### Sterling Heights Skate Park
+A 16,500-square-foot Evergreen Skateparks concrete skatepark at Sterling Heights' civic campus, open daily from 7am to 10pm April through September and 7am to 8pm October through March with overhead lighting, parking, and beginner-friendly transition zones alongside its clover and kidney bowls.
+Location: Sterling Heights, Michigan, US
+Website: https://www.sterlingheights.gov/1607/Skate-Park
+
+Tucked right between the 41-A District Court and the Sterling Heights Public Library on Dodge Park Road, Sterling Heights Skate Park is a 16,500-square-foot poured-concrete facility designed and built by Evergreen Skateparks in 2017. Evergreen packed the footprint with serious variety: a clover bowl and a 10-foot kidney bowl with pool coping anchor the deep transition side, while hips, quarter-pipes, a banked stage, rails, and gentler beginner-friendly transition zones give returning riders approachable lines to rebuild board control.
+
+What makes the park especially practical for older skaters across Metro Detroit is the city's predictable, lit schedule. Sterling Heights Parks & Recreation runs the facility from 7:00am to 10:00pm daily from April through September and 7:00am to 8:00pm daily from October through March, with overhead lighting and convenient civic-campus parking right next door. Early weekday mornings right after 7:00am or lit evenings let you roll through the outer banks and lower quarter-pipes before traffic picks up.
+
+Keep a few caveats in mind before heading over. The skatepark is an unsupervised all-wheel facility shared with BMX bikes and scooters, and local reviews note it gets crowded during after-school and weekend peak hours where tight lines require patient etiquette. Leave the 10-foot pool-coping kidney bowl for later once your transition timing is dialed, and skip sessions when rain, morning dew, or Michigan winter ice leave the concrete slick. When winter weather pushes you indoors, pair this stop with 21+ sessions at [Modern Skate and Surf](/directory/parks/us/modern-skate-and-surf-royal-oak-mi) in nearby Royal Oak, or check out [Riley Skate Park](/directory/parks/us/riley-skatepark-farmington-hills-mi) west across the metro in Farmington Hills.
 
 
 ### Stoner Avenue Skate Plaza
@@ -12289,6 +12373,18 @@ Woodward Park City’s indoor hub is built entirely around the philosophy of saf
 
 The massive indoor layout combines a polished concrete skatepark with wood ramp zones, pump tracks, foam pits, and resi-landings—allowing you to dial in new tricks with a soft landing. Because this is a premium facility, sessions must be booked online and a waiver is required.
 
+
+### York Commons Skate Park
+An Elmhurst Park District outdoor concrete skatepark inside York Commons open daily until 11pm with overhead lighting, restrooms, and a wide-open layout of ramps, a bowl, a half-pipe, a pyramid, and rails suited to novice and returning riders.
+Location: Elmhurst, Illinois, US
+Website: https://www.epd.org/facilities/skate-park
+
+Located inside 11.6-acre York Commons Park in the western Chicago suburbs, the Elmhurst Park District's Skate Park opened alongside the neighboring pool complex in May 2000 and remains a practical, free option for older skaters in DuPage County. The concrete layout pairs open flatground with ten ramps, two rails, a half-pipe, a bowl, a pyramid, and a skate bench, with park restrooms and drinking fountains nearby.
+
+Two details make York Commons useful for older skaters balancing work and family schedules. First, the Elmhurst Park District permits use until 11:00pm under lights, opening up calm evening sessions well after the workday ends. Second, local skate guides describe the footprint as wide open and approachable for novice riders—start on the flat concrete apron and smaller perimeter ramps to warm up your push and kickturns before stepping into the bowl or half-pipe.
+
+Read the official Elmhurst Park District rules carefully before showing up, because safety gear enforcement is strict here: all skateboarders are required to wear a helmet, knee pads, elbow pads, and wrist guards at all times while inside the skatepark. The facility is unsupervised and shared with bikes (bikers must wear a helmet, knee pads, and elbow pads), skating is prohibited in wet conditions, and food, drink, and gum must stay outside the fence. Also note that this is an older 2000-era suburban park rather than a modern flow-bowl plaza. For other lit Chicagoland concrete or winter indoor wood, pair a session here with [Audubon Skate Park](/directory/parks/us/audubon-skate-park-elk-grove-village-il) in Elk Grove Village, [Grant Park Skate Park](/directory/parks/us/chicago-grant-park-il) downtown, or stop by [Uprise Skateshop](/directory/shops/us/uprise-chicago-il) in Chicago for pads and parts.
+
 ============================================================
 ## LOCAL SHOPS
 ============================================================
@@ -12612,7 +12708,7 @@ Chicago's long-running independent skate shop in Wicker Park, trading for more t
 Location: Chicago, Illinois, US
 Website: https://upriseskateshop.com
 
-Uprise has been part of Chicago skateboarding for over a quarter of a century, long enough that the closing of its upstairs "Uprise Loft" was marked as the end of an era. The shop on Milwaukee Avenue is open noon to 7pm Monday through Saturday, with curbside pickup available, and the online store offers free domestic shipping on orders over $75. Pair it with a session at [Grant Park Skate Park](/directory/parks/us/chicago-grant-park-il) downtown, [Wilson Skate Park](/directory/parks/us/wilson-skate-park-chicago-il) on the North Side lakefront, [Audubon Skate Park](/directory/parks/us/audubon-skate-park-elk-grove-village-il) in Elk Grove Village for lit outdoor concrete and seasonal indoor winter sessions, or make the trip to [Asylum Skatepark](/directory/parks/us/asylum-skatepark-round-lake-il) for year-round indoor wood.
+Uprise has been part of Chicago skateboarding for over a quarter of a century, long enough that the closing of its upstairs "Uprise Loft" was marked as the end of an era. The shop on Milwaukee Avenue is open noon to 7pm Monday through Saturday, with curbside pickup available, and the online store offers free domestic shipping on orders over $75. Pair it with a session at [Grant Park Skate Park](/directory/parks/us/chicago-grant-park-il) downtown, [Wilson Skate Park](/directory/parks/us/wilson-skate-park-chicago-il) on the North Side lakefront, [York Commons Skate Park](/directory/parks/us/york-commons-skate-park-elmhurst-il) in Elmhurst, [Audubon Skate Park](/directory/parks/us/audubon-skate-park-elk-grove-village-il) in Elk Grove Village for lit outdoor concrete and seasonal indoor winter sessions, or make the trip to [Asylum Skatepark](/directory/parks/us/asylum-skatepark-round-lake-il) for year-round indoor wood.
 
 
 ### Westside Skates

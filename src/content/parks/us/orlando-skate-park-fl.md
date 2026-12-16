@@ -22,4 +22,4 @@ lastVerified: 2026-10-09
 tags: ["concrete", "lights", "flow-course"]
 ---
 
-Orlando Skate Park provides a welcoming 15,000-square-foot outdoor environment located centrally in the Milk District. For older skaters returning to the sport, the park's explicitly designated beginner’s area offers a safe, physically separated space to warm up away from the deep bowls and advanced flow lines. Extensive lighting allows for cooler evening sessions out of the harsh Florida sun.
+Orlando Skate Park provides a welcoming 15,000-square-foot outdoor environment located centrally in the Milk District. For older skaters returning to the sport, the park's explicitly designated beginner’s area offers a safe, physically separated space to warm up away from the deep bowls and advanced flow lines. Extensive lighting allows for cooler evening sessions out of the harsh Florida sun. Heading north along I-75, you can also catch free concrete sessions lit until 11:30pm at [Possum Creek Skate Park](/directory/parks/us/possum-creek-skate-park-gainesville-fl) in Gainesville.

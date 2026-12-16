@@ -399,6 +399,11 @@
     "lng": -105.077,
     "source": "Fort Collins, Larimer County, Colorado, United States"
   },
+  "US|colorado|idaho springs": {
+    "lat": 39.7426,
+    "lng": -105.5136,
+    "source": "Idaho Springs, Clear Creek County, Colorado, 80452, United States"
+  },
   "US|colorado|parker": {
     "lat": 39.5185,
     "lng": -104.7613,
@@ -443,6 +448,11 @@
     "lat": 38.8951,
     "lng": -77.0364,
     "source": "Washington, District of Columbia, United States"
+  },
+  "US|florida|gainesville": {
+    "lat": 29.652,
+    "lng": -82.325,
+    "source": "Gainesville, Alachua County, Florida, United States"
   },
   "US|florida|jacksonville": {
     "lat": 30.3262,
@@ -549,6 +559,11 @@
     "lng": -116.3923,
     "source": "Meridian, Ada County, Idaho, 83646, United States"
   },
+  "US|idaho|sandpoint": {
+    "lat": 48.2761,
+    "lng": -116.5488,
+    "source": "Sandpoint, Bonner County, Idaho, United States"
+  },
   "US|illinois|chicago": {
     "lat": 41.8756,
     "lng": -87.6244,
@@ -563,6 +578,11 @@
     "lat": 42.0036,
     "lng": -88.0038,
     "source": "Elk Grove Village, Elk Grove Township, Cook County, Illinois, United States"
+  },
+  "US|illinois|elmhurst": {
+    "lat": 41.8995,
+    "lng": -87.9403,
+    "source": "Elmhurst, DuPage County, Illinois, 60126, United States"
   },
   "US|illinois|round lake": {
     "lat": 42.3534,
@@ -799,6 +819,11 @@
     "lng": -83.1446,
     "source": "Royal Oak, Oakland County, Michigan, United States"
   },
+  "US|michigan|sterling heights": {
+    "lat": 42.5803,
+    "lng": -83.0302,
+    "source": "Sterling Heights, Macomb County, Michigan, United States"
+  },
   "US|minnesota|burnsville": {
     "lat": 44.7671,
     "lng": -93.2774,
@@ -979,6 +1004,11 @@
     "lng": -78.8781,
     "source": "Buffalo, Erie County, New York, 14202, United States"
   },
+  "US|new york|ithaca": {
+    "lat": 42.4396,
+    "lng": -76.4968,
+    "source": "City of Ithaca, Tompkins County, New York, United States"
+  },
   "US|new york|new york": {
     "lat": 40.7127,
     "lng": -74.006,
@@ -1078,6 +1108,11 @@
     "lat": 35.6571,
     "lng": -97.4649,
     "source": "Edmond, Oklahoma County, Oklahoma, United States"
+  },
+  "US|oklahoma|norman": {
+    "lat": 35.2226,
+    "lng": -97.4395,
+    "source": "Norman, Cleveland County, Oklahoma, United States"
   },
   "US|oklahoma|oklahoma city": {
     "lat": 35.473,
@@ -1450,8 +1485,8 @@
     "source": "derived: mean of 19 listed UK cities"
   },
   "US": {
-    "lat": 39.0881,
-    "lng": -93.8356,
-    "source": "derived: mean of 233 listed US cities"
+    "lat": 39.114,
+    "lng": -93.8041,
+    "source": "derived: mean of 240 listed US cities"
   }
 }
