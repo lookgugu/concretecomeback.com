@@ -91,8 +91,9 @@ jobs:
           echo "::error::Submit function health check failed."
           echo "Check, in order:"
           echo "  1. Does the stored DO app spec still have the 'api' component?"
-          echo "     Re-apply with: doctl apps update <app-id> --spec .do/app.yaml"
-          echo "  2. Are RESEND_API_KEY and SUBMIT_NOTIFY_EMAIL set on the api component?"
+          echo "     Compare with .do/app.yaml, then add it back to the stored spec:"
+          echo "     doctl apps spec get <app-id> > spec.yaml; edit; doctl apps update <app-id> --spec spec.yaml"
+          echo "  2. Are RESEND_API_KEY and SUBMIT_NOTIFY_EMAIL set as app-level secrets?"
           exit 1
 
       - name: Poll newsletter-function health endpoint
@@ -117,8 +118,9 @@ jobs:
           echo "::error::Newsletter function health check failed."
           echo "Check, in order:"
           echo "  1. Does the stored DO app spec still have the 'api' component?"
-          echo "     Re-apply with: doctl apps update <app-id> --spec .do/app.yaml"
-          echo "  2. Are RESEND_CONTACTS_API_KEY and NEWSLETTER_CONFIRM_SECRET set on the api component?"
+          echo "     Compare with .do/app.yaml, then add it back to the stored spec:"
+          echo "     doctl apps spec get <app-id> > spec.yaml; edit; doctl apps update <app-id> --spec spec.yaml"
+          echo "  2. Are RESEND_CONTACTS_API_KEY and NEWSLETTER_CONFIRM_SECRET set as app-level secrets?"
           exit 1
 
       # DO only parses JSON and form-urlencoded bodies into a web action's arguments;
