@@ -20,14 +20,14 @@ const jsonLd = {
     '@type': 'ListItem',
     position: i + 1,
     name: shop.data.name,
-    url: `https://concretecomeback.com/directory/shops/${shop.id}`,
+    url: `https://concretecomeback.com/directory/shops/${shop.id}/`,
   })),
 };
 ---
 <DirectoryLayout
   title="Local Skateboard Shops | Directory"
   description="Find local skateboard shops with knowledgeable staff who can help returning older skaters in the US, UK, Canada, and Australia."
-  breadcrumbs={[{ label: 'Directory', href: '/directory' }, { label: 'Local Shops', href: '/directory/shops' }]}
+  breadcrumbs={[{ label: 'Directory', href: '/directory/' }, { label: 'Local Shops', href: '/directory/shops/' }]}
   totalCount={shops.length}
   structuredData={jsonLd}
 >

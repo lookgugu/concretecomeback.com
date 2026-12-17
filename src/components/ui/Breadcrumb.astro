@@ -1,4 +1,6 @@
 ---
+import { withTrailingSlash } from '../../scripts/internal-href.js';
+
 export interface Crumb {
   label: string;
   href: string;
@@ -9,7 +11,7 @@ interface Props {
 }
 
 const { crumbs } = Astro.props;
-const allCrumbs = [{ label: 'Home', href: '/' }, ...crumbs];
+const allCrumbs = [{ label: 'Home', href: '/' }, ...crumbs].map((c) => ({ ...c, href: withTrailingSlash(c.href) }));
 
 const jsonLd = {
   '@context': 'https://schema.org',

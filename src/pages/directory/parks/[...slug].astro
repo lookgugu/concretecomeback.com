@@ -1,4 +1,5 @@
 ---
+import { metaDescription } from '../../../scripts/seo-text.js';
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '@layouts/BaseLayout.astro';
 import Breadcrumb from '@components/ui/Breadcrumb.astro';
@@ -33,15 +34,15 @@ const jsonLd = {
 ---
 <BaseLayout
   title={`${d.name}, ${d.city} | Skate Parks`}
-  description={`${d.name} in ${location}. ${d.description.slice(0, 120)}…`}
+  description={metaDescription(`${d.name} in ${location}. ${d.description}`)}
   type="place"
   structuredData={jsonLd}
 >
   <div class="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
     <Breadcrumb crumbs={[
-      { label: 'Directory', href: '/directory' },
-      { label: 'Skate Parks', href: '/directory/parks' },
-      { label: d.name, href: `/directory/parks/${entry.id}` },
+      { label: 'Directory', href: '/directory/' },
+      { label: 'Skate Parks', href: '/directory/parks/' },
+      { label: d.name, href: `/directory/parks/${entry.id}/` },
     ]} />
 
     {d.heroImage && (
@@ -132,7 +133,7 @@ const jsonLd = {
           Google Maps ↗
         </a>
       )}
-      <a href="/directory/parks" class="px-4 py-2 text-concrete-500 text-sm hover:text-concrete-700 transition-colors no-underline min-h-0 flex items-center">
+      <a href="/directory/parks/" class="px-4 py-2 text-concrete-500 text-sm hover:text-concrete-700 transition-colors no-underline min-h-0 flex items-center">
         ← All parks
       </a>
     </div>

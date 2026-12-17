@@ -36,7 +36,7 @@ const dataAttrs = {
   {...dataAttrs}
 >
   {heroImage && (
-    <a href={`/directory/parks/${entry.id}`} class="block overflow-hidden min-h-0 min-w-0 no-underline" tabindex="-1" aria-hidden="true">
+    <a href={`/directory/parks/${entry.id}/`} class="block overflow-hidden min-h-0 min-w-0 no-underline" tabindex="-1" aria-hidden="true">
       <img
         src={heroImage}
         alt={heroImageAlt ?? name}
@@ -51,7 +51,7 @@ const dataAttrs = {
   <div class="p-5 flex flex-col flex-1">
     <div class="flex items-start justify-between gap-2 mb-2">
       <h3 class="font-display text-lg text-concrete-900 leading-snug">
-        <a href={`/directory/parks/${entry.id}`} class="hover:text-skate-orange-ink transition-colors no-underline">
+        <a href={`/directory/parks/${entry.id}/`} class="hover:text-skate-orange-ink transition-colors no-underline">
           {name}
         </a>
       </h3>

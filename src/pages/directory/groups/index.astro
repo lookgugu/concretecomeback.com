@@ -20,14 +20,14 @@ const jsonLd = {
     '@type': 'ListItem',
     position: i + 1,
     name: group.data.name,
-    url: `https://concretecomeback.com/directory/groups/${group.id}`,
+    url: `https://concretecomeback.com/directory/groups/${group.id}/`,
   })),
 };
 ---
 <DirectoryLayout
   title="Skating Groups & Communities | Older Skaters"
   description="Find skating groups and communities for older skaters in the US, UK, Canada, and Australia. In-person meetups and online communities."
-  breadcrumbs={[{ label: 'Directory', href: '/directory' }, { label: 'Groups', href: '/directory/groups' }]}
+  breadcrumbs={[{ label: 'Directory', href: '/directory/' }, { label: 'Groups', href: '/directory/groups/' }]}
   totalCount={groups.length}
   structuredData={jsonLd}
 >
