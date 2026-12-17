@@ -39,6 +39,18 @@ functions:
     type: SECRET
 ingress:
   rules:
+  # www is an ALIAS domain, so without this rule every page also answers on
+  # www.concretecomeback.com with a 200 and Google crawls a second copy of the
+  # site. Must stay first: rules match in order. No `uri`, so the path is kept.
+  - match:
+      authority:
+        exact: www.concretecomeback.com
+      path:
+        prefix: /
+    redirect:
+      authority: concretecomeback.com
+      scheme: https
+      redirect_code: 301
   - component:
       name: api
     match:
