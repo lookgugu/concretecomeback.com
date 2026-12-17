@@ -1,42 +1,51 @@
-name: concretecomeback-www
-region: nyc
-static_sites:
-- name: web
-  environment_slug: node-js
-  github:
-    branch: main
-    deploy_on_push: true
-    repo: lookgugu/concretecomeback.com
-  build_command: npm run build
-  output_dir: dist
-  index_document: index.html
-  error_document: 404.html
+# Mirrors the app spec DigitalOcean has stored (doctl apps spec get <app-id>),
+# minus the encrypted secret values. DigitalOcean deploys the stored spec, not
+# this file, so a change here does nothing until it is applied.
+#
+# Apply changes by editing the stored spec, which keeps the encrypted values:
+#   doctl apps spec get <app-id> > spec.yaml   # edit spec.yaml
+#   doctl apps update <app-id> --spec spec.yaml
+# Do not apply this file directly: its secrets have no values.
+alerts:
+- rule: DEPLOYMENT_FAILED
+domains:
+- domain: concretecomeback.com
+  type: PRIMARY
+  zone: concretecomeback.com
+- domain: www.concretecomeback.com
+  type: ALIAS
+# App-level secrets, set in the DigitalOcean control panel
+# (app → Settings → App-Level Environment Variables).
+# RESEND_API_KEY: send-only Resend key for concretecomeback.com
+# GOOGLE_ANALYTICS_ID: GA4 measurement ID
+# SUBMIT_NOTIFY_EMAIL: inbox that receives listing submissions
+# NEWSLETTER_CONFIRM_SECRET: random 32+ byte secret used to sign confirmation links
+# RESEND_CONTACTS_API_KEY: Resend key with Contacts access for confirmed subscribers
+envs:
+- key: RESEND_API_KEY
+  scope: RUN_AND_BUILD_TIME
+  type: SECRET
+- key: GOOGLE_ANALYTICS_ID
+  scope: RUN_AND_BUILD_TIME
+  type: SECRET
+- key: SUBMIT_NOTIFY_EMAIL
+  scope: RUN_AND_BUILD_TIME
+  type: SECRET
+- key: NEWSLETTER_CONFIRM_SECRET
+  scope: RUN_AND_BUILD_TIME
+  type: SECRET
+- key: RESEND_CONTACTS_API_KEY
+  scope: RUN_AND_BUILD_TIME
+  type: SECRET
+features:
+- buildpack-stack=ubuntu-22
 functions:
-- name: api
-  source_dir: functions
-  github:
+- github:
     branch: main
     deploy_on_push: true
     repo: lookgugu/concretecomeback.com
-  # Set the values for both secrets in the DigitalOcean control panel
-  # (app → Settings → api component → Environment Variables).
-  # RESEND_API_KEY: send-only Resend key for concretecomeback.com
-  # SUBMIT_NOTIFY_EMAIL: inbox that receives listing submissions
-  # RESEND_CONTACTS_API_KEY: Resend key with Contacts access for confirmed subscribers
-  # NEWSLETTER_CONFIRM_SECRET: random 32+ byte secret used to sign confirmation links
-  envs:
-  - key: RESEND_API_KEY
-    scope: RUN_AND_BUILD_TIME
-    type: SECRET
-  - key: SUBMIT_NOTIFY_EMAIL
-    scope: RUN_AND_BUILD_TIME
-    type: SECRET
-  - key: RESEND_CONTACTS_API_KEY
-    scope: RUN_AND_BUILD_TIME
-    type: SECRET
-  - key: NEWSLETTER_CONFIRM_SECRET
-    scope: RUN_AND_BUILD_TIME
-    type: SECRET
+  name: api
+  source_dir: functions
 ingress:
   rules:
   # www is an ALIAS domain, so without this rule every page also answers on
@@ -49,8 +58,8 @@ ingress:
         prefix: /
     redirect:
       authority: concretecomeback.com
-      scheme: https
       redirect_code: 301
+      scheme: https
   - component:
       name: api
     match:
@@ -61,10 +70,16 @@ ingress:
     match:
       path:
         prefix: /
-domains:
-- domain: concretecomeback.com
-  type: PRIMARY
-- domain: www.concretecomeback.com
-  type: ALIAS
-alerts:
-- rule: DEPLOYMENT_FAILED
+name: concretecomeback-www
+region: nyc
+static_sites:
+- build_command: npm run build
+  environment_slug: node-js
+  error_document: 404.html
+  github:
+    branch: main
+    deploy_on_push: true
+    repo: lookgugu/concretecomeback.com
+  index_document: index.html
+  name: web
+  output_dir: dist

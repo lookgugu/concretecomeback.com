@@ -85,7 +85,7 @@ Create a `.md` file in the appropriate `src/content/{collection}/{country}/` sub
 
 ## The submit function
 
-`SubmitForm.astro` posts to the DO Functions web action `functions/packages/forms/submit/submit.js` (Resend email, 303 redirect). Runtime, secrets, deploy-drift repair and the health-check smoke test are in `functions/CLAUDE.md`. DigitalOcean deploys the *stored* app spec, not `.do/app.yaml` — if `/api` stops routing (`Couldn't route the request`), re-apply it with `doctl apps update <app-id> --spec .do/app.yaml`.
+`SubmitForm.astro` posts to the DO Functions web action `functions/packages/forms/submit/submit.js` (Resend email, 303 redirect). Runtime, secrets, deploy-drift repair and the health-check smoke test are in `functions/CLAUDE.md`. DigitalOcean deploys the *stored* app spec, not `.do/app.yaml`, which mirrors it minus the encrypted secret values. To change the spec, or if `/api` stops routing (`Couldn't route the request`), edit the stored one: `doctl apps spec get <app-id> > spec.yaml`, edit, `doctl apps update <app-id> --spec spec.yaml`, then update `.do/app.yaml` to match. Never apply `.do/app.yaml` directly: its secrets have no values.
 
 ## The newsletter signup
 
