@@ -264,6 +264,11 @@
     "lng": -86.5859,
     "source": "Huntsville, Madison County, Alabama, United States"
   },
+  "US|alabama|mobile": {
+    "lat": 30.6913,
+    "lng": -88.0438,
+    "source": "Mobile, Mobile County, Alabama, United States"
+  },
   "US|alaska|anchorage": {
     "lat": 61.2163,
     "lng": -149.8949,
@@ -554,6 +559,11 @@
     "lng": -112.0363,
     "source": "Idaho Falls, Bonneville County, Idaho, United States"
   },
+  "US|idaho|ketchum": {
+    "lat": 43.6807,
+    "lng": -114.3637,
+    "source": "Ketchum, Blaine County, Idaho, United States"
+  },
   "US|idaho|meridian": {
     "lat": 43.6086,
     "lng": -116.3923,
@@ -719,6 +729,11 @@
     "lng": -93.7478,
     "source": "Shreveport, Caddo Parish, Louisiana, United States"
   },
+  "US|louisiana|slidell": {
+    "lat": 30.2752,
+    "lng": -89.7812,
+    "source": "Slidell, Saint Tammany Parish, Louisiana, United States"
+  },
   "US|maine|bangor": {
     "lat": 44.8016,
     "lng": -68.7713,
@@ -869,6 +884,11 @@
     "lng": -90.729,
     "source": "Dardenne Prairie, Saint Charles County, Missouri, United States"
   },
+  "US|missouri|jefferson city": {
+    "lat": 38.5774,
+    "lng": -92.1724,
+    "source": "Jefferson City, Cole County, Missouri, United States"
+  },
   "US|missouri|kansas city": {
     "lat": 39.1001,
     "lng": -94.5781,
@@ -984,6 +1004,11 @@
     "lng": -74.3618,
     "source": "Sayreville, Middlesex County, New Jersey, United States"
   },
+  "US|new jersey|toms river": {
+    "lat": 39.9528,
+    "lng": -74.1967,
+    "source": "Toms River, Ocean County, New Jersey, United States"
+  },
   "US|new mexico|albuquerque": {
     "lat": 35.0841,
     "lng": -106.651,
@@ -1074,6 +1099,11 @@
     "lng": -97.0306,
     "source": "Grand Forks, Grand Forks County, North Dakota, United States"
   },
+  "US|ohio|athens": {
+    "lat": 39.3576,
+    "lng": -82.061,
+    "source": "Athens County, Ohio, United States"
+  },
   "US|ohio|colerain township": {
     "lat": 39.2585,
     "lng": -84.6329,
@@ -1118,6 +1148,11 @@
     "lat": 35.473,
     "lng": -97.5171,
     "source": "Oklahoma City, Oklahoma County, Oklahoma, United States"
+  },
+  "US|oklahoma|owasso": {
+    "lat": 36.266,
+    "lng": -95.8549,
+    "source": "Owasso, Tulsa, Oklahoma, 74055, United States"
   },
   "US|oklahoma|tulsa": {
     "lat": 36.1563,
@@ -1298,6 +1333,11 @@
     "lat": 29.663,
     "lng": -95.2355,
     "source": "South Houston, Harris County, Texas, 77587, United States"
+  },
+  "US|utah|cottonwood heights": {
+    "lat": 40.6135,
+    "lng": -111.8256,
+    "source": "Cottonwood Heights, Salt Lake County, Utah, United States"
   },
   "US|utah|park city": {
     "lat": 40.6461,
@@ -1485,8 +1525,8 @@
     "source": "derived: mean of 19 listed UK cities"
   },
   "US": {
-    "lat": 39.114,
-    "lng": -93.8041,
-    "source": "derived: mean of 240 listed US cities"
+    "lat": 39.0595,
+    "lng": -93.7955,
+    "source": "derived: mean of 248 listed US cities"
   }
 }
