@@ -409,6 +409,11 @@
     "lng": -105.5136,
     "source": "Idaho Springs, Clear Creek County, Colorado, 80452, United States"
   },
+  "US|colorado|loveland": {
+    "lat": 40.3978,
+    "lng": -105.075,
+    "source": "Loveland, Larimer County, Colorado, United States"
+  },
   "US|colorado|parker": {
     "lat": 39.5185,
     "lng": -104.7613,
@@ -514,6 +519,11 @@
     "lng": -84.3343,
     "source": "Dunwoody, DeKalb County, Georgia, United States"
   },
+  "US|georgia|evans": {
+    "lat": 33.551,
+    "lng": -82.1176,
+    "source": "Evans, Columbia County, Georgia, United States"
+  },
   "US|georgia|kennesaw": {
     "lat": 34.0234,
     "lng": -84.6155,
@@ -538,6 +548,11 @@
     "lat": 20.7634,
     "lng": -156.4464,
     "source": "Kihei, Maui County, Hawaii, United States"
+  },
+  "US|hawaii|mililani": {
+    "lat": 21.4508,
+    "lng": -158.0096,
+    "source": "Mililani Town, Honolulu County, Hawaii, 96789, United States"
   },
   "US|hawaii|pearl city": {
     "lat": 21.4001,
@@ -809,6 +824,11 @@
     "lng": -70.9392,
     "source": "Weymouth, Norfolk County, Massachusetts, United States"
   },
+  "US|massachusetts|worcester": {
+    "lat": 42.2626,
+    "lng": -71.8019,
+    "source": "Worcester, Worcester County, Massachusetts, United States"
+  },
   "US|michigan|ann arbor": {
     "lat": 42.2814,
     "lng": -83.7485,
@@ -848,6 +868,11 @@
     "lat": 44.9861,
     "lng": -93.3785,
     "source": "Golden Valley, Hennepin County, Minnesota, United States"
+  },
+  "US|minnesota|mankato": {
+    "lat": 44.1659,
+    "lng": -94.0028,
+    "source": "Mankato, Blue Earth County, Minnesota, 56001, United States"
   },
   "US|minnesota|minneapolis": {
     "lat": 44.9773,
@@ -968,6 +993,11 @@
     "lat": 42.9336,
     "lng": -72.2784,
     "source": "Keene, Cheshire County, New Hampshire, United States"
+  },
+  "US|new hampshire|laconia": {
+    "lat": 43.5279,
+    "lng": -71.4704,
+    "source": "Laconia, Belknap County, New Hampshire, United States"
   },
   "US|new hampshire|nashua": {
     "lat": 42.7656,
@@ -1525,8 +1555,8 @@
     "source": "derived: mean of 19 listed UK cities"
   },
   "US": {
-    "lat": 39.0595,
-    "lng": -93.7955,
-    "source": "derived: mean of 248 listed US cities"
+    "lat": 39.0241,
+    "lng": -93.8731,
+    "source": "derived: mean of 254 listed US cities"
   }
 }
