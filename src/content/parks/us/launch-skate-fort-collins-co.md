@@ -21,4 +21,4 @@ tags: ["indoor", "community"]
 ---
 Operated by Launch Community Through Skateboarding, this indoor park provides a smooth, birch-surfaced environment safely tucked away from chaotic elements. It features mellow banks, quarter pipes, and an over-vert section suited for learning.
 
-Older skaters will appreciate the facility's strong emphasis on education. They offer private coaching and structured beginner lessons, ensuring adults have a dedicated, low-pressure avenue to build board control and confidence.
+Older skaters will appreciate the facility's strong emphasis on education. They offer private coaching and structured beginner lessons, ensuring returning riders have a dedicated, low-pressure avenue to build board control and confidence. On dry Northern Colorado days, pair an indoor coaching session here with push-button lit concrete down US-287 at [Mehaffey Park Skatepark](/directory/parks/us/mehaffey-park-skatepark-loveland-co) in Loveland.
