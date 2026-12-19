@@ -314,6 +314,11 @@
     "lng": -112.0741,
     "source": "Phoenix, Maricopa County, Arizona, United States"
   },
+  "US|arizona|tempe": {
+    "lat": 33.3863,
+    "lng": -111.9264,
+    "source": "Tempe, Maricopa County, Arizona, United States"
+  },
   "US|arizona|tucson": {
     "lat": 32.2229,
     "lng": -110.9748,
@@ -494,6 +499,11 @@
     "lng": -82.634,
     "source": "Saint Petersburg, Pinellas County, Florida, United States"
   },
+  "US|florida|tallahassee": {
+    "lat": 30.4381,
+    "lng": -84.2809,
+    "source": "Tallahassee, Leon County, Florida, United States"
+  },
   "US|florida|tampa": {
     "lat": 27.945,
     "lng": -82.4583,
@@ -609,6 +619,11 @@
     "lng": -87.9403,
     "source": "Elmhurst, DuPage County, Illinois, 60126, United States"
   },
+  "US|illinois|normal": {
+    "lat": 40.5093,
+    "lng": -88.9844,
+    "source": "Normal, McLean County, Illinois, United States"
+  },
   "US|illinois|round lake": {
     "lat": 42.3534,
     "lng": -88.0934,
@@ -653,6 +668,11 @@
     "lat": 41.9759,
     "lng": -91.6704,
     "source": "Cedar Rapids, Linn County, Iowa, United States"
+  },
+  "US|iowa|council bluffs": {
+    "lat": 41.2588,
+    "lng": -95.8519,
+    "source": "Council Bluffs, Kane Township, Pottawattamie County, Iowa, United States"
   },
   "US|iowa|des moines": {
     "lat": 41.5869,
@@ -1094,6 +1114,11 @@
     "lng": -78.7812,
     "source": "Cary, Wake County, North Carolina, United States"
   },
+  "US|north carolina|chapel hill": {
+    "lat": 35.9132,
+    "lng": -79.0558,
+    "source": "Chapel Hill, Orange County, North Carolina, United States"
+  },
   "US|north carolina|charlotte": {
     "lat": 35.2272,
     "lng": -80.8431,
@@ -1354,6 +1379,11 @@
     "lng": -96.6925,
     "source": "Plano, Collin County, Texas, United States"
   },
+  "US|texas|round rock": {
+    "lat": 30.5086,
+    "lng": -97.6788,
+    "source": "Round Rock, Williamson County, Texas, United States"
+  },
   "US|texas|san antonio": {
     "lat": 29.4246,
     "lng": -98.4951,
@@ -1453,6 +1483,11 @@
     "lat": 48.1181,
     "lng": -123.4307,
     "source": "Port Angeles, Clallam County, Washington, 98362, United States"
+  },
+  "US|washington|puyallup": {
+    "lat": 47.1849,
+    "lng": -122.2921,
+    "source": "Puyallup, Pierce County, Washington, United States"
   },
   "US|washington|redmond": {
     "lat": 47.6694,
@@ -1555,8 +1590,8 @@
     "source": "derived: mean of 19 listed UK cities"
   },
   "US": {
-    "lat": 39.0241,
-    "lng": -93.8731,
-    "source": "derived: mean of 254 listed US cities"
+    "lat": 38.9706,
+    "lng": -93.961,
+    "source": "derived: mean of 261 listed US cities"
   }
 }
