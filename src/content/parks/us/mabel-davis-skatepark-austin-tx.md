@@ -27,4 +27,4 @@ tags: ["austin", "texas", "free", "beginner-friendly", "south-austin", "bowl"]
 
 Mabel Davis is the quieter, more laid-back cousin of the Shoal Creek park. Its smaller size and mellower terrain make it a better first stop for returning adult skaters who want to rebuild fundamentals without the pressure of a big, busy park. The bowl is manageable, the flatground is smooth, and the whole place has a neighborhood park feel — local, unhurried, and welcoming.
 
-South Austin location means less traffic than the centrally located Shoal Creek park, and the surrounding Mabel Davis District Park gives you plenty of space to warm up before stepping onto concrete.
+South Austin location means less traffic than the centrally located Shoal Creek park, and the surrounding Mabel Davis District Park gives you plenty of space to warm up before stepping onto concrete. For a larger concrete plaza, pool bowl, and pump track further south down I-35, pair Mabel Davis with [Gregg-Clarke All-Wheels Skatepark](/directory/parks/us/gregg-clarke-all-wheels-skatepark-kyle-tx) in Kyle.

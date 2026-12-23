@@ -594,6 +594,11 @@
     "lng": -116.3923,
     "source": "Meridian, Ada County, Idaho, 83646, United States"
   },
+  "US|idaho|rexburg": {
+    "lat": 43.8261,
+    "lng": -111.7837,
+    "source": "Rexburg, Madison County, Idaho, 83460, United States"
+  },
   "US|idaho|sandpoint": {
     "lat": 48.2761,
     "lng": -116.5488,
@@ -779,6 +784,11 @@
     "lng": -69.814,
     "source": "Bath, Sagadahoc County, Maine, 04530, United States"
   },
+  "US|maine|brunswick": {
+    "lat": 43.9167,
+    "lng": -69.9659,
+    "source": "Brunswick, Cumberland County, Maine, 04011, United States"
+  },
   "US|maine|lewiston": {
     "lat": 44.0991,
     "lng": -70.2177,
@@ -793,6 +803,11 @@
     "lat": 39.2909,
     "lng": -76.6108,
     "source": "Baltimore, Maryland, United States"
+  },
+  "US|maryland|bowie": {
+    "lat": 39.0081,
+    "lng": -76.7798,
+    "source": "Bowie, Prince George's County, Maryland, United States"
   },
   "US|maryland|clarksburg": {
     "lat": 39.2196,
@@ -1159,6 +1174,11 @@
     "lng": -82.061,
     "source": "Athens County, Ohio, United States"
   },
+  "US|ohio|cincinnati": {
+    "lat": 39.1013,
+    "lng": -84.5127,
+    "source": "Cincinnati, Hamilton County, Ohio, United States"
+  },
   "US|ohio|colerain township": {
     "lat": 39.2585,
     "lng": -84.6329,
@@ -1299,6 +1319,11 @@
     "lng": -79.9399,
     "source": "Charleston, Charleston County, South Carolina, United States"
   },
+  "US|south carolina|clemson": {
+    "lat": 34.6851,
+    "lng": -82.8364,
+    "source": "Clemson, Pickens County, South Carolina, 29631, United States"
+  },
   "US|south carolina|columbia": {
     "lat": 34.0008,
     "lng": -81.0352,
@@ -1374,6 +1399,11 @@
     "lng": -95.3677,
     "source": "Houston, Harris County, Texas, United States"
   },
+  "US|texas|kyle": {
+    "lat": 29.9893,
+    "lng": -97.8772,
+    "source": "Kyle, Hays County, Texas, 78640, United States"
+  },
   "US|texas|plano": {
     "lat": 33.0137,
     "lng": -96.6925,
@@ -1433,6 +1463,11 @@
     "lat": 44.4762,
     "lng": -73.2129,
     "source": "Burlington, Chittenden County, Vermont, United States"
+  },
+  "US|vermont|essex junction": {
+    "lat": 44.4907,
+    "lng": -73.1114,
+    "source": "Essex Junction, Chittenden County, Vermont, United States"
   },
   "US|vermont|manchester": {
     "lat": 43.1769,
@@ -1590,8 +1625,8 @@
     "source": "derived: mean of 19 listed UK cities"
   },
   "US": {
-    "lat": 38.9706,
-    "lng": -93.961,
-    "source": "derived: mean of 261 listed US cities"
+    "lat": 38.9789,
+    "lng": -93.7339,
+    "source": "derived: mean of 268 listed US cities"
   }
 }
