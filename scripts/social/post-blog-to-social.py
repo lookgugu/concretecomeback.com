@@ -566,7 +566,7 @@ def render_carousel_slides(meta: dict, parsed: dict, out_dir: Path) -> list[Path
 
     # --- SLIDE 2: The Direct Answer ---
     img2, draw2 = _base_slide(2, total_slides)
-    draw2.text((96, 200), "THE SHORT ANSWER", font=_font(True, 30), fill=ACCENT_AMBER)
+    draw2.text((96, 200), "DROP IN", font=_font(True, 30), fill=ACCENT_AMBER)
     f_intro = _font(False, 40)
     intro_short = _fit_complete_sentences(draw2, parsed["intro"], f_intro, max_width=888, max_lines=14, max_sentences=3)
     y2 = _draw_wrapped(draw2, intro_short, f_intro, TEXT_WHITE, 96, 270, max_width=888, line_spacing=18, max_lines=14)
