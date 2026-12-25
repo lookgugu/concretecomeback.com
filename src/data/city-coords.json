@@ -884,6 +884,11 @@
     "lng": -85.6679,
     "source": "Grand Rapids, Kent County, Michigan, United States"
   },
+  "US|michigan|midland": {
+    "lat": 43.6156,
+    "lng": -84.2472,
+    "source": "Midland, Midland County, Michigan, United States"
+  },
   "US|michigan|royal oak": {
     "lat": 42.4895,
     "lng": -83.1446,
@@ -954,6 +959,11 @@
     "lng": -94.5781,
     "source": "Kansas City, Jackson County, Missouri, United States"
   },
+  "US|missouri|lee's summit": {
+    "lat": 38.9107,
+    "lng": -94.3821,
+    "source": "Lee's Summit, Jackson County, Missouri, United States"
+  },
   "US|missouri|springfield": {
     "lat": 37.2082,
     "lng": -93.2923,
@@ -968,6 +978,11 @@
     "lat": 45.7875,
     "lng": -108.4961,
     "source": "Billings, Yellowstone County, Montana, United States"
+  },
+  "US|montana|hamilton": {
+    "lat": 46.2472,
+    "lng": -114.1555,
+    "source": "Hamilton, Ravalli County, Montana, United States"
   },
   "US|montana|helena": {
     "lat": 46.5927,
@@ -1073,6 +1088,11 @@
     "lat": 39.9528,
     "lng": -74.1967,
     "source": "Toms River, Ocean County, New Jersey, United States"
+  },
+  "US|new mexico|alamogordo": {
+    "lat": 32.8999,
+    "lng": -105.9602,
+    "source": "Alamogordo, Otero County, New Mexico, United States"
   },
   "US|new mexico|albuquerque": {
     "lat": 35.0841,
@@ -1233,6 +1253,11 @@
     "lat": 36.1563,
     "lng": -95.9928,
     "source": "Tulsa, Oklahoma, United States"
+  },
+  "US|oregon|beaverton": {
+    "lat": 45.4872,
+    "lng": -122.8038,
+    "source": "Beaverton, Washington County, Oregon, United States"
   },
   "US|oregon|bend": {
     "lat": 44.0582,
@@ -1499,6 +1524,11 @@
     "lng": -77.5646,
     "source": "Leesburg, Loudoun County, Virginia, United States"
   },
+  "US|virginia|newport news": {
+    "lat": 36.9775,
+    "lng": -76.4298,
+    "source": "Newport News, Virginia, United States"
+  },
   "US|virginia|roanoke": {
     "lat": 37.271,
     "lng": -79.9414,
@@ -1584,6 +1614,11 @@
     "lng": -89.3842,
     "source": "Madison, Dane County, Wisconsin, United States"
   },
+  "US|wisconsin|marshfield": {
+    "lat": 44.6662,
+    "lng": -90.174,
+    "source": "Marshfield, Wood County, Wisconsin, United States"
+  },
   "US|wisconsin|sun prairie": {
     "lat": 43.1833,
     "lng": -89.2128,
@@ -1593,6 +1628,11 @@
     "lat": 44.5263,
     "lng": -109.0564,
     "source": "Cody, Park County, Wyoming, United States"
+  },
+  "US|wyoming|green river": {
+    "lat": 41.5291,
+    "lng": -109.4665,
+    "source": "Green River, Sweetwater County, Wyoming, 82935, United States"
   },
   "US|wyoming|jackson": {
     "lat": 43.48,
@@ -1625,8 +1665,8 @@
     "source": "derived: mean of 19 listed UK cities"
   },
   "US": {
-    "lat": 38.9789,
-    "lng": -93.7339,
-    "source": "derived: mean of 268 listed US cities"
+    "lat": 39.0459,
+    "lng": -93.9069,
+    "source": "derived: mean of 276 listed US cities"
   }
 }

@@ -24,4 +24,4 @@ tags: ["concrete", "free", "community"]
 
 MoBash Skatepark is a smooth, sprawling concrete facility located within McCormick Park. While it features advanced elements like deep bowls and a full cradle, its layout intentionally includes mellow ramps and practice zones that are perfect for those just learning or regaining their balance.
 
-The park serves as a welcoming community hub for skaters of all ages. Note that the facility is unsupervised and city ordinance strictly requires wearing a properly fastened helmet, so come prepared.
+The park serves as a welcoming community hub for skaters of all ages. Note that the facility is unsupervised and city ordinance strictly requires wearing a properly fastened helmet, so come prepared. For a scenic Bitterroot Valley day trip 47 miles south on US-93, pair Missoula with the outer beginner loop and concrete pump track at [Circle 13 Skatepark (Claudia Driscoll Park)](/directory/parks/us/circle-13-skatepark-hamilton-mt/) in Hamilton.

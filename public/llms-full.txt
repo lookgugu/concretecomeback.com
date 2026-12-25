@@ -2,7 +2,7 @@
 # Generated for LLM and AI agent ingestion
 # Source: https://concretecomeback.com
 # llms.txt: https://concretecomeback.com/llms.txt
-# Date: 2026-12-23T08:26:04.944Z
+# Date: 2026-12-25T02:26:53.601Z
 #
 # This file contains all blog posts and directory listings in plain text.
 # Use /llms.txt for a concise summary. Use this file for complete content.
@@ -9681,7 +9681,7 @@ Location: Grand Rapids, Michigan, US
 
 The 555 Monroe Skatepark is a vital community space in downtown Grand Rapids, built as a "lighter, quicker, cheaper" activation that has become incredibly popular. The park offers a very approachable mix of smooth concrete flatground, low ledges, and small banked ramps that are ideal for shaking off the rust.
 
-Because the park opens early at 8 AM, it offers great flexibility for older skaters balancing work and family. Early morning sessions are perfectly viable here when you want to avoid the peak afternoon rush. Be sure to visit **Premier Skateshop** nearby for gear and advice.
+Because the park opens early at 8 AM, it offers great flexibility for older skaters balancing work and family. Early morning sessions are perfectly viable here when you want to avoid the peak afternoon rush. Be sure to visit [Premier Skateshop](/directory/shops/us/premier-skateshop-grand-rapids-mi/) nearby for gear and advice, or take a Mid-Michigan road trip northeast to timer-lit Wormhoudt concrete at [Trilogy Skate Park](/directory/parks/us/trilogy-skate-park-midland-mi/) in Midland.
 
 
 ### 8th Street Gateway Skate Park (Wheelsports Garden)
@@ -9703,7 +9703,7 @@ Website: https://www.cabq.gov/parksandrecreation/recreation/skate-parks/alamosa-
 
 Stretching across 35,000 square feet next to the Ted M. Gallegos Alamosa Community Center on Albuquerque's Westside, Alamosa Skate Park is one of the largest poured-concrete municipal skateparks in the Southwest. Operated by the City of Albuquerque Parks and Recreation Department and upgraded with full overhead night lighting, the park opens daily from 7:00am to 11:00pm during summer hours (May through August) and 9:00am to 10:00pm during winter hours (September through April), giving older skaters dependable early-morning and late-evening sessions outside the high-desert midday heat.
 
-The expansive layout physically separates street progression from deep transition. Returning skaters can start along the broad street plaza—working on flatground, mellow banks, low ledges, rails, and plaza-style stairs with hubba ledges—before rolling toward the park's two concrete bowls, which include a mellower transition bowl alongside an advanced 12-foot deep bowl famous for its concrete full pipe. Keep City of Albuquerque operational rules and caveats in mind: the unsupervised skate-at-your-own-risk facility is shared with BMX bikes and inline skates, helmets are mandatory for riders under 18 and strongly recommended alongside knee, elbow, wrist, and ankle protection for older skaters, skating on wet concrete is prohibited, and a free 911 emergency telephone stands at the entrance. Note the automated lighting shutoff sequence at night: north lights shut off at closing time, south lights shut off five minutes later, and parking lot lights shut off 30 minutes after closing. Before crossing the Rio Grande, stop by [Skate City Supply](/directory/shops/us/skate-city-supply-albuquerque-nm) for repairs or fresh wheels, and pair your Westside session with [Los Altos Skatepark](/directory/parks/us/los-altos-skatepark-albuquerque-nm) or [North Domingo Baca Skate Park](/directory/parks/us/north-domingo-baca-skate-park-albuquerque-nm).
+The expansive layout physically separates street progression from deep transition. Returning skaters can start along the broad street plaza—working on flatground, mellow banks, low ledges, rails, and plaza-style stairs with hubba ledges—before rolling toward the park's two concrete bowls, which include a mellower transition bowl alongside an advanced 12-foot deep bowl famous for its concrete full pipe. Keep City of Albuquerque operational rules and caveats in mind: the unsupervised skate-at-your-own-risk facility is shared with BMX bikes and inline skates, helmets are mandatory for riders under 18 and strongly recommended alongside knee, elbow, wrist, and ankle protection for older skaters, skating on wet concrete is prohibited, and a free 911 emergency telephone stands at the entrance. Note the automated lighting shutoff sequence at night: north lights shut off at closing time, south lights shut off five minutes later, and parking lot lights shut off 30 minutes after closing. Before crossing the Rio Grande, stop by [Skate City Supply](/directory/shops/us/skate-city-supply-albuquerque-nm/) for repairs or fresh wheels, pair your Westside session with [Los Altos Skatepark](/directory/parks/us/los-altos-skatepark-albuquerque-nm/) or [North Domingo Baca Skate Park](/directory/parks/us/north-domingo-baca-skate-park-albuquerque-nm/), or head south to the Tularosa Basin for shaded, zone-separated concrete at [Washington Skate Park](/directory/parks/us/washington-skate-park-alamogordo-nm/) in Alamogordo.
 
 
 ### Albert M. Gallego Skate Park (Santa Rita Park)
@@ -9803,6 +9803,18 @@ Set in the foothills of southern Henderson inside the 53-acre Anthem Hills Park 
 SITE Design Group arranged the 26,500-square-foot footprint as a progressive linear flow course that steps up in depth as you move deeper into the park. Returning skaters can start near the entrance on the street section—equipped with a hubba ledge, flat rail, bank-to-wall, and a funbox with a flat bar and transfer ledge—before carving around the corner into a long, roller-coaster-style snake run built with forgiving rolled lips, elevation changes, rollers, a spine, and two rolled volcanoes. At the far end, the run hooks into an 8-foot-deep square bowl with a hip alongside a separate kidney pool featuring a 5-foot shallow end and an 8-foot deep end. Keep City of Henderson rules in mind: helmets, elbow pads, knee pads, shirts, and shoes are mandatory for all riders; no food or drinks other than water are allowed inside the skatepark; BMX bikes share the concrete; and the park closes whenever surfaces are wet or covered in desert debris. Pair your southern Nevada trip with the beginner-to-intermediate concrete at [Duck Creek Park Skatepark](/directory/parks/us/duck-creek-park-skatepark-las-vegas-nv), [Desert Breeze Skate Park](/directory/parks/us/desert-breeze-skate-park-las-vegas-nv) in Las Vegas, or [Craig Ranch Skatepark](/directory/parks/us/craig-ranch-skatepark-north-las-vegas-nv) in North Las Vegas.
 
 
+### Area 51 Skate Park (Collier Park)
+A free, fenced, lighted 13,500-square-foot City of Green River skatepark inside Collier Park featuring American Ramp Company ramps on a concrete and asphalt pad, pairing a 3-foot beginner ramp with larger quarter-pipes, hips, and a vert ramp.
+Location: Green River, Wyoming, US
+Website: https://www.grwyo.org/Facilities/Facility/Details/38
+
+Set inside 6.3-acre Collier Park off Uinta Drive, Area 51 Skate Park is southwestern Wyoming's dedicated municipal ramp facility—a fenced, lighted 13,500-square-foot park designed by American Ramp Company on a concrete and asphalt pad. For older skaters living along or travelling the I-80 corridor across Sweetwater County, its combination of free access, overhead lighting, on-site parking, drinking fountains, and stand-alone restrooms makes it a reliable stop outside long drives to Jackson or Laramie.
+
+The ramp layout scales cleanly across skill levels so you do not have to jump straight into big transitions. Start your warm-up on the forgiving 3-foot beginner ramp and flat pad runs before moving onto the 5-foot hip, box jump, rails, and three 6-foot quarter-pipes, while seasoned transition riders can test the 12-foot vert ramp. Because Collier Park sits in a family-oriented neighborhood park with picnic shelters and playgrounds, weekday mornings tend to stay relaxed and open.
+
+Keep a few honest caveats in mind before rolling in. The skatepark is unsupervised and shared with BMX bikes, scooters, and inline skates, and skater reports caution that the overhead lights can shut off unexpectedly without a warning timer—avoid committing to blind evening lines right near closing. Because the City of Green River does not publish standalone skatepark curfew hours on its facility listing, check current seasonal hours with Green River Parks & Recreation (307-872-0500), and expect Wyoming wind, high-desert elevation (over 6,000 feet), and winter snow to govern rideable windows. Road-trippers heading north or east across Wyoming can pair Green River with [Jackson Hole Skatepark](/directory/parks/us/jackson-hole-skatepark-jackson-wy/) in Jackson or [LaBonte Skate Park](/directory/parks/us/labonte-skate-park-laramie-wy/) in Laramie.
+
+
 ### Arvada Skate Park
 A sprawling 40,000-square-foot concrete facility featuring dedicated beginner-friendly mini-ramps and mellow transitions, making it an ideal space for older skaters looking to progress without pressure.
 Location: Arvada, Colorado, US
@@ -9879,6 +9891,18 @@ Its footprint and schedule solve the two biggest hurdles for older skaters in No
 Plan around a couple of practical caveats. Because Bachman Lake is an unsupervised all-wheel public park shared by skateboards, BMX bikes, scooters, and rollerblades (and Dallas's centerpiece concrete destination), late afternoons and weekends get lively fast. Aim for weekday mornings right at 9:00am or later weeknights under the lights for open lines. Across the Metroplex, pair a session here with bike-free [Carpenter Park Skate Park](/directory/parks/us/carpenter-park-skate-park-plano-tx) in Plano or the covered wood Hangar and lessons at [Alliance Skatepark](/directory/parks/us/alliance-skatepark-grand-prairie-tx) in Grand Prairie.
 
 
+### Banner Skatepark (Lea McKeighan Park – North)
+A free, lighted ~15,000-square-foot City of Lee's Summit concrete bowl and street skatepark inside Lea McKeighan Park North, open daily from 5am to 11pm with on-site parking and restrooms for early-morning and after-work sessions.
+Location: Lee's Summit, Missouri, US
+Website: https://cityofls.net/parks/parks/parks/lea-mckeighan-park-north
+
+Set inside the renovated north side of Lea McKeighan Park on NE Chipman Road, Banner Skatepark (also called Lee's Summit Skatepark) gives older skaters on the southeast side of the Kansas City metro a free, nearly 15,000-square-foot concrete facility with generous hours from 5:00am to 11:00pm daily. Verified overhead lighting supports after-work evening rolls, while the 5:00am opening gives early risers quiet concrete long before weekend park crowds arrive.
+
+The poured-concrete layout pairs a street area with a 6-foot bowl and hipped transitions, letting returning skaters warm up on flat approaches and perimeter street lines before carving transition walls. Because the skatepark sits inside a full community park with paved trails, on-site parking, and restrooms (plus seasonal concessions, pickleball courts, and a summer splash pad), it is an easy, practical stop to fit around family schedules.
+
+Keep Lee's Summit Parks & Recreation rules and local rider caveats in mind. The skatepark is unsupervised and shared with bicycles and scooters, and local skaters note that a few older obstacle transitions feel steeper than modern mellow plazas—take a slow look at lines before committing at speed. City skatepark rules prohibit skating when concrete is wet or icy, ban personal ramps or boxes, and strongly recommend a helmet, knee and elbow pads, wrist braces, and hip pads. For a full Kansas City metro session, pair Lee's Summit with downtown's lit [Penn Valley Skatepark](/directory/parks/us/penn-valley-skatepark-kansas-city-mo/) and stop by [Escapist Skateboarding](/directory/shops/us/escapist-skateboarding-kansas-city-mo/) in Kansas City for patient setup advice and fresh wheels.
+
+
 ### Barb Iverson Skate Plaza
 Expansive 20,000 sq ft New Line concrete facility in Nelson Park featuring dedicated beginner street lanes, mellow transition flow, and 5:00 AM dawn access.
 Location: Sioux Falls, South Dakota, US
@@ -9907,6 +9931,18 @@ Website: https://www.weymouth.ma.us
 Set between Athens Street, Sea Street, and Bridge Street (Route 3A) in North Weymouth, Beals Park Skatepark is an 18,000-square-foot custom poured-concrete facility designed by New Line Skateparks as part of the Town of Weymouth's multi-million-dollar revitalization of its oldest public park, planned with Activitas. Served by two organized off-street parking lots on Athens Street and Sea Street, a shade pavilion, benches, and paved walking trails, it anchors public concrete skating on the South Shore just south of Boston.
 
 What makes Beals Park particularly welcoming for older skaters returning after time away is its deliberate three-tier ability zoning: New Line divided the 18,000-square-foot slab into distinct beginner, intermediate, and expert areas, allowing riders to practice flatground pushes, gentle banks, low manual pads, and mellow street ledges in the beginner and intermediate sections without crossing into the enclosed expert transition bowl or larger stair and handrail lines. Keep several practical caveats in mind: while the surrounding walking paths have pedestrian lighting open until 11:00pm, the skatepark itself operates on a dawn-to-dusk daylight schedule without dedicated stadium floodlights, dogs and pets are strictly prohibited inside the skatepark enclosure, and warm weekend afternoons draw heavy local scooter and youth traffic—making weekday mornings the calmest window. You can pair a South Shore session here with [Scituate Skatepark](/directory/parks/us/scituate-skatepark-ma) further down Route 3A in Scituate, head indoors during wet or cold weather at [The Edge Indoor Skatepark](/directory/parks/us/the-edge-indoor-skatepark-taunton-ma) in Taunton, visit [Smith Playground Skatepark & Pump Track](/directory/parks/us/smith-playground-skatepark-boston-ma) and [Orchard Skateshop](/directory/shops/us/orchard-skateshop-boston-ma) in Allston, or head under the Zakim Bridge to the covered, floodlit [Lynch Family Skatepark](/directory/parks/us/lynch-family-skatepark-cambridge-ma) in Cambridge.
+
+
+### Beaverton Skatepark (Tualatin Hills Skate Park)
+A free concrete skatepark complex at Tualatin Hills Park & Recreation District's Howard M. Terpenning Recreation Complex featuring two side-by-side parks—a Grindline-built novice park with mellow beginner transitions and dedicated post-dusk lighting next to a rebuilt concrete bowl and street course.
+Location: Beaverton, Oregon, US
+Website: https://www.tualatinhillsparks.org/Facilities/Facility/Details/HM-Terpenning-Recreation-Complex-47
+
+Set at the north end of the 92-acre Howard M. Terpenning Recreation Complex off SW Walker Road, Beaverton Skatepark (officially the Tualatin Hills Skate Park) solves the biggest problem older skaters face in the Portland metro: sharing tight transition lines with faster traffic while rebuilding your balance. Operated by the Tualatin Hills Park & Recreation District (THPRD), the site is physically split into two side-by-side concrete facilities—a smaller novice park designed and built by Grindline Skateparks in 2008 with mellow, low-consequence transitions, and the main skatepark whose aging wooden ramps were replaced with poured concrete between 2016 and 2018.
+
+Start your warm-up inside the novice park to dial in pushing, kickturns, and rolling transitions away from busier lines before crossing into the main park's flowing concrete bowl, steeper quarter-pipes, stair sets, rails, ledges, and gaps. Overhead floodlighting—including a dedicated lighting system engineered for the novice park—helps extend sessions during dark Pacific Northwest afternoons, while the broader Terpenning complex provides large parking lots, restrooms, trails, and covered areas.
+
+Keep a few operational caveats in mind before heading out. The facility is unsupervised and shared with BMX bikes, inline skaters, and scooters, so early mornings or weekday windows stay calmer than after-school hours. Pacific Northwest rain and shade can leave the concrete slick well after showers stop, and THPRD hosts major community events at the complex (including its annual summer Party in the Park festival) that crowd nearby lots. For west-side and metro-wide sessions, pair Beaverton with [Ed Benedict Skatepark](/directory/parks/us/ed-benedict-skatepark-portland-or/) for flatground and mellow street lines, [Stronger Skatepark](/directory/parks/us/stronger-skatepark-milwaukie-or/) in Milwaukie when rain locks out outdoor concrete, or a downtown setup stop at [Cal Skate Skateboards (Portland)](/directory/shops/us/cal-skate-portland-or/).
 
 
 ### Bellevue Indoor Skate Park & Highland Skate Plaza
@@ -10166,6 +10202,18 @@ Website: https://www.portsmouthnh.gov/recreation/skate-park
 Located off Greenland Road (Route 33) at the trailhead for the New Hampshire Seacoast Greenway, The Chris Rice Skateboard Park is a modern municipal concrete facility designed by Pillar Design Studios and named in memory of local skate advocate Chris Rice. From March through December, overhead floodlights keep the park open until 10:00pm with a thoughtful safety feature built for evening riders: the lights automatically dim to roughly 75% brightness at 9:30pm and 50% brightness at 9:45pm so no one is ever caught in the dark mid-run when the power cuts at closing time.
 
 For older skaters getting their legs back, the park offers smooth concrete banks, mellow transitions, ledges, and bowl lines, plus an adjacent volunteer-built pump track at the neighboring Portsmouth Bike Park. Even better for predictable traffic flow, City of Portsmouth rules strictly prohibit scooters, e-bikes, one-wheels, and motorized vehicles on the skating surface. Keep in mind that floodlights do not run in January and February (when hours revert to dawn until dusk), on-site restrooms are year-round portable toilets, and the drinking fountain operates seasonally. You can easily pair a Seacoast trip here with a session at [Dover Skatepark](/directory/parks/us/dover-skatepark-nh) just 15 minutes north.
+
+
+### Circle 13 Skatepark (Claudia Driscoll Park)
+A free 13,000-square-foot Evergreen Skateparks concrete facility in Hamilton's Claudia Driscoll Park that physically separates an outer beginner street loop, middle rollers, and circular pump track from its deeper egg bowl and pool.
+Location: Hamilton, Montana, US
+Website: https://www.cityofhamilton.net/departments/parks_cemetery_urban_forestry_department/city_parks/claudia_driscoll_park/index.php
+
+Tucked into the northeast corner of Claudia Driscoll Park at West Main and North 10th Streets in the Bitterroot Valley, Circle 13 Skatepark (also known as Hamilton Skatepark) is a 13,000-square-foot concrete build by Evergreen Skateparks opened in July 2019 with backing from the Montana Skatepark Association and local nonprofit Circle 13. Its tiered layout is purpose-built for smooth progression, giving older skaters clear physical separation between mellow warm-up terrain and heavy bowls.
+
+Start on the perimeter beginner street loop—working ledges, gentle speed bumps, and rolling turns—or build pumping stamina through the central rollers and the circular "Sprack Track" concrete pump track without needing high-impact tricks. Once your legs feel warm, you can graduate inward toward the park's advanced transition signatures: Evergreen's "Huevo" egg-shaped bowl, the moonscape section, and a hand-poured coping pool built by Montana Pool Service. Claudia Driscoll Park opens at 5:00am from April through September (7:00am from October through March) with restrooms available on site, giving morning skaters calm valley air and uncrowded concrete.
+
+Keep a few Montana caveats in mind before driving down US-93. Although Claudia Driscoll Park stays open until 11:00pm in summer, neither the City of Hamilton nor skate directories confirm dedicated overhead lighting over the skatepark itself—plan daylight sessions until evening lighting is verified on site. The park is unsupervised ("use at your own risk"), dogs are prohibited in Claudia Driscoll Park, and high-elevation Bitterroot winters bring snow and freeze-thaw ice that pause riding between storms. Skaters exploring western Montana can pair Hamilton with [MoBash Skatepark](/directory/parks/us/mobash-skatepark-missoula-mt/) 47 miles north in Missoula.
 
 
 ### City Walk BHAM Skatepark
@@ -10448,7 +10496,7 @@ Website: https://www.portland.gov/parks/ed-benedict-park
 
 Opened in 2009 as Portland's first designated skate plaza, Ed Benedict is an environmentally integrated 18,000-square-foot concrete facility built with rain gardens and biofiltration islands that divide the park into distinct, low-stress zones. Unlike the steep, fast coping lines of Burnside, Ed Benedict emphasizes technical flatground, gentle banks, and low ledges that allow older skaters to rebuild muscle memory with low consequence.
 
-Arrive during the early morning hours between 5am and 9am for quiet, uninterrupted runs across the wide concrete avenues. Before your session, visit Cal Skate Skateboards on NW 6th Avenue in downtown Portland for setup adjustments and softer wheels.
+Arrive during the early morning hours between 5am and 9am for quiet, uninterrupted runs across the wide concrete avenues. Before your session, visit [Cal Skate Skateboards (Portland)](/directory/shops/us/cal-skate-portland-or/) on NW 6th Avenue in downtown Portland for setup adjustments and softer wheels, or head west to [Beaverton Skatepark (Tualatin Hills Skate Park)](/directory/parks/us/beaverton-skatepark-or/) for a separate Grindline novice park and lit bowl sessions.
 
 
 ### Edgewood Skatepark
@@ -10916,7 +10964,7 @@ Website: https://www.tetonparksandrec.org/
 
 Located beside Jackson Hole High School athletic fields under the shadow of the Teton Range, this municipal concrete park underwent a major modern expansion designed and poured by Grindline Skateparks. For older skaters, the newer additions represent a welcome shift toward accessible, low-impact riding: a forgiving wooden-radius concrete mini-ramp, Pier 7-style manual pads, low flat rails, and wide banked hips that let returners ease back into flow.
 
-The layout cleanly segregates the beginner-friendly street terrace from the older, deep-end cloverleaf bowl, eliminating collisions with high-speed bowl carvers. Early mornings right at sunrise deliver calm sessions with crisp mountain air before local youth arrive. Keep in mind that Jackson sits at 6,237 feet elevation, so older skaters should pace their endurance, hydrate frequently, and dress for swift mountain temperature drops in autumn.
+The layout cleanly segregates the beginner-friendly street terrace from the older, deep-end cloverleaf bowl, eliminating collisions with high-speed bowl carvers. Early mornings right at sunrise deliver calm sessions with crisp mountain air before local youth arrive. Keep in mind that Jackson sits at 6,237 feet elevation, so older skaters should pace their endurance, hydrate frequently, and dress for swift mountain temperature drops in autumn. Skaters travelling south toward the I-80 corridor can also stop at lighted [Area 51 Skate Park](/directory/parks/us/area-51-skate-park-green-river-wy/) in Green River.
 
 
 ### Jefferson Park Skatepark
@@ -11246,7 +11294,7 @@ Website: https://www.cityoflacrosse.org/your-government/departments/parks-recrea
 
 Set at 1200 La Crosse Street beside the University of Wisconsin–La Crosse campus, Lueth Park (also known as the Lueth Bicycle and Skate Park) is maintained by the City of La Crosse Parks, Recreation & Forestry Department in partnership with the Outdoor Recreation Alliance (ORA Trails) and the Goosetown Neighborhood Association. Open daily from 6:00am to 10:30pm with evening lighting, shelter space, drinking fountains, and restrooms, the park gives older skaters in western Wisconsin's Driftless Region both quiet early-morning windows and lit evening sessions after work.
 
-What makes Lueth Park especially versatile for returning skaters is its dual-surface layout: alongside the poured-concrete skatepark—which houses a concrete bowl, quarter-pipes, a pyramid, a tabletop, and an 8-foot half-pipe with a roll-in—an underused ballfield was converted in 2018 into a hard-surface, butterfly-shaped asphalt pump track where riders can rebuild carving rhythm and leg stamina without impact or ollies. Keep City of La Crosse operational caveats in mind: the facility is unsupervised, safety gear is mandatory while riding the half-pipe, and the city explicitly notes that the main concrete skatepark transitions are not intended as a nursery for absolute first-time novices—so beginners should warm up on the adjacent asphalt pump track and flat outer approaches during quiet morning hours before dropping into the concrete bowl or half-pipe. Elsewhere in Wisconsin, you can pair a trip across I-90/I-94 with [Irwin A. and Robert D. Goodman Skatepark](/directory/parks/us/goodman-skatepark-madison-wi) in Madison or [Sun Prairie Skateboard Park](/directory/parks/us/sun-prairie-skateboard-park-wi) in Sun Prairie.
+What makes Lueth Park especially versatile for returning skaters is its dual-surface layout: alongside the poured-concrete skatepark—which houses a concrete bowl, quarter-pipes, a pyramid, a tabletop, and an 8-foot half-pipe with a roll-in—an underused ballfield was converted in 2018 into a hard-surface, butterfly-shaped asphalt pump track where riders can rebuild carving rhythm and leg stamina without impact or ollies. Keep City of La Crosse operational caveats in mind: the facility is unsupervised, safety gear is mandatory while riding the half-pipe, and the city explicitly notes that the main concrete skatepark transitions are not intended as a nursery for absolute first-time novices—so beginners should warm up on the adjacent asphalt pump track and flat outer approaches during quiet morning hours before dropping into the concrete bowl or half-pipe. Elsewhere in Wisconsin, you can pair a trip across I-90/I-94 with [Irwin A. and Robert D. Goodman Skatepark](/directory/parks/us/goodman-skatepark-madison-wi/) in Madison, [Sun Prairie Skateboard Park](/directory/parks/us/sun-prairie-skateboard-park-wi/) in Sun Prairie, or northeast in central Wisconsin at timer-lit [Marshfield Skatepark (Braem Park)](/directory/parks/us/marshfield-skatepark-wi/).
 
 
 ### Lynch Family Skatepark
@@ -11317,6 +11365,18 @@ Location: Raleigh, North Carolina, US
 Website: https://raleighnc.gov/parks-and-recreation/places/marsh-creek-park
 
 Marsh Creek Skatepark provides a robust mix of street and transition obstacles in a designated public park setting. With reliable floodlighting and hours extending until 9:00 PM, it is a practical choice for older skaters looking for an after-work session. The layout is spaced out enough to allow beginners to session the mellow flow areas without interfering with riders in the deep bowls.
+
+
+### Marshfield Skatepark (Braem Park)
+A free 10,000-square-foot poured-concrete skatepark in Marshfield's Braem Park open daily from 8am to 10pm (weather permitting), with separate street and bowl areas, free parking, and automatic evening timer lighting from 8:30pm to 10pm.
+Location: Marshfield, Wisconsin, US
+Website: https://visitmarshfield.com/business/marshfield-skatepark/
+
+Located inside Braem Park at the corner of Ives Street and North Cedar Avenue, Marshfield Skatepark is a free, 10,000-square-foot community-built concrete facility opened in 2003 through a partnership between the City of Marshfield, local contractors, and the Marshfield Area Community Foundation. For older skaters in central Wisconsin—where municipal parks often close at sunset—Marshfield stands out with daily 8:00am to 10:00pm hours and automatic overhead lighting timed from 8:30pm to 10:00pm.
+
+The concrete footprint divides cleanly between street obstacles—ledges, rails, a volcano, and stairs—and a transition bowl area, with free parking right at Braem Park. Morning sessions between 8:00am and 10:00am give returning skaters quiet flatground and mellow ledge work before afternoon school traffic picks up, while the lit evening window supports after-work rolls during warm-weather months.
+
+Plan around central Wisconsin seasonal caveats before making the drive. The park is unsupervised and open to BMX bikes and rollerblades alongside skateboards, and it closes completely during winter whenever snow or ice covers the concrete. Because the automatic light timer is published for 8:30pm to 10:00pm, confirm dusk-to-8:30pm lighting coverage during spring and autumn shoulder months when sunset arrives early, and check Marshfield Parks & Recreation (715-384-4642) for weather closures. Skaters travelling across Wisconsin can pair Marshfield with the lit concrete bowl and asphalt pump track southwest at [Lueth Park Skate Park & Pump Track](/directory/parks/us/lueth-park-skate-park-la-crosse-wi/) in La Crosse or east at [Joannes Skate Park](/directory/parks/us/joannes-skate-park-green-bay-wi/) in Green Bay.
 
 
 ### Mat Hoffman Action Sports Park
@@ -11431,7 +11491,7 @@ Website: https://www.ci.missoula.mt.us/175/Skatepark
 
 MoBash Skatepark is a smooth, sprawling concrete facility located within McCormick Park. While it features advanced elements like deep bowls and a full cradle, its layout intentionally includes mellow ramps and practice zones that are perfect for those just learning or regaining their balance.
 
-The park serves as a welcoming community hub for skaters of all ages. Note that the facility is unsupervised and city ordinance strictly requires wearing a properly fastened helmet, so come prepared.
+The park serves as a welcoming community hub for skaters of all ages. Note that the facility is unsupervised and city ordinance strictly requires wearing a properly fastened helmet, so come prepared. For a scenic Bitterroot Valley day trip 47 miles south on US-93, pair Missoula with the outer beginner loop and concrete pump track at [Circle 13 Skatepark (Claudia Driscoll Park)](/directory/parks/us/circle-13-skatepark-hamilton-mt/) in Hamilton.
 
 
 ### Modern Skate and Surf
@@ -11733,7 +11793,7 @@ Website: https://kcparks.org/places/penn-valley-skate-park/
 
 Penn Valley Skatepark, also known as Kansas City Skate Plaza, is a 17,000-square-foot concrete facility set in a scenic park. The layout serves both street and transition skaters, and importantly lacks any localized, intimidating vibe.
 
-Older skaters will appreciate the shallow end of the bowl, widely recommended as an ideal spot to safely learn to drop in and practice transition basics. For those balancing skating with work, the park opens at 5am and remains brightly lit until midnight. It pairs excellently with a visit to the local core shop, Escapist Skateboarding.
+Older skaters will appreciate the shallow end of the bowl, widely recommended as an ideal spot to safely learn to drop in and practice transition basics. For those balancing skating with work, the park opens at 5am and remains brightly lit until midnight. It pairs excellently with a visit to the local core shop, [Escapist Skateboarding](/directory/shops/us/escapist-skateboarding-kansas-city-mo/), or a lit southeast-metro session at [Banner Skatepark (Lea McKeighan Park – North)](/directory/parks/us/banner-skatepark-lees-summit-mo/) in Lee's Summit.
 
 
 ### Pennsauken Skatepark
@@ -12570,6 +12630,18 @@ Spread across 35 concrete features, the layout balances street and transition cl
 Keep several municipal caveats in mind before you roll. This is an unsupervised facility used strictly at your own risk, and Owensboro Parks & Recreation enforces posted hours—after-hours use can result in citations or fines. Local coverage notes the park stays busy on warm afternoons and weekends with neighborhood families and riders, and city guidelines prohibit skating during rain, snow, or ice when the smooth concrete turns slick. Helmets and pads are strongly recommended, and spectators must stay off the concrete. Pair a western Kentucky trip with [Sunset Skatepark](/directory/parks/us/sunset-skatepark-evansville-in) across the river in Evansville, [Bowling Green Skate Park](/directory/parks/us/bowling-green-skate-park-ky) at Roland Bland Park, or [Paducah Skatepark](/directory/parks/us/paducah-skatepark-noble-park-ky).
 
 
+### Trilogy Skate Park (Chippewassee Park)
+A free 15,000-square-foot Wormhoudt-designed concrete skatepark in Midland's Chippewassee Park open daily from 8am to 10:30pm, pairing approachable sub-6-foot flowing transitions with a push-button timer lighting system for after-work evening sessions.
+Location: Midland, Michigan, US
+Website: https://cityofmidlandmi.gov/261/Trilogy-Skate-Park
+
+Located across the Tridge in downtown Midland's Chippewassee Park, Trilogy Skate Park is one of Michigan's original permanent concrete skateparks—designed by Santa Cruz's Ken Wormhoudt and opened in 1999 through a Midland Area Community Foundation partnership. Spanning roughly 15,000 square feet with smooth concrete shaping that has held up well over more than two decades, it gives older skaters in Mid-Michigan a rare combination of forgiving transition heights and dependable after-work lighting.
+
+Unlike steeper bowl parks that immediately punish rusty legs, Trilogy keeps its transition scale approachable—featuring flowing quarter-pipes, hips, humps, a spine, and integrated street elements and rails, with features generally staying around 5 to 6 feet tall or lower. Daily operating hours run from 8:00am to 10:30pm, and a push-button lighting timer lets you skate well after dusk: one press energizes the overhead lights for 45 minutes, with a flashing green light warning you five minutes before shutoff. Warm up along the outer banks and lower quarter-pipes before linking speed lines across the hips and spine.
+
+Plan around a few practical caveats posted by the City of Midland. If you miss the five-minute flashing green warning and the lights shut off, the bulbs require roughly 15 minutes to cool before the timer resets. The park is unsupervised, bikes are permitted inside the fence alongside skateboards and inline skates, and the city strongly recommends a helmet, wrist guards, and knee and elbow pads. Trilogy closes whenever snow covers the concrete during Michigan winters, and personal ramps or glass containers are prohibited. Skaters crossing central and western Michigan can pair Midland with [555 Monroe Skatepark](/directory/parks/us/555-monroe-skatepark-grand-rapids-mi/) and [Premier Skateshop](/directory/shops/us/premier-skateshop-grand-rapids-mi/) in Grand Rapids, or head southeast to [Ann Arbor Skatepark](/directory/parks/us/ann-arbor-skatepark-mi/).
+
+
 ### Tully Park Skatepark
 A 15,000-square-foot Evergreen Skateparks concrete skate landscape in Meridian's Tully Park built around a continuous oval flow loop of rolling humps, hips, and banks surrounding a grass island and shallow moonscape bowls.
 Location: Meridian, Idaho, US
@@ -12678,6 +12750,18 @@ Washington Park's 5:00am to 10:00pm daily hours and permanent overhead lighting 
 Go in with realistic expectations about the 2023 renovation. Because local skaters raised concerns about concrete surface condition and ramp transitions after the rebuild, JC Parks instituted an annual safety inspection program beginning in August 2024 and publishes updates on its facility page—still, expect a hybrid slab-and-obstacle feel rather than a seamless custom cast-in-place bowl park. The facility is unsupervised, and mid-Missouri humidity, rain, or winter ice can leave both concrete and modular ramp surfaces slick. Heading north up US-63? Pair a central Missouri day out with the bike- and scooter-free slab and asphalt pump tracks at [Columbia Skate Park & Cosmo Bike Park Pump Tracks](/directory/parks/us/columbia-skate-park-cosmo-park-mo) in Columbia.
 
 
+### Washington Skate Park (Washington Park)
+A free ~13,500-square-foot City of Alamogordo concrete skatepark inside Washington Park open daily from 6am to 10pm, physically split between a transition side and a dedicated street side with overhead shade sails and park restrooms.
+Location: Alamogordo, New Mexico, US
+Website: https://coa-utilities.com/1080/Washington-Skate-Park
+
+Set inside Alamogordo's central Washington Park off Dale Scott Avenue, Washington Skate Park (also listed as Alamogordo Skatepark) is a free, roughly 13,500-square-foot City of Alamogordo concrete facility designed for all skill levels. For older skaters across the Tularosa Basin and southern New Mexico, two practical features stand out immediately: a 6:00am daily opening that beats the Chihuahuan Desert heat, and city-installed shade sails and shaded ADA picnic pavilions that give you real sun protection and recovery seating right beside the concrete.
+
+Rider reports highlight the park's clean spatial split between a dedicated transition side (featuring a bowl and quarter-pipes) and a full street side packed with ledges, manual pads, flat bars, handrails, hubbas, pyramids, and stair sets. Returning skaters can claim the flatground and low street ledges during early-morning calm before working up speed toward the quarter-pipes and bowl. Restrooms sit in the main park alongside playgrounds, fields, and pickleball courts.
+
+Keep a few operational caveats in mind before rolling up. Although Washington Park's posted hours run daily from 6:00am to 10:00pm, neither the City of Alamogordo's facility page nor skate directories confirm dedicated overhead lighting over the skatepark slab itself—plan daylight sessions until evening lighting is verified on site. The park is unsupervised and shared with BMX bikes and scooters, appropriate protective gear is recommended by the city, and because Washington Park hosts major community gatherings (including Alamogordo's winter Fiesta of Lights), check for special-event parking congestion. Skaters travelling north along US-54/I-25 can pair Alamogordo with lit evening sessions at [Alamosa Skate Park](/directory/parks/us/alamosa-skate-park-albuquerque-nm/) and setup help at [Skate City Supply](/directory/shops/us/skate-city-supply-albuquerque-nm/) in Albuquerque.
+
+
 ### Watertown Skatepark
 A 12,000-square-foot all-concrete skatepark and pump-track hybrid in Watertown built by Evergreen Skateparks, open daily from dawn to dusk with a 4-foot mini-ramp, low 18-to-30-inch pyramids, mandatory helmet rules, and a scooter ban.
 Location: Watertown, South Dakota, US
@@ -12686,6 +12770,18 @@ Website: https://www.watertownsd.gov/254/Skate-Park
 Located at 314 21st Street SW just west of the Koch Complex and operated by the City of Watertown Parks, Recreation, and Forestry Department, Watertown Skatepark is a 12,000-square-foot all-concrete skatepark and pump-track hybrid designed and built by Evergreen Skateparks. Explicitly engineered to welcome all ages and ability levels, the poured-concrete course combines a 4-foot mini-ramp that flows into a bank with a tabletop and quarter-pipes, seven 4-to-5-foot quarter-pipes, a 2.5-foot launch tabletop, three approachable 18-to-30-inch pyramids (two topped with grind boxes), banks, and rails. For older skaters getting back on a board, the low pyramids, 4-foot mini-ramp, and pump-track transitions allow continuous low-impact carving without requiring high-consequence drops.
 
 The facility is free to use and open daily from dawn to dusk, giving early risers reliable quiet morning sessions before afternoon traffic arrives. City of Watertown skatepark rules designate the slab for skateboarding, inline skating, and BMX biking while prohibiting scooters, which significantly reduces unpredictable cross-traffic. Keep the city's posted operational rules in mind before rolling: helmets are required for all skaters (with wrist supports, knee pads, and elbow pads recommended), the park is unlit (`Daily dawn to dusk`), glass containers, alcohol, tobacco, and graffiti are prohibited, and the facility closes whenever surfaces are wet or icy, during park maintenance, or during scheduled activities. Skaters driving the I-29 corridor in eastern South Dakota can pair a session in Watertown with [Dwiggins-Medary Skatepark](/directory/parks/us/dwiggins-medary-skatepark-brookings-sd) in Brookings or [Barb Iverson Skate Plaza](/directory/parks/us/barb-iverson-skate-plaza-sioux-falls-sd) in Sioux Falls.
+
+
+### Westgate Indoor Skatepark
+A 5,000-square-foot indoor Newport News skatepark with smooth concrete floors and wooden ramps, banning BMX bikes, limiting scooters to three days per week, and offering 1.5-hour private skateboarding lessons alongside open sessions.
+Location: Newport News, Virginia, US
+Website: https://www.westgateskate.com/
+
+Located on Warwick Boulevard in North Newport News, Westgate Indoor Skatepark turns a 5,000-square-foot climate-controlled building into a year-round retreat for Hampton Roads skaters looking to escape coastal humidity, summer rain, or dark winter evenings. City of Newport News tour footage confirms a hybrid indoor setup pairing smooth concrete floors with wooden ramps, rails, and stair features—welcoming riders of all ages and skill levels with on-site parking and skateboard rentals.
+
+What makes Westgate especially appealing for older skaters getting back on a board is its traffic control and coaching access. BMX bikes are prohibited, and scooters are restricted exclusively to Tuesdays, Thursdays, and Sundays—leaving Mondays, Wednesdays, Fridays, and Saturdays calmer and scooter-free for skateboards and quad or inline skates. Returning riders who want structured feedback can book 1.5-hour private skateboarding lessons ($75), while regulars can choose between $15 three-hour passes and a $140 monthly pass that includes $15 daily guest admission.
+
+Check a few practical house rules before you drive over. Every rider must have a signed liability waiver on file before stepping onto the floor (helmets are strongly recommended and optional only with a signed waiver). No outside food or drink is allowed inside the skating area, waxing ledges or rails requires staff permission, and because indoor open-skate hours can shift for camps or events, confirm the day's schedule directly on westgateskate.com before making the trip across the Hampton Roads Bridge-Tunnel. On dry days, pair Westgate with the lit 25,000-square-foot concrete plaza and flow bowl at [Williams Farm Skatepark](/directory/parks/us/williams-farm-skatepark-virginia-beach-va/) in Virginia Beach.
 
 
 ### Westside Park Skatepark (Yankton Skatepark)
@@ -12725,7 +12821,7 @@ Website: https://parks.virginiabeach.gov/outdoors/skate-parks
 
 Located adjacent to the Williams Farm Recreation Center in Virginia Beach, Williams Farm Skatepark is a 25,000-square-foot poured-concrete facility that offers a much more approachable, well-lit alternative to the towering vert and deep bowl at nearby Mount Trashmore. The layout is organized into three distinct zones—an urban street plaza, a central flow park with smooth, roll-in transitions, and a tiered bowl—allowing older skaters to practice flatground turns and gentle bank-to-bank carving in the plaza or flow section without dropping into the deep end.
 
-Overhead LED floodlighting keeps the park open and rideable from sunrise until 11:00pm daily, while early mornings after sunrise provide the quietest sessions before faster intermediate street skaters, BMX riders, and kick-scooter traffic arrive in the afternoon. Note that the facility is unsupervised (helmets and full protective gear are strongly recommended by the City of Virginia Beach), electric or motorized devices are prohibited, and the city may temporarily close the park when rain, snow, or condensation makes the concrete slick.
+Overhead LED floodlighting keeps the park open and rideable from sunrise until 11:00pm daily, while early mornings after sunrise provide the quietest sessions before faster intermediate street skaters, BMX riders, and kick-scooter traffic arrive in the afternoon. Note that the facility is unsupervised (helmets and full protective gear are strongly recommended by the City of Virginia Beach), electric or motorized devices are prohibited, and the city may temporarily close the park when rain, snow, or condensation makes the concrete slick. When coastal rain locks out outdoor sessions, cross the Peninsula for indoor ramps and lessons at [Westgate Indoor Skatepark](/directory/parks/us/westgate-indoor-skatepark-newport-news-va/) in Newport News.
 
 
 ### Wilson Skate Park
@@ -12918,7 +13014,7 @@ Cal Skate has been around long enough that a large portion of their customer bas
 Widely recognised as one of the oldest skate shops in the world, trading in downtown Portland for close to fifty years and recently handed from founder Howard Weiner to Chris Nukala, who bought his first board here at eight and never left the scene. A core shop with the deepest possible roots, a short ride from Burnside.
 Location: Portland, Oregon, US
 
-Cal Skate predates most of the words we use for skateboarding, and it is still on NW 6th Avenue downtown. When ownership passed to Chris Nukala after nearly fifty years, local news covered it as a passing of the torch: "I got my first board at Cal Skate when I was eight years old," he said, "the experience changed my life." That continuity is what a returning skater is buying into. Check current hours before you go — they were not published at the time of listing — and pair the visit with Ed Benedict Skatepark for mellow street plaza lines, Burnside for iconic transition under the bridge, or Commonwealth Skateboarding for indoor sessions.
+Cal Skate predates most of the words we use for skateboarding, and it is still on NW 6th Avenue downtown. When ownership passed to Chris Nukala after nearly fifty years, local news covered it as a passing of the torch: "I got my first board at Cal Skate when I was eight years old," he said, "the experience changed my life." That continuity is what a returning skater is buying into. Check current hours before you go — they were not published at the time of listing — and pair the visit with [Ed Benedict Skatepark](/directory/parks/us/ed-benedict-skatepark-portland-or/) for mellow street plaza lines, [Beaverton Skatepark](/directory/parks/us/beaverton-skatepark-or/) for a separated novice park and lit west-side concrete, Burnside for iconic transition under the bridge, or Commonwealth Skateboarding for indoor sessions.
 
 
 ### Cowtown Skateboards
@@ -12946,7 +13042,7 @@ Website: https://escapistskateboarding.com
 
 Escapist Skateboarding is widely regarded as the cornerstone of the Kansas City skate scene. Rather than pushing intimidating core vibes, the skater-owned shop focuses heavily on community and support for all skill levels. 
 
-Customers rave about the staff's willingness to patiently explain equipment differences to beginners and older skaters getting back on a board. If you're heading to the nearby [Penn Valley Skatepark](/directory/parks/us/penn-valley-skatepark-kansas-city-mo), crossing into Johnson County for [Harmon Park Skate Park](/directory/parks/us/harmon-park-skate-park-prairie-village-ks) in Prairie Village or [Rolling Magic Skate Park](/directory/parks/us/rolling-magic-skate-park-lenexa-ks) in Lenexa, driving west on I-70 for lit evening sessions at [Centennial Skate Park](/directory/parks/us/centennial-skate-park-lawrence-ks) in Lawrence, or heading east along I-70 to [Columbia Skate Park](/directory/parks/us/columbia-skate-park-cosmo-park-mo) at Cosmo Park in Columbia, stopping here first for a custom build or fresh gear is highly recommended.
+Customers rave about the staff's willingness to patiently explain equipment differences to beginners and older skaters getting back on a board. If you're heading to the nearby [Penn Valley Skatepark](/directory/parks/us/penn-valley-skatepark-kansas-city-mo/), rolling southeast to lit 5am–11pm concrete at [Banner Skatepark](/directory/parks/us/banner-skatepark-lees-summit-mo/) in Lee's Summit, crossing into Johnson County for [Harmon Park Skate Park](/directory/parks/us/harmon-park-skate-park-prairie-village-ks/) in Prairie Village or [Rolling Magic Skate Park](/directory/parks/us/rolling-magic-skate-park-lenexa-ks/) in Lenexa, driving west on I-70 for lit evening sessions at [Centennial Skate Park](/directory/parks/us/centennial-skate-park-lawrence-ks/) in Lawrence, or heading east along I-70 to [Columbia Skate Park](/directory/parks/us/columbia-skate-park-cosmo-park-mo/) at Cosmo Park in Columbia, stopping here first for a custom build or fresh gear is highly recommended.
 
 
 ### Familia Skateshop
