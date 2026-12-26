@@ -274,6 +274,11 @@
     "lng": -149.8949,
     "source": "Anchorage, Alaska, United States"
   },
+  "US|alaska|girdwood": {
+    "lat": 60.9632,
+    "lng": -149.1337,
+    "source": "Girdwood, Anchorage, Alaska, 99887, United States"
+  },
   "US|alaska|juneau": {
     "lat": 58.302,
     "lng": -134.4197,
@@ -639,6 +644,11 @@
     "lng": -86.1284,
     "source": "Carmel, Hamilton County, Indiana, United States"
   },
+  "US|indiana|crown point": {
+    "lat": 41.417,
+    "lng": -87.3653,
+    "source": "Crown Point, Center Township, Lake County, Indiana, 46307, United States"
+  },
   "US|indiana|evansville": {
     "lat": 37.9705,
     "lng": -87.5716,
@@ -693,6 +703,16 @@
     "lat": 41.4246,
     "lng": -91.0437,
     "source": "Muscatine, Fruitland Township, Muscatine County, Iowa, 52761, United States"
+  },
+  "US|iowa|waterloo": {
+    "lat": 42.4983,
+    "lng": -92.3329,
+    "source": "Waterloo, Black Hawk County, Iowa, United States"
+  },
+  "US|kansas|derby": {
+    "lat": 37.5456,
+    "lng": -97.2689,
+    "source": "Derby, Sedgwick County, Kansas, United States"
   },
   "US|kansas|lawrence": {
     "lat": 38.9719,
@@ -833,6 +853,11 @@
     "lat": 39.147,
     "lng": -77.0722,
     "source": "Olney, Montgomery County, Maryland, United States"
+  },
+  "US|maryland|rockville": {
+    "lat": 39.0818,
+    "lng": -77.1517,
+    "source": "Rockville, Montgomery County, Maryland, United States"
   },
   "US|massachusetts|boston": {
     "lat": 42.3588,
@@ -1049,6 +1074,11 @@
     "lng": -71.4704,
     "source": "Laconia, Belknap County, New Hampshire, United States"
   },
+  "US|new hampshire|lebanon": {
+    "lat": 43.643,
+    "lng": -72.2516,
+    "source": "Lebanon, Grafton County, New Hampshire, United States"
+  },
   "US|new hampshire|nashua": {
     "lat": 42.7656,
     "lng": -71.4677,
@@ -1068,6 +1098,11 @@
     "lat": 40.7216,
     "lng": -74.0475,
     "source": "Jersey City, Hudson County, New Jersey, United States"
+  },
+  "US|new jersey|middletown": {
+    "lat": 40.3898,
+    "lng": -74.1162,
+    "source": "Middletown, Orchard Street, Middletown Township, Monmouth County, New Jersey, 07748, United States"
   },
   "US|new jersey|ocean city": {
     "lat": 39.2789,
@@ -1233,6 +1268,11 @@
     "lat": 35.6571,
     "lng": -97.4649,
     "source": "Edmond, Oklahoma County, Oklahoma, United States"
+  },
+  "US|oklahoma|elk city": {
+    "lat": 35.414,
+    "lng": -99.4139,
+    "source": "Elk City, Beckham County, Oklahoma, United States"
   },
   "US|oklahoma|norman": {
     "lat": 35.2226,
@@ -1665,8 +1705,8 @@
     "source": "derived: mean of 19 listed UK cities"
   },
   "US": {
-    "lat": 39.0459,
-    "lng": -93.9069,
-    "source": "derived: mean of 276 listed US cities"
+    "lat": 39.1466,
+    "lng": -93.8991,
+    "source": "derived: mean of 284 listed US cities"
   }
 }
