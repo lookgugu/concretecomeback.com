@@ -23,4 +23,4 @@ tags: ["concrete", "mellow", "free", "lit"]
 
 Mira Loma Skatepark, locally known as Rattlesnake Mountain Skatepark, is a highly regarded destination for skateboarders of all skill levels. The park's large footprint and variety of transition sizes make it a great spot for older skaters returning to the board. Because of its scale, it never feels overly crowded even when busy.
 
-For those just starting out, there are several mellow transition lines to get comfortable pumping. As with any public park, visiting on weekday mornings often means having the place largely to yourself. Accessing the parking lot requires traveling northbound on South McCarran Boulevard.
+For those just starting out, there are several mellow transition lines to get comfortable pumping. As with any public park, visiting on weekday mornings often means having the place largely to yourself. Accessing the parking lot requires traveling northbound on South McCarran Boulevard. For another lit northern Nevada stop further east along I-80, check out [Elko Skate Park](/directory/parks/us/elko-skate-park-nv/) in Elko.
