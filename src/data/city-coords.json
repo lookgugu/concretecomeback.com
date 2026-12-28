@@ -1050,9 +1050,9 @@
     "source": "Norfolk, Madison County, Nebraska, United States"
   },
   "US|nevada|elko": {
-    "lat": 41.1958,
-    "lng": -115.3273,
-    "source": "Elko County, Nevada, United States"
+    "lat": 40.8327,
+    "lng": -115.7631,
+    "source": "Elko, Elko County, Nevada, 89801, United States"
   },
   "US|nevada|henderson": {
     "lat": 36.0301,
@@ -1740,8 +1740,8 @@
     "source": "derived: mean of 19 listed UK cities"
   },
   "US": {
-    "lat": 39.1418,
-    "lng": -94.1771,
+    "lat": 39.1406,
+    "lng": -94.1786,
     "source": "derived: mean of 291 listed US cities"
   }
 }
