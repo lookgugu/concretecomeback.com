@@ -24,4 +24,4 @@ The park sits on a pile-supported pier over the Hudson, on the spot where Chelse
 
 What makes it a good comeback park is that the levels are named on the map. Start in the Beginner Ollie Zone (4-foot quarter, 2-foot wedge, 3-foot start box), move to the Intermediate Fun Box (24-foot ledge, kinked flat rail, 18-foot ollie ledge), and leave the 5-foot spine and the deep end of the bowl for later. Hudson River Park also runs a street-style park at Pier 25 in Tribeca if flat ledges suit you better than transition.
 
-For a setup before you go, Labor Skateshop on Canal Street — skateboarder-owned since 2012 — is the Lower East Side shop paired with this park.
+For a setup before you go, [Labor Skateshop](/directory/shops/us/labor-skateshop-new-york-ny/) on Canal Street — skateboarder-owned since 2012 — is the Lower East Side shop paired with this park, just a few blocks from covered street lines under the Manhattan Bridge at [LES Coleman Skatepark (Coleman Playground)](/directory/parks/us/les-coleman-skatepark-new-york-ny/).

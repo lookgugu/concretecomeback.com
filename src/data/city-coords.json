@@ -564,6 +564,11 @@
     "lng": -156.4464,
     "source": "Kihei, Maui County, Hawaii, United States"
   },
+  "US|hawaii|lahaina": {
+    "lat": 20.8872,
+    "lng": -156.6748,
+    "source": "Lahaina, Maui County, Hawaii, United States"
+  },
   "US|hawaii|mililani": {
     "lat": 21.4508,
     "lng": -158.0096,
@@ -944,6 +949,11 @@
     "lng": -93.2655,
     "source": "Minneapolis, Hennepin County, Minnesota, United States"
   },
+  "US|minnesota|st. cloud": {
+    "lat": 45.5616,
+    "lng": -94.1642,
+    "source": "Saint Cloud, Stearns County, Minnesota, United States"
+  },
   "US|mississippi|oxford": {
     "lat": 34.3664,
     "lng": -89.5188,
@@ -1038,6 +1048,11 @@
     "lat": 42.0283,
     "lng": -97.417,
     "source": "Norfolk, Madison County, Nebraska, United States"
+  },
+  "US|nevada|elko": {
+    "lat": 40.8327,
+    "lng": -115.7631,
+    "source": "Elko, Elko County, Nevada, 89801, United States"
   },
   "US|nevada|henderson": {
     "lat": 36.0301,
@@ -1194,6 +1209,11 @@
     "lng": -80.8431,
     "source": "Charlotte, Mecklenburg County, North Carolina, United States"
   },
+  "US|north carolina|lexington": {
+    "lat": 35.824,
+    "lng": -80.2534,
+    "source": "Lexington, Davidson County, North Carolina, 27792, United States"
+  },
   "US|north carolina|mooresville": {
     "lat": 35.5849,
     "lng": -80.8101,
@@ -1338,6 +1358,11 @@
     "lat": 40.6023,
     "lng": -75.4716,
     "source": "Allentown, Lehigh County, Pennsylvania, United States"
+  },
+  "US|pennsylvania|bethel park": {
+    "lat": 40.3276,
+    "lng": -80.0395,
+    "source": "Bethel Park, Allegheny County, Pennsylvania, 15102, United States"
   },
   "US|pennsylvania|carnegie": {
     "lat": 40.4087,
@@ -1579,6 +1604,11 @@
     "lng": -75.9761,
     "source": "Virginia Beach, Virginia, United States"
   },
+  "US|washington|battle ground": {
+    "lat": 45.7814,
+    "lng": -122.5337,
+    "source": "Battle Ground, Clark County, Washington, 98604, United States"
+  },
   "US|washington|bellevue": {
     "lat": 47.6144,
     "lng": -122.1923,
@@ -1633,6 +1663,11 @@
     "lat": 40.064,
     "lng": -80.7209,
     "source": "Wheeling, Ohio County, West Virginia, 26003, United States"
+  },
+  "US|wisconsin|cottage grove": {
+    "lat": 43.0704,
+    "lng": -89.198,
+    "source": "Town of Cottage Grove, Dane County, Wisconsin, United States"
   },
   "US|wisconsin|green bay": {
     "lat": 44.5126,
@@ -1705,8 +1740,8 @@
     "source": "derived: mean of 19 listed UK cities"
   },
   "US": {
-    "lat": 39.1466,
-    "lng": -93.8991,
-    "source": "derived: mean of 284 listed US cities"
+    "lat": 39.1406,
+    "lng": -94.1786,
+    "source": "derived: mean of 291 listed US cities"
   }
 }
