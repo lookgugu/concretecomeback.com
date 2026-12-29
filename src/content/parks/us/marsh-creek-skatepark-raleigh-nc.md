@@ -22,4 +22,4 @@ lastVerified: 2026-10-09
 tags: ["concrete", "lights", "free"]
 ---
 
-Marsh Creek Skatepark provides a robust mix of street and transition obstacles in a designated public park setting. With reliable floodlighting and hours extending until 9:00 PM, it is a practical choice for older skaters looking for an after-work session. The layout is spaced out enough to allow beginners to session the mellow flow areas without interfering with riders in the deep bowls.
+Marsh Creek Skatepark provides a robust mix of street and transition obstacles in a designated public park setting. With reliable floodlighting and hours extending until 9:00 PM, it is a practical choice for older skaters looking for an after-work session. The layout is spaced out enough to allow beginners to session the mellow flow areas without interfering with riders in the deep bowls. Heading east toward the Wilmington coast, you can also catch weatherproof indoor Skatelite and outdoor concrete sessions at [The Skate Barn](/directory/parks/us/the-skate-barn-hampstead-nc/) in Hampstead.
