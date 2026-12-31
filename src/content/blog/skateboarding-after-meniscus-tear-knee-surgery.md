@@ -71,7 +71,7 @@ Once cleared by your surgeon and physical therapist for flatground rolling, targ
 
 ### Setup Adjustments and Bracing Realities
 
-Use softer 54mm to 56mm wheels (87A to 93A) and [1/8-inch rubber shock pads](/blog/skateboard-riser-pads-vs-shock-pads-older-skaters/) to cut high-frequency pavement vibration, paired with [cushioned cupsole shoes](/blog/cupsole-vs-vulcanized-skate-shoes-older-skaters/). A compression sleeve or hinged brace ([detailed in our knee braces guide](/blog/knee-braces-for-adult-skaters/)) offers proprioceptive feedback and warmth, never a mechanical substitute for meniscal hoop-stress capacity or quadriceps eccentric control.
+Use softer 54mm to 56mm wheels (87A to 93A) and [1/8-inch rubber shock pads](/blog/skateboard-riser-pads-vs-shock-pads-older-skaters/) to cut high-frequency pavement vibration, paired with [cushioned cupsole shoes](/blog/skate-shoes-for-adults-over-40/). A compression sleeve or hinged brace ([detailed in our knee braces guide](/blog/knee-braces-for-adult-skaters/)) offers proprioceptive feedback and warmth, never a mechanical substitute for meniscal hoop-stress capacity or quadriceps eccentric control.
 
 ### Four-Stage Session Ramp
 

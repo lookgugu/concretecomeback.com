@@ -1,7 +1,8 @@
 ---
 title: "How to Keep Skating With Arthritis or an Old Injury"
-description: "A physio's guide for adult skaters who've been told to quit because of arthritis, an old ACL tear, or a bad ankle — and want a real second opinion."
+description: "How to skate with osteoarthritis, an old ACL tear or a weak ankle: questions for your physio, a green, amber and red check, and when to stop."
 pubDate: 2026-09-09
+updatedDate: 2026-12-31
 author: "Jo Fairweather"
 authorAge: 52
 authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
@@ -10,46 +11,64 @@ featured: false
 draft: false
 ---
 
-A version of the same conversation comes up in my clinic most weeks. Someone in their 40s or 50s wants to get back into skateboarding, mentions it to a doctor or a well-meaning friend, and gets some version of: "with your knee/hip/ankle, you probably shouldn't." Then they either quit before they start, or they skate anyway and quietly worry the whole time that they're doing damage.
+Many people with mild osteoarthritis, an old ACL tear or a history of ankle sprains can keep skating, with changes to terrain, session length and setup that suit the joint. The starting point is one proper assessment by a physio or sports medicine doctor. After that, a quick check before each session tells you whether to skate as planned, scale back or rest.
 
-I want to give a more useful answer than "probably shouldn't," because for most people with arthritis, an old ACL tear, or a history of ankle sprains, the honest answer isn't no — it's *how*, not *whether*.
+This guide is about osteoarthritis and old mechanical injuries. With an inflammatory arthritis such as rheumatoid or psoriatic arthritis, stay off the board during an active flare and let your rheumatologist set the boundaries.
 
-## The blanket advice is usually too conservative
+## Get a specific answer about your joint
 
-"You have arthritis, so avoid impact" is technically true and practically unhelpful. It treats every joint condition the same and every activity the same, when the actual clinical picture is much more specific: which joint, how advanced the arthritis is, whether a torn ligament healed with good stability or left the joint loose, and what your day-to-day function already looks like. A blanket "don't" is the easy answer to give in a ten-minute appointment. It's rarely the most accurate one.
+"Avoid impact" treats every joint and every activity the same. What matters is which joint it is, how advanced the arthritis is, whether an old ligament tear healed with good stability, and how the joint copes with ordinary days. Appropriate movement is now widely recommended for osteoarthritis because it keeps the surrounding muscles strong and the joint mobile.
 
-The general medical consensus on arthritis specifically has shifted a lot over the last couple of decades: appropriate movement is now understood to help arthritic joints, not just tolerate them, by keeping surrounding muscle strong and the joint itself better lubricated and mobile. The old instinct to protect a joint by resting it is, for most arthritis, backwards. The real question isn't movement versus rest — it's which kind of movement, at what intensity, on which surfaces.
+Book one appointment before you get back on a board, and ask:
 
-One distinction matters before any of the advice below: this post is about osteoarthritis, the wear-and-tear kind, and old mechanical injuries. If you have an inflammatory arthritis — rheumatoid or psoriatic arthritis, for example — the movement-helps principle still applies between flares, but an active flare is a reason to stay off the board until it settles, and your rheumatologist, not a skate blog, is the one to set the boundaries.
+- How stable is this joint now?
+- Which movements does it dislike? Knees often object to twisting under load, and ankles to landing on uneven ground.
+- What does "too much" look like for me, in terms I can check during a session?
 
-## Have the actual conversation, not the hallway version
+Describe what your skating involves, such as pushing, carving, small curb drops and the occasional fall. Your doctor may otherwise picture vert ramps and stair sets.
 
-Before you get back on a board, it's worth one proper appointment with a physio or sports medicine doctor — not to ask permission, but to get specific information:
+## Check the joint before every session
 
-- What's the current stability of the joint? A ligament tear that healed with good surrounding strength behaves very differently from one that left the joint genuinely loose.
-- Which movements does this joint dislike? For most knees, that's twisting under load. For most ankles, it's landing on an uneven surface. For most arthritic joints generally, it's repeated high-impact loading more than smooth, controlled motion.
-- What does "too much" look like for you specifically? You want a clear answer you can check against during a session, not a vague "listen to your body."
+Run this check before you leave the house. It is for a condition that has already been diagnosed, and it does not replace advice from your own clinician.
 
-Bring a description of what skateboarding actually involves — pushing, carving, small drops off curbs, occasional falls — rather than assuming your doctor pictures the sport accurately. A lot of the caution I see is based on an image of vert ramps and stair sets, not a 47-year-old cruising a smooth path.
+### Green: skate as planned
+
+You have ordinary stiffness that eases within a few minutes of moving, no swelling, and no pain that differs from your usual baseline. Do your normal warm-up and your normal session.
+
+### Amber: shorten it and take out the impact
+
+The pain is familiar and eases somewhat as you move, or there is a little puffiness like a flare you have had before, or you are a day or two past a flare. Amber only applies to a pattern you and your clinician already recognize.
+
+Halve the session. Stick to pushing, carving and other smooth movement, with no drops, stairs or repeated landings, and warm up for longer than usual. If the joint gets worse once you are rolling, stop. Check it again that evening and the next morning, because a flare can ease while the joint is warm and return later. If it is worse than before you started, take a rest day next.
+
+### Red: do not skate
+
+Red means sharp pain, meaningful swelling, catching or locking, a joint that feels unstable or gives way, pain that does not ease with movement, or any pain or swelling that is new to you. New swelling is red even if it looks mild. Contact your doctor or physio promptly.
+
+Go to urgent care or the ER the same day for a hot or red joint, swelling with fever, or an inability to bear weight after a fall. If a familiar flare is still lingering after a few days of rest, call your clinician about that too.
 
 ## Adjustments by condition
 
-**Arthritis (knees, hips, ankles):** First, be honest about where you are on the spectrum. Mild osteoarthritis generally means some cartilage wear, occasional stiffness or ache (often worst first thing in the morning or after sitting), and joint function that's largely intact day to day; that's the picture most of this section is written for. Significant pain during ordinary walking, real instability, locking, or swelling that doesn't settle is a different conversation, and one to have with someone who has examined the joint. For the mild case: favor smooth, well-maintained concrete over rough or cracked asphalt — every crack is a small impact your joint absorbs. Softer wheels take meaningful vibration out of the equation — wheels in the 78a–87a range absorb far more than the 99a-plus wheels common on street setups, and if you're on anything harder than 90a this is the first thing to change; read the [gear for aging joints guide](/blog/gear-for-aging-joints/) before you buy anything else. Warm up longer than you think you need to — arthritic joints are typically stiffer until they've moved for a while, and skating cold is where most avoidable flare-ups start. Build the muscle around the joint on non-skating days — for a knee, that's quad and glute work like squats, step-ups and glute bridges — because stronger supporting muscle absorbs load that would otherwise reach the joint surface, which is arguably more protective than anything you do on the board. Make flow the default: carving, pumping and cruising load a joint far less than repeated ollies, drops or stair sets, so treat impact as the exception. And ice for fifteen to twenty minutes after a session that leaves the joint achy — as a complement to the warm-up and strengthening, not a substitute for them.
+### Osteoarthritis in the knee, hip or ankle
 
-**An old ACL tear or ligament repair:** The movements to be most careful with are sharp, sudden pivots under load — a toe-side carve you rush, or twisting to catch your balance after a near-fall. Smooth, wide, predictable turns are much kinder to a reconstructed or lax ligament than tight, sudden ones. If your knee has ever felt like it might "give way," that's specific and worth mentioning to your physio by name — it usually points to a stability issue worth addressing with targeted strength work before you push mileage.
+This section assumes mild osteoarthritis: some stiffness or ache, often first thing or after sitting, with the joint working well day to day. Significant pain when walking, locking, instability or swelling that will not settle needs an examination first.
 
-**Chronic ankle instability (a history of repeated sprains):** A supportive skate shoe (see our [shoe guide for adults](/blog/skate-shoes-for-adults-over-40/)), ankle taping, or a low-profile brace all help, but treat them as backup, not the fix. An ankle that keeps rolling needs the proprioceptive and neuromuscular retraining a physio would give you for it — balance work, single-leg stability drills, peroneal strengthening — before it needs a brace. And don't assume smooth ground makes you safe: skating can still provoke an inversion sprain on perfectly even concrete, from an awkward push-off, a hard landing, or catching a near-fall wrong, not just from uneven surfaces. Build the ankle's own stability before you rely on gear to compensate for its absence.
+Choose smooth concrete over cracked asphalt, and soft wheels over hard ones. Wheels around 78a to 87a absorb far more vibration than the 99a and harder wheels common on street setups, as our [guide to gear for aging joints](/blog/gear-for-aging-joints/) explains. Make carving, pumping and cruising your default and treat impact as the exception. On days off, build the muscles around the joint. For a knee, that means quad and glute work such as squats, step-ups and bridges.
 
-**Plantar fasciitis or other foot pain:** Insoles and shoe fit are worth checking, but they're not the whole fix if the pain is already established — plantar fasciitis is largely a load problem, and cushioning alone won't outrun too much volume too soon. Shorter sessions while it settles, calf and plantar fascia stretching, and foot/ankle strengthening work do more than a shoe swap on their own. If it's persistent or getting worse rather than better, that's worth an actual assessment rather than continuing to adjust gear around it.
+### An old ACL tear or ligament repair
 
-## Structuring sessions around a compromised joint
+Be careful with sharp pivots under load, such as a rushed toe-side carve or a twist to save your balance. Wide, predictable turns are kinder. If the knee has ever felt as if it might give way, tell your physio in those words, and get it assessed before you skate more.
 
-Shorter sessions with real breaks tend to work better than one long push, because most joint conditions get more reactive as fatigue sets in — the twentieth push is when form breaks down and compensations creep in, not the fifth. If in-session support is useful for you, our [guide to compression, tape, and braces](/blog/in-session-joint-management-guide/) covers when each actually helps versus when it's just a placebo.
+### An ankle that keeps rolling
 
-## The line between discomfort and a warning sign
+Supportive [skate shoes](/blog/skate-shoes-for-adults-over-40/), tape or a low-profile brace can help as backup. The ankle itself needs balance and strength work, ideally set by a physio; our [proprioception guide](/blog/proprioception-training-for-adult-skaters/) shows the kind of drills involved. Smooth ground does not remove the risk, since an awkward push or landing can roll an ankle on perfect concrete.
 
-Ordinary muscle fatigue and a bit of stiffness the next day, roughly in line with what any deconditioned muscle feels after new activity, are normal for anyone getting back into a physical activity. But with an arthritic or previously injured joint, don't wave that off by default — stiffness that's worse than your usual baseline, lasts well past a day, or comes with visible swelling can mean the joint is flaring or being loaded harder than it's ready for, not just ordinary deconditioning. And some signals should stop a session immediately regardless of how mild the rest of it felt: sharp pain localized to the joint line, any catching or locking sensation, or a feeling that the joint might give way. All of that — a flare, unusual swelling, or a mechanical symptom — is worth an actual assessment before your next session rather than pushing through on the assumption that it's just soreness.
+### Heel and foot pain
 
-## The real answer
+Plantar fasciitis is largely a load problem, so cushioning alone will not outrun too much skating too soon. Shorter sessions, calf and plantar fascia stretching and foot strengthening do more. If it persists or gets worse, have it assessed.
 
-An old injury or an arthritis diagnosis isn't a stop sign. It's a routing question — one that a physio or sports medicine doctor who actually understands your joint can answer specifically, in a way a generic "you probably shouldn't" never will. Get that conversation, adjust the way you skate around the answer, and for most people, the sport stays available a lot longer than the first blanket warning suggested.
+## Setup and session habits
+
+Short sessions with real breaks tend to work better than one long push, because form slips as you tire. If a hip or knee is the problem, slightly looser trucks can make turning take less effort. If your ankle is the problem, or you feel unsteady, keep the standard setup, since tighter trucks are more stable. Wear cushioned, flat-soled skate shoes or add supportive insoles; the shaped sole of a running shoe works against your board feel.
+
+If you are thinking about a sleeve, tape or a brace, our [knee brace and joint support guide](/blog/knee-braces-for-adult-skaters/) covers what each one can and cannot do.

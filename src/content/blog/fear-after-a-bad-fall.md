@@ -42,7 +42,7 @@ Do this a few times before you attempt a step in your graduated exposure plan, n
 
 ## Practice falling, not just avoiding it
 
-Part of what makes fall-specific fear so persistent is that most people's last experience with falling was uncontrolled and painful. Deliberately practicing controlled falls — from a crouch, onto grass or a real crash mat, the way the [falling technique guide](/blog/how-to-fall-safely-after-40/) lays out — gives your body a recent, calmer memory of what falling actually feels like to replace the panic memory. It won't erase the original fall, but it stops that one bad memory from being the only data point your nervous system has.
+Part of what makes fall-specific fear so persistent is that most people's last experience with falling was uncontrolled and painful. Deliberately practicing controlled falls — from a crouch, onto grass or a real crash mat, the way the [falling technique guide](/blog/how-to-fall-skateboarding-adults/) lays out — gives your body a recent, calmer memory of what falling actually feels like to replace the panic memory. It won't erase the original fall, but it stops that one bad memory from being the only data point your nervous system has.
 
 ## When it's not just fear
 

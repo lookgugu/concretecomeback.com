@@ -24,7 +24,7 @@ He was also in the room when the Olympic push began in the early 2000s, as a fou
 
 Here's the part that surprised me when I first read about him: Macdonald doesn't run a formal training program. No structured weight room routine, no periodized off-board conditioning block. By his own account, his team has tried to get him into weights and conventional training, and it hasn't stuck — he skates instead, most days alongside the teenagers on the British squad, and treats skating itself as the training.
 
-That's not a universal prescription — Macdonald has forty years of accumulated skill and conditioning most of us don't have, and this site has covered [strength training](/blog/strength-training-muscles-adult-skaters-neglect/) and [prehab](/blog/prehab-for-adult-skaters/) for good reason if you're earlier in your comeback. But it's a useful data point against the assumption that staying competitive at 50-plus requires an increasingly elaborate support structure. Sometimes the answer is closer to: keep doing the thing, consistently, for decades.
+That's not a universal prescription — Macdonald has forty years of accumulated skill and conditioning most of us don't have, and this site has covered [strength training](/blog/strength-training-muscles-adult-skaters-neglect/) and [prehab](/blog/orthopedic-checklist-for-skaters-over-4040/) for good reason if you're earlier in your comeback. But it's a useful data point against the assumption that staying competitive at 50-plus requires an increasingly elaborate support structure. Sometimes the answer is closer to: keep doing the thing, consistently, for decades.
 
 What he is candid about is the cost. Asked directly about the physical side of competing at his age, his answer was simple: "It just takes me longer to heal, that's all. We take the same slams, but I'll just be like, 'Oh' for two weeks." He's not pretending the body doesn't notice the years. He's just decided the trade is worth it.
 
@@ -46,7 +46,7 @@ You're very unlikely to skate an Olympic bowl. That's fine — almost nobody rea
 
 **The skill compounds longer than you'd think.** Forty years of accumulated technique doesn't evaporate at 50; it's the reason a 51-year-old could hang with skaters half his age at the sport's highest level.
 
-**The body needs more recovery time, not a different sport.** Macdonald's own words — the same slams, just longer to heal — aren't a warning to stop. They're a reason to [respect recovery](/blog/recovery-guide-for-adult-skaters/) and [manage joints deliberately](/blog/in-session-joint-management-guide/) rather than skate through it the way you might have at 20.
+**The body needs more recovery time, not a different sport.** Macdonald's own words — the same slams, just longer to heal — aren't a warning to stop. They're a reason to [respect recovery](/blog/recovery-guide-for-adult-skaters/) and [manage joints deliberately](/blog/orthopedic-checklist-for-skaters-over-40/) rather than skate through it the way you might have at 20.
 
 **The boring habits are the real edge.** No single supplement, gadget, or program substitutes for decades of consistent, moderate choices.
 

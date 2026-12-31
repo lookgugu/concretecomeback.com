@@ -10,7 +10,7 @@ featured: false
 draft: false
 ---
 
-[Why adult returners quit at six months](/blog/why-adult-skaters-quit-at-six-months/) covers the three triggers behind the drop-off — novelty wearing off, accumulated soreness, and progress slowing right as life gets busy again. That post is about the problem. This one is about the specific fix for the biggest piece of it: the skill plateau itself, and what actually moves you through it instead of just waiting it out.
+[Why adult returners quit at six months](/blog/first-six-months-back-what-to-expect/) covers the three triggers behind the drop-off — novelty wearing off, accumulated soreness, and progress slowing right as life gets busy again. That post is about the problem. This one is about the specific fix for the biggest piece of it: the skill plateau itself, and what actually moves you through it instead of just waiting it out.
 
 If you've been stuck on the same trick for weeks — not failing it outright, just never quite landing it clean — you're not doing something wrong. You've hit the most predictable stage of learning any physical skill, and there's a real difference between the approaches that break it and the ones that just feel like effort.
 

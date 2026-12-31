@@ -24,7 +24,7 @@ If you don't hit the goal on schedule, the 90-day frame turns ordinary setbacks 
 
 ## What changes when the horizon is 20 years
 
-**Setbacks stop being verdicts.** A month off for a minor injury is nothing against a 20-year timeline. It's a rounding error. That reframe alone removes a lot of the anxiety that makes adult skaters quit at exactly the point — [usually somewhere around six months in](/blog/why-adult-skaters-quit-at-six-months/) — where the initial motivation wears off and the activity has to run on something more durable.
+**Setbacks stop being verdicts.** A month off for a minor injury is nothing against a 20-year timeline. It's a rounding error. That reframe alone removes a lot of the anxiety that makes adult skaters quit at exactly the point — [usually somewhere around six months in](/blog/first-six-months-back-what-to-expect/) — where the initial motivation wears off and the activity has to run on something more durable.
 
 **Gear decisions get more conservative, in a good way.** If you're optimizing for the next month, you might push a board setup or a trick attempt that's slightly past what your body's ready for, because the deadline is close. If you're optimizing for two decades, you choose the wider deck, the softer wheels, and the terrain that lets you accumulate hours without accumulating damage — because an injury that costs you six months matters a lot more against a 90-day plan than against a 20-year one, and yet it's the 20-year thinker who ends up avoiding it, precisely because they're not in a hurry.
 

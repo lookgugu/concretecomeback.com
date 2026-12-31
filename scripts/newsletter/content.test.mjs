@@ -150,7 +150,6 @@ test('editorial team posts declare Organization authorType and preserve Person d
   assert.match(layoutSrc, /'@type':\s*authorType/);
 
   const editorialSlugs = [
-    'late-autumn-skate-planning-older-skaters',
     'how-to-talk-to-your-doctor-about-skateboarding-after-40',
     'lower-consequence-practice-for-older-skaters',
   ];
@@ -163,8 +162,14 @@ test('editorial team posts declare Organization authorType and preserve Person d
     assert.equal(data.authorBio, undefined);
   }
 
-  const posts = loadPosts(REAL_BLOG).filter((p) => editorialSlugs.includes(p.slug));
-  const weekend = findWeekendExcerpt(posts);
+  // An organization byline must not stop a seasonal post supplying the weekend excerpt.
+  const seasonal = {
+    slug: 'seasonal-planning',
+    canonicalUrl: 'https://concretecomeback.com/blog/seasonal-planning/',
+    data: { title: 'Seasonal planning', tags: ['seasonal'], author: 'Concrete Comeback Editorial Team', authorType: 'Organization' },
+    body: '## What to do as daylight changes\n\n- Move a weekday session into daylight.\n- Walk the surface first.\n',
+  };
+  const weekend = findWeekendExcerpt([seasonal]);
   assert.ok(weekend, 'seasonal post should provide an eligible weekend excerpt');
-  assert.equal(weekend.source.slug, 'late-autumn-skate-planning-older-skaters');
+  assert.equal(weekend.source.slug, 'seasonal-planning');
 });

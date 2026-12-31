@@ -26,7 +26,7 @@ That's not a quirky habit, it's exactly the kind of unglamorous groundwork that 
 
 Asked for advice for people considering skating later in life, Urbizu has been direct about the two things that matter most: go little by little, and wear full protection. He's said plainly that falls on a skateboard are worse than the falls he used to take snowboarding — not a small comparison from someone who spent a lifetime on snow.
 
-That's worth taking seriously precisely because it isn't the marketing version of this story. Nothing about "start slow and protect yourself" is exciting to post, which is exactly why it's the part that gets left out of the viral clips and is the part you actually need. If you haven't read our [guide to falling safely after 40](/blog/how-to-fall-safely-after-40/), start there before your first session — it's the unglamorous groundwork equivalent of clearing the pebbles out of the bowl.
+That's worth taking seriously precisely because it isn't the marketing version of this story. Nothing about "start slow and protect yourself" is exciting to post, which is exactly why it's the part that gets left out of the viral clips and is the part you actually need. If you haven't read our [guide to falling safely after 40](/blog/how-to-fall-skateboarding-adults/), start there before your first session — it's the unglamorous groundwork equivalent of clearing the pebbles out of the bowl.
 
 ## "Little by little" is a training plan, not a slogan
 

@@ -16,7 +16,7 @@ Wrist guards exist to interrupt exactly that outcome, and there's real research 
 
 ## The mechanism, briefly
 
-[How to fall without breaking your wrist](/blog/how-to-fall-without-breaking-your-wrist/) covers the falling mechanics in full — hands away, chin tucked, rolling across the fleshy parts of your body rather than stopping on a joint. That's still the first and best defense against a wrist injury, guards or not, and nothing here changes that advice.
+[How to fall without breaking your wrist](/blog/how-to-fall-skateboarding-adults/) covers the falling mechanics in full — hands away, chin tucked, rolling across the fleshy parts of your body rather than stopping on a joint. That's still the first and best defense against a wrist injury, guards or not, and nothing here changes that advice.
 
 This post is about the second line: the falls where a hand ends up on the ground anyway, despite good technique, and the actual research behind why a guard matters in that moment.
 

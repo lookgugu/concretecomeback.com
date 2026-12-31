@@ -38,7 +38,7 @@ Connective tissue and joint cartilage rebound more slowly after sixty. Build two
 ## An 8-week starting progression for skaters in their 60s
 
 ### Weeks 1 to 4: Stationary stance, pushing, and foot-braking on flat pavement
-Spend your first month on a dead-flat, smooth basketball court, empty parking lot, or wide park apron. Practice stepping onto the bolts, pushing gently, pivoting your front foot into riding stance, and foot-braking to a complete stop on command. Before you add speed, read [how to fall safely](/blog/how-to-fall-safely-skateboarding/) and practice dropping into a low crouch and stepping off onto grass or a gym mat so bailing feels automatic.
+Spend your first month on a dead-flat, smooth basketball court, empty parking lot, or wide park apron. Practice stepping onto the bolts, pushing gently, pivoting your front foot into riding stance, and foot-braking to a complete stop on command. Before you add speed, read [how to fall safely](/blog/how-to-fall-skateboarding-adults/) and practice dropping into a low crouch and stepping off onto grass or a gym mat so bailing feels automatic.
 
 ### Weeks 5 to 8: Smooth carving and gentle flatground lines
 Once you can stop and step off predictably every time, practice rhythmic heel-side and toe-side carves across flat pavement and wide-open skatepark aprons during quiet early-morning hours. Avoid steep slopes during this window; an incline adds speed faster than a new foot-brake can shed it. If a feature makes you tense up, stay on flat ground until your feet feel quiet on the board.

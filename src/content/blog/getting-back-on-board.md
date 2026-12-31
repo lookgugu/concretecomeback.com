@@ -34,7 +34,7 @@ The hard part is leaving while it's still going well. I'd set a timer.
 
 Do this on thick grass or a gym mat, without the board. Get into a low crouch, tuck your chin, keep your elbows bent, and roll across the back of your shoulder toward the opposite hip. The [grass drills guide](/blog/how-to-fall-skateboarding-adults/) takes it one step at a time.
 
-Don't practice knee slides on flat ground. Pads can grab on flat concrete and pitch you forward onto your chest. A knee slide is for the sloped wall of a ramp or bowl, in hard-cap knee pads, and you won't be on one this week. Our guide to [falling safely after 40](/blog/how-to-fall-safely-after-40/) covers which fall belongs on which surface.
+Don't practice knee slides on flat ground. Pads can grab on flat concrete and pitch you forward onto your chest. A knee slide is for the sloped wall of a ramp or bowl, in hard-cap knee pads, and you won't be on one this week. Our guide to [falling safely after 40](/blog/how-to-fall-skateboarding-adults/) covers which fall belongs on which surface.
 
 ## The old board in the garage
 
