@@ -15,8 +15,8 @@ const LOCK_FILE = path.join(STATE_DIR, 'parks-research.lock');
 const PROMPT_FILE = path.join(REPO_ROOT, 'scripts', 'prompts', 'park-research-prompt.md');
 
 // Configuration defaults
-const DEFAULT_MIN_HOURS = 24; // 1 day
-const DEFAULT_MAX_HOURS = 48; // 2 days
+const DEFAULT_MIN_HOURS = 7 * 24; // 1 week
+const DEFAULT_MAX_HOURS = 14 * 24; // 2 weeks
 
 function log(msg) {
   const timestamp = new Date().toISOString();
