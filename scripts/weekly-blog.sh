@@ -1,12 +1,20 @@
 #!/usr/bin/env bash
-# Weekly blog run: one new post from each writer, opened as one pull request for the
+# Blog run: one new post from each writer, opened as one pull request for the
 # owner. It never merges. See docs/weekly-blog.md.
-#   scripts/weekly-blog.sh            full run
-#   scripts/weekly-blog.sh --dry-run  stop before pushing anything
+# Cron calls this daily; it only runs when the random 14 to 28 day wait is up.
+#   scripts/weekly-blog.sh            full run, if one is due
+#   scripts/weekly-blog.sh --now      full run now, due or not
+#   scripts/weekly-blog.sh --dry-run  run now, stop before pushing anything
 set -euo pipefail
 
 DRY_RUN=false
-[ "${1:-}" = "--dry-run" ] && DRY_RUN=true
+NOW=false
+case "${1:-}" in
+  "") ;;
+  --now) NOW=true ;;
+  --dry-run) DRY_RUN=true ;;
+  *) echo "Unknown option: $1" >&2; exit 2 ;;
+esac
 
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 BASE="${WEEKLY_BLOG_BASE:-origin/main}"   # overridden only to rehearse an unmerged version
@@ -18,6 +26,8 @@ PROMPTS="scripts/prompts/weekly-blog"
 BRANCH="blog/weekly-$(date -u +%F)"
 WRITERS=("Sam Torres" "Jo Fairweather" "Marcus Webb")
 MAX_REVISIONS=2
+MIN_DAYS=14                               # the wait between runs is random within this range
+MAX_DAYS=28
 REVIEW_MODEL="gemini-4-neon-high"         # a different maker's model from the one that writes
 ISSUE_TITLE="Weekly blog run failed"
 mkdir -p "$STATE" "$(dirname "$TREE")"
@@ -27,6 +37,23 @@ log() { echo "[$(date -u +%FT%TZ)] $*"; }
 
 exec 9>"$STATE/lock"
 flock -n 9 || { log "Another run is in progress."; exit 0; }
+
+# --- Is a run due? The next date is drawn before the work starts, so a failure or an
+# unreviewed pull request waits for the next slot instead of retrying every day.
+NEXT_RUN="$STATE/next-run"                # seconds since 1970
+draw_next_run() {
+  local next=$(($(date +%s) + $(shuf -n1 -i "$((MIN_DAYS * 86400))-$((MAX_DAYS * 86400))")))
+  echo "$next" >"$NEXT_RUN"
+  log "Next run due $(date -u -d "@$next" +%FT%TZ)."
+}
+if ! $DRY_RUN; then
+  if ! $NOW; then
+    due=$(cat "$NEXT_RUN" 2>/dev/null || true)
+    [[ "$due" =~ ^[0-9]+$ ]] || { draw_next_run; exit 0; }
+    [ "$(date +%s)" -ge "$due" ] || exit 0
+  fi
+  draw_next_run
+fi
 
 cleanup() {
   local code=$?
@@ -162,7 +189,7 @@ Problems: $(jq .problems "$WORK/review.json")" || return 1
 # One batch at a time: unreviewed drafts piled up when a daily job did not wait.
 open=$(gh pr list --state open --json headRefName --jq '[.[] | select(.headRefName | startswith("blog/weekly-"))] | length')
 if [ "$open" -gt 0 ]; then
-  log "An earlier weekly pull request is still open. Skipping this week."
+  log "An earlier weekly pull request is still open. Skipping this run."
   exit 0
 fi
 
@@ -190,13 +217,13 @@ for writer in "${WRITERS[@]}"; do
   if [ -z "$topic" ]; then
     reason=$(jq -r --arg w "$writer" '[.skipped[]? | select(.writer == $w).reason][0] // "no reason given"' "$WORK/topics.json")
     log "$writer: no topic ($reason)"
-    echo "**No post this week.** No suitable topic: $reason" >>"$body"
+    echo "**No post this run.** No suitable topic: $reason" >>"$body"
     continue
   fi
   slug=$(jq -r .slug <<<"$topic")
   before=$(git rev-parse HEAD)
   if [ -e "src/content/blog/$slug.md" ]; then
-    echo "**No post this week.** The chosen address, \`$slug\`, is already used." >>"$body"
+    echo "**No post this run.** The chosen address, \`$slug\`, is already used." >>"$body"
   elif make_post "$topic"; then
     done_count=$((done_count + 1))
     {
@@ -207,7 +234,7 @@ for writer in "${WRITERS[@]}"; do
   else
     log "$writer: dropped"
     {
-      echo "**No post this week.** The draft (\`$slug\`) did not pass the checks, so it was left out."
+      echo "**No post this run.** The draft (\`$slug\`) did not pass the checks, so it was left out."
       if [ -s "$WORK/review.json" ]; then jq -r '.problems[] | "- " + .' "$WORK/review.json"; fi
     } >>"$body"
     git reset -q --hard "$before"; git clean -fdq src
