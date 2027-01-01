@@ -45,6 +45,8 @@ Halve the session. Stick to pushing, carving and other smooth movement, with no 
 
 Red means sharp pain, meaningful swelling, catching or locking, a joint that feels unstable or gives way, pain that does not ease with movement, or any pain or swelling that is new to you. New swelling is red even if it looks mild. Contact your doctor or physio promptly.
 
+The same signs count once you are on the board. If any of them appears mid-session, stop skating straight away, even if the joint checked green at home. Have it assessed before you skate again.
+
 Go to urgent care or the ER the same day for a hot or red joint, swelling with fever, or an inability to bear weight after a fall. If a familiar flare is still lingering after a few days of rest, call your clinician about that too.
 
 ## Adjustments by condition
