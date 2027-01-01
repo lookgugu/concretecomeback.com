@@ -3,8 +3,7 @@ title: "Skateboarding After a Meniscus Tear or Arthroscopic Knee Surgery"
 description: "How arthroscopic partial meniscectomy, meniscal repair, and non-operative rehab differ for older skaters, plus criteria-based knee clearance tests."
 pubDate: 2026-11-28
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
 tags: ["joint-health", "injury-prevention", "health", "recovery", "active-aging"]
 featured: false
 draft: false

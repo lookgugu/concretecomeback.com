@@ -4,8 +4,7 @@ description: "Why flat skate shoes punish feet and knees over 40, which skate sh
 pubDate: 2026-07-18
 updatedDate: 2026-12-31
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
 tags: ["gear", "shoes", "joints", "health", "safety"]
 featured: false
 draft: false

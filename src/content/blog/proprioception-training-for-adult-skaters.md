@@ -3,14 +3,13 @@ title: "Proprioception Training: The Balance Work That Cuts Ankle-Sprain Risk"
 description: "Why the body's sense of joint position fades after 40, and the specific balance drills shown to cut ankle-sprain risk for adult skaters."
 pubDate: 2026-09-14
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
 tags: ["injury-prevention", "balance", "training", "safety"]
 featured: false
 draft: false
 ---
 
-When adult skaters ask me how to fall less, they usually expect the answer to be strength training or better shoes. Those matter too, but there's a piece with an outsized effect that gets skipped almost entirely — something that happens before you're even aware anything went wrong: your ankle, knee, and hip sensing a shift in the board underneath you and correcting for it in a fraction of a second, without you consciously deciding to. That sense is called proprioception, and it's trainable in a way most people never bother to train it.
+Ask how to fall less and you probably expect the answer to be strength training or better shoes. Those matter too, but there's a piece with an outsized effect that gets skipped almost entirely — something that happens before you're even aware anything went wrong: your ankle, knee, and hip sensing a shift in the board underneath you and correcting for it in a fraction of a second, without you consciously deciding to. That sense is called proprioception, and it's trainable in a way most people never bother to train it.
 
 ## What proprioception actually is
 

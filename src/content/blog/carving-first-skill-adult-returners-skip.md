@@ -3,14 +3,13 @@ title: "Carving First: The Skill Adult Returners Always Skip"
 description: "Adult returners rush toward tricks and skip carving, the foundational skill behind board control, bowl skating, and injury prevention."
 pubDate: 2026-09-17
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
 tags: ["technique", "beginner", "balance", "training", "getting-started"]
 featured: false
 draft: false
 ---
 
-Almost every adult who comes back to skating wants to know how soon they can land something. An ollie, a kickflip, a trick with a name they can say out loud to their kids. I understand the pull — tricks are the visible proof that the comeback is working. But the skill that actually determines how far you get, how comfortable you feel on transition, and how often you go home uninjured isn't a trick at all. It's carving, and most adult returners skip it entirely on the way to something flashier.
+Almost every adult who comes back to skating wants to know how soon they can land something. An ollie, a kickflip, a trick with a name they can say out loud to their kids. The pull makes sense: tricks are the visible proof that the comeback is working. But the skill that actually determines how far you get, how comfortable you feel on transition, and how often you go home uninjured isn't a trick at all. It's carving, and most adult returners skip it entirely on the way to something flashier.
 
 ## What carving actually is
 
@@ -22,7 +21,7 @@ If you've only ever pushed in straight lines and turned by twisting your front f
 
 Carving doesn't look like progress the way a trick does. There's no moment where you either land it or don't — it's a smooth, boring-looking skill that takes weeks of unglamorous repetition to actually feel different in your body. Adult returners, understandably impatient to feel like skaters again, tend to treat it as a warm-up rather than the main event, then wonder later why bowl skating feels so much harder than it should.
 
-In my own comeback, and in the returners I've skated alongside since, the pattern has been consistent: the ones who spent their first month deliberately building carving ability progressed faster on everything downstream of it — pumping, dropping in, riding transition — than the ones who rushed to tricks and never built the underlying board feel. This site's [bowl guide](/blog/why-bowls-beat-street-for-adult-returners/) makes the same call for a first session on transition: start with carving, not dropping in.
+Picture two returners starting the same week. One spends the first month deliberately building carving ability, and the other goes straight to tricks. When they both get to pumping, dropping in and riding transition, the first already has the board feel those skills depend on, and the second has to go back and build it. This site's [bowl guide](/blog/why-bowls-beat-street-for-adult-returners/) makes the same call for a first session on transition: start with carving, not dropping in.
 
 ## The mechanics
 

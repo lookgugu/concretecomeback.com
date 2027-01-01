@@ -3,8 +3,7 @@ title: "Ankle Sprains: The Injury Adult Skaters Underestimate Most"
 description: "A practical guide to ankle sprain grades, the POLICE recovery framework, and knowing when it's actually safe to skate again."
 pubDate: 2026-09-14
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
 tags: ["injury-prevention", "safety", "recovery", "joints"]
 featured: false
 draft: false
@@ -24,7 +23,7 @@ An ankle sprain happens when the ligaments that stabilize the joint — mostly o
 
 **Grade III** is a complete tear of one or more ligaments. The joint feels unstable, swelling and bruising are significant, and putting weight on it is genuinely difficult in the first days. This grade takes the longest to heal properly and is the one most likely to need a formal assessment before you decide how to manage it.
 
-The mistake I see most often in adult skaters is treating a Grade II like a Grade I because the swelling looked manageable on day one. If you can't say with confidence which grade you're dealing with, that uncertainty is itself a reason to get it looked at rather than guess.
+An easy mistake to make is treating a Grade II like a Grade I because the swelling looked manageable on day one. If you can't say with confidence which grade you're dealing with, that uncertainty is itself a reason to get it looked at rather than guess.
 
 ## The first 48–72 hours: POLICE, not RICE
 

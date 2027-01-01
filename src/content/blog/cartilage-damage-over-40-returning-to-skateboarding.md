@@ -3,8 +3,7 @@ title: "Knee Cartilage Changes Past 40: What MRI Research Means for Skaters"
 description: "MRI studies find cartilage defects in 43% of pain-free knees over 40. Here is how to separate scan findings from symptoms before returning to skateboarding."
 pubDate: 2026-10-14
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
 tags: ["injury-prevention", "health", "joint-health", "research", "active-aging"]
 featured: false
 draft: false

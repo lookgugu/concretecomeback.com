@@ -4,7 +4,7 @@ description: "Which helmet, wrist guards, knee pads and hip pads to buy as a ret
 pubDate: 2025-11-22
 updatedDate: 2026-12-31
 author: "Jo Fairweather"
-authorAge: 52
+authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
 tags: ["safety", "protective-equipment", "gear", "beginner"]
 ---
 

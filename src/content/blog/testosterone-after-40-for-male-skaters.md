@@ -3,8 +3,7 @@ title: "Testosterone After 40: What It Means for Male Skaters"
 description: "Testosterone declines gradually after 40 and can affect recovery and bone health for some men. Here's what that means for skating and what actually helps."
 pubDate: 2026-09-26
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
 tags: ["health", "recovery", "active-aging", "joints", "fitness"]
 featured: false
 draft: false

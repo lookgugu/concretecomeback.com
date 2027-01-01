@@ -3,14 +3,13 @@ title: "Concussion Recovery After 40: The Protocol You Actually Need"
 description: "The clinician-cleared return-to-skate protocol for a concussion, the red flags that mean the ER now, and why the youth-sports timeline may not apply."
 pubDate: 2026-10-04
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
 tags: ["safety", "injury-prevention", "recovery", "gear"]
 featured: false
 draft: false
 ---
 
-Most adult skaters I talk to have a mental file for wrist and ankle injuries — what a bad one feels like, roughly how long it takes, when to worry. Almost none of them have the same file for a concussion, even though a head impact is the injury on this list most likely to actually change your life. Part of that is denial — a hard hit to the head is scarier to think about than a sprained wrist — and part of it is that most concussion advice online is written for teenage athletes, not a 45-year-old getting back into bowls, with return-to-play timelines and research that doesn't automatically transfer to a midlife body. That gap is worth its own guide.
+Most older skaters have a mental file for wrist and ankle injuries: what a bad one feels like, roughly how long it takes, when to worry. Far fewer have the same file for a concussion, even though a head impact is the injury on this list most likely to actually change your life. Part of that is denial — a hard hit to the head is scarier to think about than a sprained wrist — and part of it is that most concussion advice online is written for teenage athletes, not a 45-year-old getting back into bowls, with return-to-play timelines and research that doesn't automatically transfer to a midlife body. That gap is worth its own guide.
 
 ## What's actually happening in a concussion
 

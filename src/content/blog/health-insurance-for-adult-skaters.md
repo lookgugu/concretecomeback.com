@@ -3,8 +3,7 @@ title: "What Adult Skaters Should Know Before Open Enrollment"
 description: "A practical look at HSA/FSA-eligible gear, documenting recurring injuries, and what to check on your health plan before your next open enrollment."
 pubDate: 2026-10-01
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
 tags: ["health", "injury-prevention", "gear", "active-aging", "safety"]
 featured: false
 draft: false

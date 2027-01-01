@@ -3,8 +3,7 @@ title: "Collagen Peptides for Tendon Recovery: A Skater's Practical Protocol"
 description: "How hydrolyzed collagen and vitamin C timing may support tendon and ligament recovery for adult skaters — with a realistic, evidence-based protocol."
 pubDate: 2026-09-29
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
 tags: ["recovery", "injury-prevention", "joint-health", "health", "research"]
 featured: false
 draft: false

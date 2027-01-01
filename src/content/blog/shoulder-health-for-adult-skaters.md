@@ -3,8 +3,7 @@ title: "Shoulder Prehab for Skaters Over 40: Building Stability Before You Need 
 description: "Wrists, knees, hips, and ankles get the attention. Here's why shoulders deserve their own prehab plan, and how to build one."
 pubDate: 2026-10-10
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
 tags: ["injury-prevention", "safety", "joints", "recovery"]
 featured: false
 draft: false

@@ -3,8 +3,7 @@ title: "Stand-Up Paddleboarding vs Skateboarding After 40: Balance and Joint Loa
 description: "Comparing stand-up paddleboarding and skateboarding after 40: how water perturbation differs from rolling concrete, trunk endurance, and joint impact."
 pubDate: 2026-11-14
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
 tags: ["comparison", "balance", "fitness", "active-aging", "getting-started"]
 featured: false
 draft: false

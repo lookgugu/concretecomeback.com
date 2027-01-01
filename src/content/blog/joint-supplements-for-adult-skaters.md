@@ -3,14 +3,13 @@ title: "What Supplements Actually Help Adult Skaters' Joints"
 description: "An evidence-based look at glucosamine, collagen, turmeric, and omega-3 for skaters' joints — what helps, what's hype, and realistic timelines."
 pubDate: 2026-08-17
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
 tags: ["joint-health", "supplements", "recovery", "health"]
 featured: false
 draft: false
 ---
 
-Patients ask me about joint supplements more than almost anything else. As a physiotherapist who also skates several times a week in my 50s, I've got both the clinical view and the personal one, and they mostly agree: supplements are a small piece of the picture, not the piece. Gear, technique, and how you load your joints matter more. But the small piece is still worth understanding properly, because a lot of what's marketed to active adults is hype.
+Picture a skater in their 50s, on the board several times a week, standing in front of a shelf of joint supplements and wondering which ones are worth buying. The short answer is that supplements are a small piece of the picture. Gear, technique, and how you load your joints matter more. But the small piece is still worth understanding properly, because a lot of what's marketed to active adults is hype.
 
 Here's what the evidence actually supports, and what to skip.
 

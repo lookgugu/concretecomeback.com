@@ -4,16 +4,15 @@ description: "A simple warm-up for adult skaters that targets the ankles, wrists
 pubDate: 2026-08-14
 updatedDate: 2026-09-09
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
 tags: ["safety", "warm-up", "joints", "beginner", "health-benefits"]
 featured: false
 draft: false
 ---
 
-Most of the adult skaters I treat didn't get hurt doing something advanced. They got hurt in the first five minutes of a session, on something ordinary, because their body wasn't ready yet.
+Picture a skater who gets hurt in the first five minutes of a session, on something ordinary, because their body wasn't ready yet. Nothing advanced was involved.
 
-At 16, warming up meant pushing to the park and doing a couple of easy laps. Your joints were ready before you'd thought about it. That's not how it works now. The tissue around your joints is less elastic, your nervous system takes longer to switch from "sitting at a desk" to "reacting on a moving board," and the opening minutes of a session are when most adult skaters tweak something.
+At 16, warming up meant pushing to the park and doing a couple of easy laps. Your joints were ready before you'd thought about it. That's not how it works now. The tissue around your joints is less elastic, your nervous system takes longer to switch from "sitting at a desk" to "reacting on a moving board," and the opening minutes of a session are an easy time to tweak something.
 
 Ten minutes fixes most of it. No equipment, no complexity.
 

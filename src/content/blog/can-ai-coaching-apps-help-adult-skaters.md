@@ -3,16 +3,15 @@ title: "Can an AI Coaching App Help You Progress as an Adult Skater?"
 description: "AI video-analysis apps promise faster progress for skaters who train alone. An honest look at what they can and can't do for adult returners."
 pubDate: 2026-10-08
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
 tags: ["coaching", "technique", "training", "beginner"]
 featured: false
 draft: false
 ---
 
-A patient asked me recently whether she should get a human coach or just use one of the AI apps she'd seen advertised — upload a clip, get feedback on what's wrong with your kickflip, done. It's a fair question for anyone training alone, which describes most adult returners: you don't have a crew watching you, you don't have a coach cueing you in real time, and a phone propped against a backpack is a lot more available than a scheduled lesson.
+Picture a skater deciding whether to get a human coach or just use one of the AI apps she's seen advertised: upload a clip, get feedback on what's wrong with your kickflip, done. It's a fair question for anyone training alone, which describes most adult returners: you don't have a crew watching you, you don't have a coach cueing you in real time, and a phone propped against a backpack is a lot more available than a scheduled lesson.
 
-I went and looked at what's actually out there before answering her, because "AI coaching" is one of those phrases that can mean something genuinely useful or very little at all, depending on the product.
+The answer depends on what's actually out there, because "AI coaching" is one of those phrases that can mean something genuinely useful or very little at all, depending on the product.
 
 ## What exists right now
 
@@ -36,4 +35,4 @@ That last point matters more for adult skaters specifically than it would for a 
 
 Use it as a logging and feedback layer on top of training you'd be doing anyway, not as a substitute for a human set of eyes on your safety and your joints. A reasonable split: let an app help you see what a trick attempt actually looked like and track whether you're trending in the right direction between sessions, and keep a periodic check-in with a coach or an experienced skating friend for technique questions and features that intimidate you. If you haven't found that person yet, [how to find a skateboard coach who gets adult beginners](/blog/finding-a-skateboard-coach-for-adults/) is the place to start. Pain, a new injury, or anything involving an existing injury history is a different category entirely — that belongs with a physiotherapist or doctor, not a coach, a friend, or an app, however good its video analysis gets.
 
-The honest answer I gave my patient: try one if the idea appeals to you, treat whatever it tells you as a second opinion rather than a verdict, and don't let a subscription replace the one thing no app does yet — someone physically present who can tell you to stop before you get hurt, not after.
+So the answer for that skater is to try one if the idea appeals, treat whatever it says as a second opinion, and not let a subscription replace the one thing no app does yet: someone physically present who can tell you to stop before you get hurt.

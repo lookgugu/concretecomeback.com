@@ -3,14 +3,13 @@ title: "The Return-to-Play Decision Adult Skaters Keep Getting Wrong"
 description: "Most adult skaters use pain-absence as their only readiness test. Here's the fuller return-to-play criteria that predicts a safer comeback."
 pubDate: 2026-09-25
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
 tags: ["injury-prevention", "joint-health", "recovery", "safety", "active-aging"]
 featured: false
 draft: false
 ---
 
-Almost every returning adult skater I see in clinic uses the same test to decide they're ready to get back on the board: does it hurt right now? If the answer is no, they go back to skating. It's the single most common mistake I see after an injury, and it's not because people are careless — pain-absence just feels like the obvious finish line. It isn't, and the gap between "doesn't hurt" and "actually ready" is where a lot of second injuries happen.
+Picture a skater a few weeks after an injury, using one test to decide they're ready to get back on the board: does it hurt right now? The answer is no, so they go back to skating. It's an easy mistake to make without being careless, because pain-absence feels like the obvious finish line. It isn't, and the gap between "doesn't hurt" and "actually ready" is where a lot of second injuries happen.
 
 ## Why pain-absence isn't the finish line
 

@@ -4,8 +4,7 @@ description: "Protective equipment and board setup choices for older skaters in 
 pubDate: 2025-10-01
 updatedDate: 2026-11-04
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
 tags: ["gear", "safety", "protective-equipment", "joints", "active-aging"]
 featured: true
 draft: false

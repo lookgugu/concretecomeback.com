@@ -3,8 +3,7 @@ title: "How to Find a Skateboard Coach Who Gets Adult Beginners"
 description: "Adult-specific skateboard coaching is a growing category. Here's what to look for in a coach, where to find them, and what your first session should cover."
 pubDate: 2026-07-17
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
 tags: ["getting-started", "coaching", "beginner", "community"]
 ---
 

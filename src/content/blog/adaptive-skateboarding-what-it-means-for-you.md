@@ -3,8 +3,7 @@ title: "What Adaptive Skateboarding Means for Every Returning Skater"
 description: "Adaptive skateboarding is getting real visibility ahead of the 2028 LA Games. What it is, why it's growing, and what its design lessons offer you."
 pubDate: 2026-09-30
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
 tags: ["community", "inclusivity", "all-ages", "active-aging", "adaptive-skateboarding"]
 featured: false
 draft: false
@@ -12,7 +11,7 @@ draft: false
 
 On May 2, 2026, Pelican Park in Mandeville, Louisiana opened a new skatepark built around a simple brief: welcome anyone on wheels, not just skateboards. The grand opening schedule led with a free WCMX and adaptive skate clinic before the ribbon was even cut, hosted by TNT 360 Mobility — WCMX athlete Tony Torres's adaptive-equipment outfit — and Andrew Garcia's Ability Skateboarding & Action Sports. The park itself was designed as an "all wheels" space — skateboards, wheelchairs, and scooters sharing the same terrain rather than being sorted into separate zones.
 
-I see a lot of patients whose bodies don't move the way they used to — replaced hips, surgically repaired ankles, decades-old injuries that never fully resolved. Watching adaptive skateboarding get real visibility this year has made me think harder about what "accessible design" actually means, and why it matters even if you've never used a wheelchair, a prosthetic limb, or an adaptive board in your life.
+Plenty of older skaters have bodies that don't move the way they used to: replaced hips, surgically repaired ankles, decades-old injuries that never fully resolved. The visibility adaptive skateboarding has had this year is a good reason to think harder about what "accessible design" means, and why it matters even if you've never used a wheelchair, a prosthetic limb, or an adaptive board in your life.
 
 ## What adaptive skateboarding actually looks like
 

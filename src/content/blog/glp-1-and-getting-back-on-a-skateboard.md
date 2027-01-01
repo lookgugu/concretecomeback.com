@@ -4,8 +4,7 @@ description: "How rapid GLP-1 weight loss affects lean muscle, proprioception, h
 pubDate: 2026-09-23
 updatedDate: 2026-11-28
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
 tags: ["health", "injury-prevention", "beginner", "balance", "active-aging"]
 featured: false
 draft: false

@@ -3,14 +3,13 @@ title: "Skateboarding for People Who Were Never 'The Athletic One'"
 description: "Why skateboarding's self-paced, no-team structure is pulling in adults who never saw themselves as athletes — and how to start."
 pubDate: 2026-10-12
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
 tags: ["beginner", "getting-started", "motivation", "community", "mental-health"]
 featured: false
 draft: false
 ---
 
-In my clinic, I ask new patients about their activity history as a matter of routine. For years, when the subject of skateboarding came up, it was almost always someone telling me they used to skate as a teenager and wanted to get back to it. Lately that's shifted. More of the adults picking up a board for the first time tell me, unprompted, some version of the same thing: "I was never really the sporty one."
+The familiar comeback story is about someone who skated as a teenager and wants to get back to it. Picture a different person: someone in their 40s or 50s picking up a board for the first time, who says, before anyone has asked, "I was never really the sporty one."
 
 That sentence carries a lot. It usually means years, sometimes decades, of sitting out team sports, dreading gym class, or quietly deciding somewhere in adolescence that "athlete" was a category other people belonged to. If that's you, and skateboarding is on your mind anyway, it's worth understanding why this particular sport might actually suit you better than the ones you already ruled yourself out of.
 

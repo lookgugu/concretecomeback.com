@@ -3,14 +3,13 @@ title: "Skateboarding and Blood Sugar: What Adults With Prediabetes Should Know"
 description: "How intermittent, moderate-intensity skating affects blood sugar and insulin sensitivity, and what to know before using it to manage prediabetes."
 pubDate: 2026-09-28
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
 tags: ["health", "health-benefits", "active-aging", "fitness"]
 featured: false
 draft: false
 ---
 
-More patients ask me about this than you'd expect. Someone in their 40s or 50s gets a prediabetes diagnosis at a routine checkup, their doctor tells them to move more, and they're already skating — so they want to know whether the sessions they're already doing are actually doing anything for the number that scared them at the appointment. This is the direct answer, without inventing precision the evidence doesn't have.
+Picture someone in their 40s or 50s who gets a prediabetes diagnosis at a routine checkup. Their doctor tells them to move more, and they're already skating, so they want to know whether the sessions they're already doing are actually doing anything for the number that scared them at the appointment. This is the direct answer, without inventing precision the evidence doesn't have.
 
 ## The scale of the problem first
 

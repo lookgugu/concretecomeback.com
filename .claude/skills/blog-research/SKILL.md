@@ -102,7 +102,7 @@ When presenting researched blog topics to the user (or selecting a batch to draf
 |---|---|
 | **Action** | `New Post` or `Refresh Existing Post (/blog/<slug>/)` |
 | **Proposed Title & Slug** | Max 80 chars, primary search entity front-loaded, uses `"older skaters"` (never `"adult"` in user-facing copy) |
-| **Assigned Author** | `Jo Fairweather` (physio/clinical), `Marcus Webb` (gear/setup/returner mechanics), `Sam Torres` (community/session culture/mindset), or `Concrete Comeback Editorial Team` |
+| **Assigned Author** | `Jo Fairweather` (joints/injury/recovery; never presented as a clinician), `Marcus Webb` (gear/setup/returner mechanics), `Sam Torres` (community/session culture/mindset), or `Concrete Comeback Editorial Team` |
 | **Evidence Signal** | Cite the on-site GA4 engagement trend, GSC query/impression gap, or seasonal Google Trends/Autocomplete demand |
 | **Verified Source(s)** | Named study, official event record, or technical specification verified during research |
 | **Corpus Overlap** | Closest existing slug + Jaccard similarity score (`< 0.34` required for new posts) |

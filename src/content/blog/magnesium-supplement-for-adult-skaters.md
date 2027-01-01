@@ -3,14 +3,13 @@ title: "Does Magnesium Actually Help Adult Skaters Recover?"
 description: "An honest look at magnesium for muscle recovery, sleep, and cramps — which forms matter, realistic expectations, and when to skip it."
 pubDate: 2026-10-05
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
 tags: ["recovery", "supplements", "health", "joint-health"]
 featured: false
 draft: false
 ---
 
-This site has covered [collagen peptides for tendons](/blog/collagen-peptides-tendon-recovery/), [joint supplements](/blog/joint-supplements-for-adult-skaters/), and [cold plunge and sauna recovery](/blog/cold-plunge-sauna-recovery-for-adult-skaters/). Magnesium keeps coming up in questions from readers and patients alike, and it's a genuine gap: it's one of the more plausible recovery supplements on the market, and also one of the more overhyped, which makes it worth a straight answer rather than either dismissal or enthusiasm.
+This site has covered [collagen peptides for tendons](/blog/collagen-peptides-tendon-recovery/), [joint supplements](/blog/joint-supplements-for-adult-skaters/), and [cold plunge and sauna recovery](/blog/cold-plunge-sauna-recovery-for-adult-skaters/). Magnesium was the gap in that list. It's one of the more plausible recovery supplements on the market, and also one of the more overhyped, which makes it worth a straight answer rather than either dismissal or enthusiasm.
 
 ## What magnesium actually does
 

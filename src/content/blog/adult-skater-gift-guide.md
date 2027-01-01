@@ -3,8 +3,7 @@ title: "The Adult Skater's Gift Guide: Useful Picks Under $50"
 description: "A gift guide for returning adult skaters, not beginners or kids — practical picks under $50 for the person 6-18 months back on a board."
 pubDate: 2026-10-03
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
 tags: ["gear", "beginner", "getting-started", "seasonal"]
 featured: false
 draft: false
