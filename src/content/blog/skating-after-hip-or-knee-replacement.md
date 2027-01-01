@@ -4,8 +4,7 @@ description: "What orthopedic registry studies and surgeon surveys say about ska
 pubDate: 2026-09-22
 updatedDate: 2026-11-18
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["joints", "injury-prevention", "active-aging", "health"]
 featured: false
 draft: false
@@ -13,7 +12,7 @@ draft: false
 
 Returning to skateboarding after a total hip replacement, total knee replacement, or partial knee replacement requires individual clearance from your orthopedic surgeon and depends on how you plan to ride. Orthopedic consensus surveys generally discourage high-impact jumping, stair sets, and steep transition drops after joint arthroplasty because of implant wear and periprosthetic fracture risk from falls. For experienced former skaters who are well past full surgical rehabilitation and want to push and carve gently on flat, smooth pavement in full protective gear, surgeons evaluate clearance case by case based on implant fixation, bone quality, balance, and surgical approach precautions.
 
-I hear some version of this question every few months from skaters who rode decades ago, had a hip or knee replaced in their 50s or 60s, and want to know whether stepping onto a deck is permanently off the table. [Our orthopedic checklist for skaters over 40](/blog/orthopedic-checklist-for-skaters-over-40/) and [what physical therapists think about skating after 50](/blog/what-physical-therapists-think-about-skating-after-50/) both flag a joint replacement as a reason to get your surgeon's sign-off before you start. That conversation differs from [managing arthritis in a native joint](/blog/skating-with-arthritis-or-an-old-injury/), because an artificial joint has its own mechanical rules.
+Picture a skater who rode decades ago, had a hip or knee replaced in their 50s or 60s, and wants to know whether stepping onto a deck is permanently off the table. [Our orthopedic checklist for skaters over 40](/blog/orthopedic-checklist-for-skaters-over-40/) and [what to ask a physical therapist about skating after 50](/blog/what-physical-therapists-think-about-skating-after-50/) both flag a joint replacement as a reason to get your surgeon's sign-off before you start. That conversation differs from [managing arthritis in a native joint](/blog/skating-with-arthritis-or-an-old-injury/), because an artificial joint has its own mechanical rules.
 
 ## What a replaced joint is managing
 

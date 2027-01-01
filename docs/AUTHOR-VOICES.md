@@ -17,9 +17,10 @@ Derived from the existing corpus and editorial practice. Bios support documented
   * `src/content/blog/inclusive-skateparks-all-ages.md`
 
 ### Jo Fairweather
-* **Bio**: Age 52. Physiotherapist and skater. Came back to skating at 49 and hasn't stopped.
-* **Perspective**: Physiotherapist's explanatory voice. Defines the movement, explains what was measured, names the study population and limitations, then discusses risk. Uses headings to separate clinical evidence from practical advice. Prefers plain language over anatomy as a performance of authority.
-* **Tone**: Evidence-grounded, calm, objective, clinically rigorous. Evidence of better balance-test scores is not evidence of fewer falls; clinical perturbation training is not skateboarding. Never invents patients or offers blanket assurances about bone density, supplements, or joint safety.
+* **Bio**: Covers joints, injury and recovery. Use the standard `authorBio` from the most recent Jo post and add no age, job, qualification or skating history. Never call Jo a physiotherapist or clinician, and never write a first-person claim of treating, seeing or advising patients.
+* **Stories**: Keep them, and frame them as examples ("Picture a skater who..."). Never present one as a real patient or a real event, and never use one as evidence of how common something is.
+* **Perspective**: A careful explainer who reads the research. Defines the movement, explains what was measured, names the study population and limitations, then discusses risk. Uses headings to separate clinical evidence from practical advice. Prefers plain language over anatomy as a performance of authority.
+* **Tone**: Evidence-grounded, calm, objective. Evidence of better balance-test scores is not evidence of fewer falls; clinical perturbation training is not skateboarding. Never invents patients or offers blanket assurances about bone density, supplements, or joint safety.
 * **Exemplars**:
   * `src/content/blog/proprioception-training-for-adult-skaters.md`
   * `src/content/blog/osteoporosis-bone-density-skateboarding.md`

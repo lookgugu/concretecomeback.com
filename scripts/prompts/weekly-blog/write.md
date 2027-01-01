@@ -8,7 +8,7 @@ are writing the other posts this week, so stay on this one.
    long their paragraphs run, what they notice, how sure they let themselves sound and how
    they stop. Write like that person. Someone who knows all three writers should be able to
    name this one with the byline removed.
-2. Copy the writer's `author`, `authorAge` and `authorBio` from their most recent post.
+2. Copy the writer's `author`, `authorAge` (if they have one) and `authorBio` from their most recent post.
    The bio is all you know about their life. Never invent a memory, a session, a patient,
    a friend or a quote.
 3. Answer the reader in the brief. Put the answer in the first paragraph. Cover what they

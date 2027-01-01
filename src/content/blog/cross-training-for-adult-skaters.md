@@ -3,16 +3,15 @@ title: "3 Off-Board Workouts That Make You a Better Adult Skater"
 description: "Yoga, dead hangs, and single-leg balance work target the exact weak points that sideline adult skaters. Here's how to use them."
 pubDate: 2026-08-22
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["training", "injury-prevention", "recovery", "health"]
 featured: false
 draft: false
 ---
 
-Most of the adults I see in clinic for skating-related issues don't get hurt from a specific bad fall. They get hurt because a joint or a movement pattern was already the weakest link, and skating eventually found it. The board doesn't create the weakness — it exposes one that was already there.
+Picture a skater with a sore hip and no bad fall to blame it on. Often a joint or a movement pattern was already the weakest link, and skating eventually found it. The board exposed a weakness that was already there.
 
-The good news is that the common weak points in adult skaters are predictable, and you don't need to be on a board to train around them. Three specific off-board categories address the issues I see most often: hip and ankle mobility, wrist and grip resilience, and single-leg balance. None of it requires a gym membership.
+The good news is that the common weak points in adult skaters are predictable, and you don't need to be on a board to train around them. Three specific off-board categories address the usual ones: hip and ankle mobility, wrist and grip resilience, and single-leg balance. None of it requires a gym membership.
 
 ## Why cross-training matters more after 40
 

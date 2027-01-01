@@ -4,8 +4,7 @@ description: "Skateboarding injury statistics for older skaters: wrist vs head t
 pubDate: 2026-09-24
 updatedDate: 2026-11-06
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["safety", "injury-prevention", "research", "gear", "protective-equipment"]
 featured: false
 draft: false

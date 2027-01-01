@@ -3,14 +3,13 @@ title: "Creatine for Adult Skaters: What the Research Actually Supports"
 description: "Creatine isn't just for bodybuilders. Here's what current research says it can, and can't, do for adult skaters over 40."
 pubDate: 2026-10-10
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["supplements", "recovery", "health", "research"]
 featured: false
 draft: false
 ---
 
-I get asked about [collagen](/blog/collagen-peptides-tendon-recovery/) and magnesium regularly in clinic. Creatine comes up less often, which is a little backwards — it's one of the most heavily studied supplements in sports science, and the research specifically on older adults gives it a stronger evidence base than most of what's actually trending.
+[Collagen](/blog/collagen-peptides-tendon-recovery/) and [magnesium](/blog/magnesium-supplement-for-adult-skaters/) get a lot of attention from older skaters. Creatine comes up less often, which is a little backwards: it's one of the most heavily studied supplements in sports science, and the research specifically on older adults gives it a stronger evidence base than most of what's actually trending.
 
 This isn't a supplement that will help you land anything sooner. What it can do is support the strength training that makes your body more durable for skating — which, for most adults coming back to the sport, matters more than any single trick.
 

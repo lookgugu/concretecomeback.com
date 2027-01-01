@@ -4,8 +4,7 @@ description: "Why skateboarding loads the lumbar spine in older skaters, how hip
 pubDate: 2026-09-21
 updatedDate: 2026-11-06
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["health", "injury-prevention", "joints", "active-aging"]
 featured: false
 draft: false

@@ -3,8 +3,7 @@ title: "What Knee Cartilage Research Says About Standing, Walking, and Rest"
 description: "New research on how knee cartilage recovers between standing, walking, and lying down has real implications for how older skaters structure rest."
 pubDate: 2026-10-24
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["joint-health", "recovery", "knees", "science", "rest-days"]
 featured: false
 draft: false

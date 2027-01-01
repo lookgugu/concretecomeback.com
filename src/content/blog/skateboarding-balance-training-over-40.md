@@ -4,8 +4,7 @@ description: "Why skateboarding trains reactive perturbation balance, ankle prop
 pubDate: 2026-07-13
 updatedDate: 2026-11-08
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["health-benefits", "balance", "safety", "active-aging"]
 featured: false
 draft: false
@@ -19,7 +18,7 @@ If you are in your 60s or retired and want a starting plan, read [how to start s
 
 The [2019 Cochrane review by Cathie Sherrington and colleagues](https://pubmed.ncbi.nlm.nih.gov/30703272/) pooled 108 randomized controlled trials with more than 23,000 community-dwelling people aged 60 and over. Exercise of any kind reduced the rate of falls by 23%. Programs built on balance and functional exercises reduced it by 24% (39 trials, high-certainty evidence), and programs that combined those with resistance training by 34% (11 smaller trials, moderate-certainty evidence).
 
-Two clinical boundaries apply when connecting that literature to skateboarding. First, the Cochrane trials studied supervised clinical and home balance exercises in participants aged 60 and older, not skateboarding; no clinical trial has tested skateboarding as a fall-prevention intervention, and skateboarding carries its own risk of acute impact injuries from wheel stops or slips. Second, in my physiotherapy work and my own return to skating at 49, the biggest barrier to balance training in healthy 40- and 50-year-olds is long-term adherence, and people stick with an activity when the movement itself is rewarding.
+Two clinical boundaries apply when connecting that literature to skateboarding. First, the Cochrane trials studied supervised clinical and home balance exercises in participants aged 60 and older, not skateboarding; no clinical trial has tested skateboarding as a fall-prevention intervention, and skateboarding carries its own risk of acute impact injuries from wheel stops or slips. Second, balance training only helps if you keep doing it. It is easier to stick with an activity when the movement itself is rewarding, which is a practical argument for skating and not a finding from those trials.
 
 ## Three balance systems that skateboarding taxes every session
 

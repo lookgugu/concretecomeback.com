@@ -4,8 +4,7 @@ description: "When to start, what to practice in autumn, and how to keep your ba
 pubDate: 2026-09-05
 updatedDate: 2026-12-31
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["training", "getting-started", "active-aging", "mobility", "injury-prevention"]
 featured: false
 draft: false

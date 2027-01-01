@@ -3,8 +3,7 @@ title: "The Strength Gap: 4 Muscles Every Adult Skater Neglects"
 description: "Glutes, hip flexors, tibialis anterior, and deep core: four muscle groups that are a common, correctable contributor to instability in adult skaters."
 pubDate: 2026-09-08
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["training", "injury-prevention", "fitness", "active-aging"]
 featured: false
 draft: false
@@ -12,7 +11,7 @@ draft: false
 
 A lot of the instability adult skaters feel and quietly blame on age has a more specific, correctable explanation available: strength and mobility deficits in four muscle groups that deteriorate fastest in sedentary adult life — long before skating enters the picture — and that most general fitness routines never directly target. That's not the only possible cause of balance changes, and it isn't the one to assume by default. If imbalance is new, sudden, or getting worse rather than a familiar "I'm wobblier than I used to be," get it checked by a doctor first — vestibular, neurological, medication, and joint issues can all produce the same symptom, and this routine isn't a substitute for ruling those out.
 
-With that said, once anything more serious has been ruled out, or if this is the familiar, longstanding kind of wobbliness rather than a new development: I see this constantly in the clinic and on the board — someone in their 40s or 50s feels less stable than they expect and never connects it to years spent mostly sitting, which is exactly what wears down these four areas, whether that shows up as weakness or as chronic tightness. The good news is that all four respond quickly to targeted work. You don't need a gym membership or an hour a day — you need to know what to target and do it consistently.
+With that said, once anything more serious has been ruled out, or if this is the familiar, longstanding kind of wobbliness rather than a new development: picture someone in their 40s or 50s who feels less stable than they expect and never connects it to years spent mostly sitting, which can wear down these four areas, whether that shows up as weakness or as chronic tightness. The good news is that all four respond quickly to targeted work. You don't need a gym membership or an hour a day — you need to know what to target and do it consistently.
 
 ## Why these four specifically
 

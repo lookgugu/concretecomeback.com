@@ -3,14 +3,13 @@ title: "Why Standard Skate Pads Slip on Women and How to Measure Fit"
 description: "Most wrist guards and knee pads are sized around men's proportions. Here is how women skaters can measure and test protective gear so it stays in place."
 pubDate: 2026-10-24
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["gear", "women-who-skate", "injury-prevention", "safety", "protective-equipment"]
 featured: false
 draft: false
 ---
 
-A patient of mine, 46 and three months into her comeback, told me she had stopped wearing her wrist guards because they kept slipping sideways on impact instead of staying put. That is a fit problem, and it happens often because most protective gear on the market was designed, sized, and tested around men's hand, wrist, and knee proportions.
+Picture a skater who is 46, three months into her comeback, and has stopped wearing her wrist guards because they keep slipping sideways on impact instead of staying put. That is a fit problem, and it happens because most protective gear on the market was designed, sized, and tested around men's hand, wrist, and knee proportions.
 
 The protective benefit of a wrist guard or knee pad comes from a rigid or semi-rigid shell staying in the exact position it was designed to protect. A guard that shifts, gaps, or pinches stops doing its job at the moment you need it.
 

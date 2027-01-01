@@ -3,8 +3,7 @@ title: "How Skateboarding Fits Into the Evidence on Healthy Aging"
 description: "Cardiorespiratory fitness, bone loading, balance, and cognitive demand all matter as you age. Here is what research actually measures, and where skating fits."
 pubDate: 2026-10-20
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["health-benefits", "active-aging", "research", "fitness"]
 featured: false
 draft: false

@@ -95,6 +95,13 @@ const PATTERNS = [
     regex: /\b(?:serves\s+as|stands\s+as|functions\s+as|operates\s+as|boasts)\b/gi,
     message: 'Inflated verb phrase replacing "is/are/has" (§18).',
   },
+  // No byline on this site belongs to a clinician (docs/AUTHOR-VOICES.md)
+  {
+    id: 'house-no-invented-clinician',
+    severity: 'error',
+    regex: /\b(?:my|our)\s+(?:patients?|clinic|caseload|physio(?:therapy)?\s+(?:work|practice))\b|\b(?:a\s+patient\s+of\s+mine|as\s+a\s+physio(?:therapist)?|patients?\s+(?:\w+\s+)?(?:ask|asked|tell|told)\s+me)\b|\bI\s+(?:see|treat|hear)\b[^.!?\n]{0,60}\b(?:clinic|patients?)\b|\b(?:skaters|people|adults)\s+I\s+treat\b|\bin\s+clinic\b/gi,
+    message: 'Claims clinical experience or real patients. Frame it as an example ("Picture a skater who...").',
+  },
   // Concrete Comeback house rule: no user-facing "adult/adults"
   {
     id: 'house-no-adult',

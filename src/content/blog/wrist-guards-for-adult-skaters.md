@@ -3,14 +3,13 @@ title: "The Wrist Guard Study Every Returning Skater Should Know About"
 description: "The real research behind the wrist guard recommendation, what a 10x odds ratio actually means, and how to pick a guard that works."
 pubDate: 2026-09-12
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["safety", "protective-equipment", "gear", "injury-prevention"]
 featured: false
 draft: false
 ---
 
-In clinic, the wrist is the joint I see most often after a first skating fall — usually a few weeks into someone's comeback, usually from a low-speed tumble that should have been nothing. It's rarely the trick that gets people. It's the reflex: you feel yourself going, a hand shoots toward the ground, and body weight lands straight through a joint that isn't built to take it.
+Picture a first skating fall a few weeks into someone's comeback: a low-speed tumble that should have been nothing, and a wrist that takes all of it. No trick was involved. The problem is the reflex: you feel yourself going, a hand shoots toward the ground, and body weight lands straight through a joint that isn't built to take it.
 
 Wrist guards exist to interrupt exactly that outcome, and there's real research behind why they matter — not just gear-shop advice.
 
@@ -44,4 +43,4 @@ This site's [protective gear guide](/blog/safety-gear-guide/) covers specific br
 
 ## The part that's entirely up to you
 
-The study behind this is decades old and about a different sport, but the mechanism it measured is the one skateboarding shares: a fall onto an outstretched hand, and a rigid splint standing between that hand and a break. The pattern I see in clinic isn't skaters hurt attempting something ambitious without guards on — it's skaters hurt on an ordinary push, on an ordinary day, because the guards were in the car for "just a quick cruise." Guards only do their job if they're already on when the fall happens, and that's the one part of this that's decided before you push off, not during the fall itself.
+The study behind this is decades old and about a different sport, but the mechanism it measured is the one skateboarding shares: a fall onto an outstretched hand, and a rigid splint standing between that hand and a break. Picture the skater who gets hurt on an ordinary push, on an ordinary day, because the guards were in the car for "just a quick cruise." Guards only do their job if they're already on when the fall happens, and that's the one part of this that's decided before you push off, not during the fall itself.

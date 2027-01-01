@@ -3,8 +3,7 @@ title: "The Joint Nobody Talks About: Hip Health for Skaters Over 45"
 description: "Hip flexor tightness, impingement, and the mobility work for adult skaters over 45 that wrists and knees usually crowd out."
 pubDate: 2026-09-07
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["joints", "injury-prevention", "active-aging", "safety"]
 featured: false
 draft: false
@@ -12,7 +11,7 @@ draft: false
 
 Ask a returning adult skater which joint worries them and you'll hear wrists first, knees second. Hips almost never come up — until they start hurting, usually a few months in, usually as a dull ache at the front of the hip after a session rather than anything dramatic. By then it's been building for a while.
 
-That's the pattern I see most often in clinic and at the park: hip trouble in adult skaters isn't usually an injury from one bad fall. It's cumulative load on a joint that's been sitting in a flexed, rotated position for an hour at a time, several times a week, without anyone paying attention to it.
+That slow build is the thing to watch for. Hip trouble like this doesn't come from one bad fall. It's cumulative load on a joint that's been sitting in a flexed, rotated position for an hour at a time, several times a week, without anyone paying attention to it.
 
 ## Why skating loads the hip the way it does
 

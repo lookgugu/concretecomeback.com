@@ -3,14 +3,13 @@ title: "Pump Tracks: The Low-Impact Secret for Adult Skaters"
 description: "No stairs, no big drops, much less pounding on your joints — just flow. Here's why pump tracks suit returning adult skaters and how to actually ride one."
 pubDate: 2026-08-26
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["parks", "joint-health", "beginner", "active-aging"]
 featured: false
 draft: false
 ---
 
-More new skateparks are being built with a pump track as part of the design, and if you haven't tried one yet, it's worth going out of your way to find one. As a physio who works with a lot of returning adult skaters, it's the single park feature I recommend most — for reasons that have nothing to do with tricks and everything to do with how it treats your body.
+More new skateparks are being built with a pump track as part of the design, and if you haven't tried one yet, it's worth going out of your way to find one. For older returners it may be the most useful feature in the park, for reasons that have nothing to do with tricks and everything to do with how it treats your body.
 
 ## What a pump track actually is
 

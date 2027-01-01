@@ -4,7 +4,7 @@ description: "Which helmet, wrist guards, knee pads and hip pads to buy as a ret
 pubDate: 2025-11-22
 updatedDate: 2026-12-31
 author: "Jo Fairweather"
-authorAge: 52
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["safety", "protective-equipment", "gear", "beginner"]
 ---
 

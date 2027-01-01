@@ -3,14 +3,13 @@ title: "What Tracking Your Skate Sessions Does for Your Progress"
 description: "A simple session log for older skaters — duration, focus, soreness, one note — that catches overtraining early and shows progress you'd otherwise miss."
 pubDate: 2026-09-13
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["training", "motivation", "technique", "getting-started"]
 featured: false
 draft: false
 ---
 
-A patient in her fifties told me last year that she'd been skating "for months and going nowhere." When I asked what a typical week looked like, she genuinely couldn't tell me — not because nothing was happening, but because she had no record of it. Once we started writing down what she was actually doing, the picture that emerged was a lot more encouraging than "going nowhere," and it also showed exactly why one of her knees kept flaring up every other week.
+Picture a skater in her fifties who says she's been skating "for months and going nowhere." Ask what a typical week looks like and she can't say, because she has no record of it. Once she starts writing down what she does, the picture turns out to be a lot more encouraging than "going nowhere," and it also shows why one of her knees keeps flaring up every other week.
 
 That's the case for tracking your sessions, and it has nothing to do with turning skating into a spreadsheet exercise. It's about having actual data instead of a feeling, because feelings about your own progress and your own overtraining are both notoriously unreliable — especially when you're relearning a physical skill later in life, where progress is often too slow to notice day to day and too easy to blame on age rather than a fixable pattern.
 
@@ -40,7 +39,7 @@ The value isn't in any single entry — it's in what shows up after three or fou
 
 One entry doesn't need three weeks of company to act on, though: if a single session leaves you clearly worse that evening or the next morning than your usual soreness — even without hitting red-zone territory — that delayed reading is telling you the load was already too much that day. Make your next session a rest day rather than waiting to see if the same score shows up again. None of this — trend or single-entry — applies to any red-zone symptom — load-avoiding pain, sharp or different pain, swelling that's new or unfamiliar, instability, or pain that persists or worsens — those get addressed the day they show up, not tracked for a trend.
 
-This is also how you catch overtraining before it costs you time off the board entirely. Cumulative joint strain in older skaters rarely announces itself with one dramatic session — it builds quietly across several, the same way the [hip and joint issues I see most often in clinic](/blog/hip-health-for-skaters-over-45/) tend to. A log that shows rising soreness scores across a week gives you a chance to add a rest day or shorten a session before your body forces the issue for you.
+This is also how you catch overtraining before it costs you time off the board entirely. Cumulative joint strain in older skaters rarely announces itself with one dramatic session — it builds quietly across several, the same way the [hip trouble in older skaters](/blog/hip-health-for-skaters-over-45/) can. A log that shows rising soreness scores across a week gives you a chance to add a rest day or shorten a session before your body forces the issue for you.
 
 ## Low-tech is genuinely fine
 

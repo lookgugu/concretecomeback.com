@@ -3,8 +3,7 @@ title: "What Podiatrists Want Adult Skaters Over 40 to Know About Their Feet"
 description: "The post-40 foot behaves differently under a skateboard. Here's what changes, what podiatrists actually recommend, and which symptoms mean stop and get it checked."
 pubDate: 2026-09-26
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["health", "injury-prevention", "foot-care", "gear", "joints"]
 featured: false
 draft: false

@@ -4,8 +4,7 @@ description: "Skateboarding rates 5.0 to 6.0 METs. See how it compares with card
 pubDate: 2026-08-22
 updatedDate: 2026-12-31
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["health-benefits", "fitness", "research", "active-aging"]
 featured: false
 draft: false
@@ -13,7 +12,7 @@ draft: false
 
 Skateboarding ranks as moderate-to-vigorous physical activity on the exact metabolic scale exercise physiologists and physicians use to prescribe workouts. In the [2011 Compendium of Physical Activities (*Medicine & Science in Sports & Exercise*)](https://pubmed.ncbi.nlm.nih.gov/21681120/), general skateboarding is coded at 5.0 METs and competitive skateboarding at 6.0 METs; in the updated [2024 Compendium of Physical Activities (*Journal of Sport and Health Science*)](https://pubmed.ncbi.nlm.nih.gov/38242596/) by Stephen Herrmann, Barbara Ainsworth, and colleagues, which compiled 1,114 activities for people aged 19 to 59 from published energy-expenditure measurements, general moderate-effort skateboarding stays at 5.0 METs and competitive skateboarding at 6.0 METs. Because public health guidelines define moderate exercise as 3.0 to 5.9 METs and vigorous activity as 6.0 METs and above, an active hour on your board counts toward your weekly cardiovascular and musculoskeletal training volume.
 
-Skaters often ask me, half-apologetically, whether their skate sessions "really count" or whether they need to add a "legitimate" gym cardio session on top. Skating does not look like a structured workout because there is no console flashing your heart-rate zone and no instructor calling out intervals. Looking at the physiological numbers helps put that doubt to rest.
+It's common to wonder, half-apologetically, whether your skate sessions "really count" or whether you need to add a "legitimate" gym cardio session on top. Skating does not look like a structured workout because there is no console flashing your heart-rate zone and no instructor calling out intervals. Looking at the physiological numbers helps put that doubt to rest.
 
 ## Where skateboarding sits on the MET intensity scale
 

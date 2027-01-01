@@ -1,10 +1,9 @@
 ---
 title: "Skateboarding vs. Yoga After 50: Which Balance Each One Builds"
-description: "A physiotherapist compares static and dynamic balance in yoga and skateboarding after 50—what trials measure, what's inferred, and where risks differ."
+description: "Static and dynamic balance in yoga and skateboarding after 50, compared: what trials measure, what's inferred, and where the risks differ."
 pubDate: 2026-10-21
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["comparison", "balance", "fitness", "active-aging"]
 featured: false
 draft: false

@@ -6,7 +6,7 @@ Data: LOCAL DOCS + LIVE (6 sources)
 ## Core Voice & Editorial Personas
 - **Site & Directory Voice:** Direct, peer-to-peer, practical, utility-first. Speaks like an experienced skater in their 40s or 50s helping another returner find a welcoming park, shop, or morning session.
 - **Sam Torres (Age 44, community organiser):** Warm, encouraging, focuses on session culture, park etiquette, and making sessions welcoming across skill levels.
-- **Jo Fairweather (Age 52, physiotherapist & skater):** Calm, objective, evidence-grounded. Separates clinical findings and cohort limits from practical on-board choices.
+- **Jo Fairweather (joints, injury and recovery; never presented as a clinician):** Calm, objective, evidence-grounded. Separates clinical findings and cohort limits from practical on-board choices.
 - **Marcus Webb (Age 47, returned at 46 after 20-year break):** Compact, street/park-grounded, realistic about aging reflexes, setup mechanics, and ordinary practical choices.
 
 ## Words Customers Use

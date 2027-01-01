@@ -1,10 +1,9 @@
 ---
 title: "Are Balance Boards Good for Skateboarding? What Transfers"
-description: "A physiotherapist's look at roller and wobble balance boards for older skaters: what transfers to ankle stability and where task specificity limits board feel."
+description: "Roller and wobble balance boards for older skaters: what the research says transfers to ankle stability and where task specificity limits board feel."
 pubDate: 2026-11-04
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["balance", "training", "injury-prevention", "gear", "joints"]
 featured: false
 draft: false

@@ -4,8 +4,7 @@ description: "A joint-care checklist for skaters over 40: monthly self-checks, a
 pubDate: 2026-09-16
 updatedDate: 2026-12-31
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["injury-prevention", "joint-health", "active-aging", "prehab", "safety"]
 featured: false
 draft: false
@@ -89,4 +88,4 @@ Go to urgent care or the ER the same day for a hot or red joint, swelling with f
 
 ## Once a year: see someone before it hurts
 
-If you skate regularly, an annual visit to a physiotherapist is worth the hour. Ask for a strength and mobility check of your hips, knees and ankles, raise anything that has nagged for more than a few weeks, and get a plan for differences your self-checks have shown. If you are unsure how "skateboarding" will go down, read [what physical therapists think about skating after 50](/blog/what-physical-therapists-think-about-skating-after-50/).
+If you skate regularly, an annual visit to a physiotherapist is worth the hour. Ask for a strength and mobility check of your hips, knees and ankles, raise anything that has nagged for more than a few weeks, and get a plan for differences your self-checks have shown. If you are unsure how "skateboarding" will go down, read [what to ask a physical therapist about skating after 50](/blog/what-physical-therapists-think-about-skating-after-50/).

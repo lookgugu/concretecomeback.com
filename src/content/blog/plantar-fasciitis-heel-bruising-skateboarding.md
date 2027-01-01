@@ -3,8 +3,7 @@ title: "Plantar Fasciitis and Heel Bruising in Skateboarding for Older Skaters"
 description: "How older skaters can tell plantar fasciitis apart from a bruised heel fat pad, when to rule out a calcaneal fracture, and how to load the foot safely."
 pubDate: 2026-11-06
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["health", "joints", "injury-prevention", "active-aging", "shoes"]
 featured: false
 draft: false

@@ -4,8 +4,7 @@ description: "Compression sleeve, KT tape, hinged or unloader brace: what each o
 pubDate: 2026-09-22
 updatedDate: 2026-12-31
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["gear", "protective-equipment", "joints", "injury-prevention"]
 featured: false
 draft: false

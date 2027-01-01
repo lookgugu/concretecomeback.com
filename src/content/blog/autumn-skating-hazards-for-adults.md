@@ -3,14 +3,13 @@ title: "Autumn Skating: The Hazards That Catch Adult Returners Off Guard"
 description: "Wet leaves, fading light, and colder wheels each change how a familiar skatepark behaves in autumn. Here's what to watch for and how to adjust."
 pubDate: 2026-09-20
 author: "Jo Fairweather"
-authorAge: 52
-authorBio: "Physiotherapist and skater. Came back to skating at 49 and hasn't stopped."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["safety", "injury-prevention", "gear", "technique", "seasonal"]
 featured: false
 draft: false
 ---
 
-I see a small, predictable spike in adult skaters coming through my clinic every autumn, and it isn't because people are skating more recklessly. It's because the same park that felt completely manageable in July starts behaving differently in October, and most people don't adjust for it until after something's already gone wrong. Autumn doesn't just mean cooler weather. It changes traction, light, and even how your wheels grip, often all at once.
+Picture a skater who has been comfortable at the same park all summer and goes down in October on a line they have ridden fifty times. They weren't being reckless. The park that felt completely manageable in July had started behaving differently, and it's easy not to adjust until something has already gone wrong. Autumn doesn't just mean cooler weather. It changes traction, light, and even how your wheels grip, often all at once.
 
 Here's what actually changes, and what to do about each one.
 
