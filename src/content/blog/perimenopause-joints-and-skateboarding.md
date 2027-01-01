@@ -4,7 +4,7 @@ description: "How perimenopause affects bone, tendons, sleep and mood, what clin
 pubDate: 2026-09-19
 updatedDate: 2026-12-31
 author: "Jo Fairweather"
-authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["health", "joints", "injury-prevention", "women-who-skate", "active-aging"]
 featured: false
 draft: false

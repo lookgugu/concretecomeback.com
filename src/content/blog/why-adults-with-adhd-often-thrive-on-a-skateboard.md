@@ -3,7 +3,7 @@ title: "Why Adults with ADHD Often Thrive on a Skateboard"
 description: "Skateboarding's constant feedback and variable challenge may suit ADHD attention patterns unusually well. What the research says, and what's still just a hunch."
 pubDate: 2026-10-07
 author: "Jo Fairweather"
-authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["mental-health", "research", "motivation", "mindset"]
 featured: false
 draft: false

@@ -4,7 +4,7 @@ description: "Why flat skate shoes punish feet and knees over 40, which skate sh
 pubDate: 2026-07-18
 updatedDate: 2026-12-31
 author: "Jo Fairweather"
-authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["gear", "shoes", "joints", "health", "safety"]
 featured: false
 draft: false

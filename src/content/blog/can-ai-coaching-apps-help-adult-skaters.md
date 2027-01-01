@@ -3,7 +3,7 @@ title: "Can an AI Coaching App Help You Progress as an Adult Skater?"
 description: "AI video-analysis apps promise faster progress for skaters who train alone. An honest look at what they can and can't do for adult returners."
 pubDate: 2026-10-08
 author: "Jo Fairweather"
-authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["coaching", "technique", "training", "beginner"]
 featured: false
 draft: false

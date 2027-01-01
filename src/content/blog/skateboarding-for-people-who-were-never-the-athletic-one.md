@@ -3,7 +3,7 @@ title: "Skateboarding for People Who Were Never 'The Athletic One'"
 description: "Why skateboarding's self-paced, no-team structure is pulling in adults who never saw themselves as athletes — and how to start."
 pubDate: 2026-10-12
 author: "Jo Fairweather"
-authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["beginner", "getting-started", "motivation", "community", "mental-health"]
 featured: false
 draft: false

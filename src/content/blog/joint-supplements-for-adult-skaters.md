@@ -3,7 +3,7 @@ title: "What Supplements Actually Help Adult Skaters' Joints"
 description: "An evidence-based look at glucosamine, collagen, turmeric, and omega-3 for skaters' joints — what helps, what's hype, and realistic timelines."
 pubDate: 2026-08-17
 author: "Jo Fairweather"
-authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["joint-health", "supplements", "recovery", "health"]
 featured: false
 draft: false

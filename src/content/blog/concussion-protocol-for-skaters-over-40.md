@@ -3,7 +3,7 @@ title: "Concussion Recovery After 40: The Protocol You Actually Need"
 description: "The clinician-cleared return-to-skate protocol for a concussion, the red flags that mean the ER now, and why the youth-sports timeline may not apply."
 pubDate: 2026-10-04
 author: "Jo Fairweather"
-authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["safety", "injury-prevention", "recovery", "gear"]
 featured: false
 draft: false

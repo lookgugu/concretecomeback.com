@@ -3,7 +3,7 @@ title: "Skateboarding and Blood Sugar: What Adults With Prediabetes Should Know"
 description: "How intermittent, moderate-intensity skating affects blood sugar and insulin sensitivity, and what to know before using it to manage prediabetes."
 pubDate: 2026-09-28
 author: "Jo Fairweather"
-authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["health", "health-benefits", "active-aging", "fitness"]
 featured: false
 draft: false

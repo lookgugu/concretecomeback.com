@@ -3,7 +3,7 @@ title: "What Adaptive Skateboarding Means for Every Returning Skater"
 description: "Adaptive skateboarding is getting real visibility ahead of the 2028 LA Games. What it is, why it's growing, and what its design lessons offer you."
 pubDate: 2026-09-30
 author: "Jo Fairweather"
-authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["community", "inclusivity", "all-ages", "active-aging", "adaptive-skateboarding"]
 featured: false
 draft: false

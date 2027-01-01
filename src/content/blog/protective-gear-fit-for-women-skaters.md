@@ -3,7 +3,7 @@ title: "Why Standard Skate Pads Slip on Women and How to Measure Fit"
 description: "Most wrist guards and knee pads are sized around men's proportions. Here is how women skaters can measure and test protective gear so it stays in place."
 pubDate: 2026-10-24
 author: "Jo Fairweather"
-authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["gear", "women-who-skate", "injury-prevention", "safety", "protective-equipment"]
 featured: false
 draft: false

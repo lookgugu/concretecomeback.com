@@ -3,7 +3,7 @@ title: "The Strength Gap: 4 Muscles Every Adult Skater Neglects"
 description: "Glutes, hip flexors, tibialis anterior, and deep core: four muscle groups that are a common, correctable contributor to instability in adult skaters."
 pubDate: 2026-09-08
 author: "Jo Fairweather"
-authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["training", "injury-prevention", "fitness", "active-aging"]
 featured: false
 draft: false

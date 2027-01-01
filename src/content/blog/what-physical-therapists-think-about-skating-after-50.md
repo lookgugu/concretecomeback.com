@@ -4,7 +4,7 @@ description: "Thinking about skateboarding after 50? What to raise with a physic
 pubDate: 2026-09-11
 updatedDate: 2027-01-01
 author: "Jo Fairweather"
-authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["injury-prevention", "health", "recovery", "active-aging"]
 featured: false
 draft: false
@@ -12,7 +12,7 @@ draft: false
 
 If you are thinking about skateboarding in your 50s, ask a physical therapist or doctor about your medical history, your bone density, and the strength and balance work to do alongside it. Picture someone in their 50s asking, half-joking, whether any physical therapist would sign off on something as reckless-sounding as skateboarding. The question makes sense, because skateboarding's public image is still mostly teenagers and viral fall compilations. The useful answer depends on how you plan to skate and on your own health, which is why it needs a real conversation.
 
-This guide is general information and has not been reviewed by a clinician. Use it to prepare for that appointment.
+This guide is general information and is not medical advice. Always seek advice from your doctor or medical professional, and use this guide to prepare for that appointment.
 
 ## Which kind of skating carries more risk
 

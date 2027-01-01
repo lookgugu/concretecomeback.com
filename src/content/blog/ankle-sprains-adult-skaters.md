@@ -3,7 +3,7 @@ title: "Ankle Sprains: The Injury Adult Skaters Underestimate Most"
 description: "A practical guide to ankle sprain grades, the POLICE recovery framework, and knowing when it's actually safe to skate again."
 pubDate: 2026-09-14
 author: "Jo Fairweather"
-authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["injury-prevention", "safety", "recovery", "joints"]
 featured: false
 draft: false

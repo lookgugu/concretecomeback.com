@@ -3,7 +3,7 @@ title: "Autumn Skating: The Hazards That Catch Adult Returners Off Guard"
 description: "Wet leaves, fading light, and colder wheels each change how a familiar skatepark behaves in autumn. Here's what to watch for and how to adjust."
 pubDate: 2026-09-20
 author: "Jo Fairweather"
-authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["safety", "injury-prevention", "gear", "technique", "seasonal"]
 featured: false
 draft: false

@@ -4,7 +4,7 @@ description: "A simple warm-up for adult skaters that targets the ankles, wrists
 pubDate: 2026-08-14
 updatedDate: 2026-09-09
 author: "Jo Fairweather"
-authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["safety", "warm-up", "joints", "beginner", "health-benefits"]
 featured: false
 draft: false

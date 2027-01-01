@@ -3,7 +3,7 @@ title: "Does Magnesium Actually Help Adult Skaters Recover?"
 description: "An honest look at magnesium for muscle recovery, sleep, and cramps — which forms matter, realistic expectations, and when to skip it."
 pubDate: 2026-10-05
 author: "Jo Fairweather"
-authorBio: "Joint, injury and recovery guides for older skaters. General information, not written by a clinician. People described in these guides are illustrative examples."
+authorBio: "The guides are general information and are not medical advice. Always seek advice from your doctor or medical professional. People described in these guides are illustrative examples."
 tags: ["recovery", "supplements", "health", "joint-health"]
 featured: false
 draft: false
