@@ -40,7 +40,7 @@ Two sets of each, two or three times a week, is enough to notice a difference wi
 
 ## Falling in a way that protects the joint
 
-Technique matters as much as strength here. [Learning to fall safely](/blog/how-to-fall-safely-after-40/) generally means tucking and rolling rather than bracing with a rigid, locked-out arm — the same principle that protects your wrist protects your shoulder, because a stiff, outstretched arm transmits force straight up the chain instead of dissipating it. If you already wear [wrist guards](/blog/wrist-guards-for-adult-skaters/), good instinct — just know they protect the wrist specifically, not the shoulder above it, so the falling technique itself is still doing most of the work for this joint.
+Technique matters as much as strength here. [Learning to fall safely](/blog/how-to-fall-skateboarding-adults/) generally means tucking and rolling rather than bracing with a rigid, locked-out arm — the same principle that protects your wrist protects your shoulder, because a stiff, outstretched arm transmits force straight up the chain instead of dissipating it. If you already wear [wrist guards](/blog/wrist-guards-for-adult-skaters/), good instinct — just know they protect the wrist specifically, not the shoulder above it, so the falling technique itself is still doing most of the work for this joint.
 
 ## When it needs more than rest
 

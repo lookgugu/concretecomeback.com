@@ -14,6 +14,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { execSync } from 'node:child_process';
 import { basename, join } from 'node:path';
+import { retiredBlogSlugs } from '../src/data/redirects.mjs';
 
 const DIR = 'src/content/blog';
 
@@ -75,6 +76,18 @@ if (audit) {
   }
   console.log(clusters ? `\n${clusters} overlapping cluster(s).` : 'No overlapping clusters.');
   process.exit(0);
+}
+
+// A retired slug no longer has a file on the base branch, so the slug check below
+// cannot see it. Look at every post, not just added ones: git reports a renamed
+// file as R, which the added/modified filters miss.
+const reused = all.filter((p) => retiredBlogSlugs.has(p.slug));
+if (reused.length) {
+  for (const p of reused) {
+    console.error(`ERROR: ${p.slug} is a retired slug that redirects elsewhere (src/data/redirects.mjs).`);
+  }
+  console.error('\nUpdate the post the redirect points to, or publish under a new slug.');
+  process.exit(1);
 }
 
 let added = [], modified = [];

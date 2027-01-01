@@ -2,6 +2,7 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import mdx from '@astrojs/mdx';
 import tailwindcss from '@tailwindcss/vite';
+import { redirects } from './src/data/redirects.mjs';
 import { rehypeTrailingSlash } from './src/scripts/internal-href.js';
 
 export default defineConfig({
@@ -32,12 +33,8 @@ export default defineConfig({
 
   output: 'static',
 
-  // pre-skate-warm-up-routine duplicated warm-up-routine-for-adult-skaters (same
-  // author, same routine, four days apart) and was consolidated into it; keep the
-  // old URL alive rather than 404 anyone who bookmarked or shared it.
-  redirects: {
-    '/blog/pre-skate-warm-up-routine/': '/blog/warm-up-routine-for-adult-skaters/',
-  },
+  // Retired URLs. scripts/check-duplicate-posts.mjs reads the same list.
+  redirects,
 
   build: {
     format: 'directory',

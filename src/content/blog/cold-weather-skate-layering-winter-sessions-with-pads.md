@@ -55,7 +55,7 @@ Never wedge a thick, cuffed acrylic beanie with a pom-pom underneath your skateb
 Cold fingers hurt twice as much when you slap the concrete. Standard bulky ski gloves will not fit inside rigid-splint wrist guards. Look for thin merino or touchscreen liner gloves that slide cleanly under the palm and dorsal splints of your wrist guards, or size up a dedicated pair of leather-palm work gloves for flatground cruising days when you are not wearing splints.
 
 ### Socks and cold skate shoes
-Thick hiking socks seem like an obvious fix for cold toes, but cramming a thick wool sock into a snug skate shoe compresses your forefoot, restricts blood flow, and makes your feet colder within twenty minutes while dulling your feel for the concave. Pair a thin-to-midweight merino crew sock with a suede cupsole shoe rather than thin canvas, since suede and a thicker midsole insulate your foot better from frozen concrete. Our [cupsole vs vulcanized comparison for older skaters](/blog/cupsole-vs-vulcanized-skate-shoes-older-skaters/) covers what you trade in board feel for that extra sole.
+Thick hiking socks seem like an obvious fix for cold toes, but cramming a thick wool sock into a snug skate shoe compresses your forefoot, restricts blood flow, and makes your feet colder within twenty minutes while dulling your feel for the concave. Pair a thin-to-midweight merino crew sock with a suede cupsole shoe rather than thin canvas, since suede and a thicker midsole insulate your foot better from frozen concrete. Our [skate shoe guide](/blog/skate-shoes-for-adults-over-40/) covers what you trade in board feel for that extra sole.
 
 ## When to move the session indoors
 
